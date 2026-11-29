@@ -1623,12 +1623,18 @@ const fearGreedData = {
   previous1Week: 18.59,
   previous1Month: 32.89,
   previous1Year: 17.66,
-  date: "2026年11月29日 08:27 CST"
+  date: "2026年11月29日 16:37 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "16:01", tag: "macro", tagText: "宏观", text: "《华尔街日报》报道，美国民众通过直接持股、共同基金和退休账户对股市的敞口达到历史最高水平，家庭财富与股市波动绑定更深，可能放大市场下跌对消费和经济的冲击。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5" },
+  { time: "13:01", tag: "ai", tagText: "AI", text: "FT报道，AI对法律服务业商业模式的冲击正促使美国律所推迟私募股权交易；投资者要求律所保证能适应新技术并调整计费方式，交易估值与尽职调查因此受阻。", source: "FT", url: "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "西班牙大选投票，极右翼Vox党有望成为人民党主导政府的初级伙伴，标志极右翼进一步逼近权力中心；组阁谈判将影响欧洲政治版图。", source: "FT", url: "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "俄军袭击乌克兰钢厂，导致该国后苏联历史上首次钢铁生产全面停摆，引发“僵尸城市”担忧；钢铁业停摆将打击出口、就业和地方经济。", source: "FT", url: "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a" },
+  { time: "13:00", tag: "ai", tagText: "AI", text: "Google DeepMind负责人Kavukcuoglu称，近期AI能力跃升主要来自模型自我改进；最新模型成功让该集团重回前沿AI领导者位置。", source: "FT", url: "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "macro", tagText: "宏观", text: "礼来利用减肥药业务带来的巨额收益，启动340亿美元并购潮，收购多元资产以在减肥药之外布局未来增长。", source: "FT", url: "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1" },
   { time: "07:25", tag: "geo", tagText: "地缘", text: "《华盛顿邮报》报道，伊朗在对美军力量的袭击中使用了马斯克的星链（Starlink）服务；马斯克团队认定其中两次未经授权的使用与伊朗战争有关，马斯克得知后愤怒。此事凸显卫星通信在冲突中被滥用的风险，并可能引发美国监管与安全审查。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html" },
   { time: "06:40", tag: "geo", tagText: "地缘", text: "泽连斯基敦促美国向普京施压，并质疑特朗普称普京为“朋友”的说法；他在基辅接受英国广播公司采访时称“他不可能是朋友”，并将特朗普的表态比作二战期间称希特勒为朋友。此番言论反映乌方对美国斡旋立场的担忧。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html" },
   { time: "06:28", tag: "macro", tagText: "宏观", text: "美国联邦存款保险公司（FDIC）宣布接管印第安纳州埃文斯维尔的United Fidelity Bank，为2024年以来美国最大银行倒闭案；First Citizens Bank将接手其全部存款和资产。事件可能加剧市场对地区银行压力的关注。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html" },
@@ -1643,14 +1649,8 @@ const breakingNews = [
   { time: "23:52", tag: "macro", tagText: "宏观", text: "特朗普要求调查第三季度GDP数据“创纪录错误”，此前该数据被大幅上修。他称应立即调查，此举引发外界对经济数据独立性和政治干预的担忧。", source: "CNBC", url: "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html" },
   { time: "23:30", tag: "crypto", tagText: "加密", text: "代币化股票平台OKXICE计划周一首秀，尽管其最初拟上市的股票中约90%的公司表示反对；与此同时，纽交所和纳斯达克正调整布局以应对股票代币化新市场。传统交易所、加密平台与上市公司在股权代币化上的监管与利益冲突升温。", source: "CNBC", url: "https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html" },
   { time: "23:29", tag: "macro", tagText: "宏观", text: "美股周五在缩短交易时段中上涨，道指涨约300点，标普500与纳指同步走高，涨势扩散至科技股以外；主要股指有望录得2025年4月以来最佳单周表现。市场在AI板块剧烈波动后迎来反弹，但历史显示快速修正后的反弹未必持久。", source: "CNBC", url: "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html" },
-  { time: "23:27", tag: "geo", tagText: "地缘", text: "美国众议院多个委员会将于12月1日就英伟达相关丑闻举行听证，前CEO黄仁勋将出席作证，英伟达律师定于12月2日作证。黄仁勋此前因被曝与一名疑似中国间谍的女性有婚外情而辞去CEO职务，事件正将这家全球市值最高的芯片公司卷入国家安全审查，并可能影响出口管制政策走向。", source: "CNBC", url: "https://www.cnbc.com/2026/11/17/nvidia-jensen-huang-house-committee.html" },
-  { time: "23:24", tag: "ai", tagText: "AI", text: "英伟达董事会一致决定恢复黄仁勋CEO职务，董事会称获得美国政府高层意见；特朗普表示已直接向英伟达董事会保证黄仁勋不构成国家安全威胁。英伟达股价飙升约30%至35%，创十年来最大单日涨幅，带动纳指涨7.4%、标普500涨5%、道指上扬，科技股与加密资产等风险资产同步反弹。", source: "CNBC", url: "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html" },
-  { time: "22:34", tag: "geo", tagText: "地缘", text: "受中东出口恢复预期推动，市场预计油市将出现开战以来首次供应过剩，11月油价因此遭抛售。但伊朗战争风险可能击碎这一预期：霍尔木兹海峡航运屡遭袭扰，若运输受阻，油市将迅速转为短缺，油价与航运成本面临重估。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html" },
-  { time: "22:00", tag: "ai", tagText: "AI", text: "AI数据中心建设热潮正加剧美国建筑劳动力短缺。CNBC走访德州Abilene显示，当地经济同时承受工资上涨、住房紧张与基础设施压力；劳动力瓶颈与成本上升可能制约数据中心扩张节奏，进而影响AI算力供给与相关资本开支。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html" },
-  { time: "21:46", tag: "macro", tagText: "宏观", text: "俄勒冈州最高法院决定扩大对2023年山火案初审的审查，伯克希尔·哈撒韦旗下公用事业公司PacifiCorp面临数十亿美元赔偿责任。最终裁决将决定赔付规模，并可能重塑美国公用事业公司在山火责任认定上的法律与保险框架。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html" },
-  { time: "21:23", tag: "crypto", tagText: "加密", text: "特朗普家族支持的World Liberty Financial（WLFI）代币暴跌约50%，该项目在以约1900万美元亏损抛售以太坊后，持仓与资金状况受到质疑。特朗普加密帝国的受挫叠加比特币下跌，进一步加剧加密市场恐慌情绪。", source: "Forbes", url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONkQ2bFBwRmw5eHpGWEJVZXR6VWlTR0pRZkxLM3VrRm9kMTVBMFVJVGRlWnJQNXJzYnBrcjV1VW9RelFvUk1BSVJtY3NqNEU0ckpOU2MtMnFGWHB0WmNVaWJudVYtM2tkODhkTnZDelR1b3lGVFJrY1g4Ny1DQnBEaDNrTHVycHR3TUNDRndIYV9mOWIxWHdXd0hZZVA1bFBMQkwxZ3J3V2pKWUNoWjB2UFM4QmQtMUlaNWUxaVhlQThMbGFCcTBnM1V0YjloZmE0QTdaMFk5S284ZGFDZlE?oc=5" },
 ];
-const breakingDate = "2026年11月29日 08:27 CST";
+const breakingDate = "2026年11月29日 16:37 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
@@ -1675,7 +1675,7 @@ const aiBreakingNews = [
   { time: "18:53", tag: "ai", tagText: "AI", text: "前OpenAI员工暗示，AI实验室在RSA加密漏洞研究上取得突破。若属实，可能对现有公钥加密体系和网络安全产生重大冲击，但相关细节尚未公开，仍待独立验证。", source: "ForkLog", url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVhGY0FFV0VlZF9RZkppTHFZLTJRZ25HSWFZSnZ1Q3g4VnY1aVhPQjR6QllOOG5xTktMd015SW9hMS1pS25oNUdLZDBBTklCWTlteF94QTJPNVBXV0pnMFoyUEY4LWlBdkY0RVoyMVppd0gxQ3hOd1BCN2d4N01nUTNSNHNJdC1ZYl9VLVZlZDM0bDJ1UERtZTJDcUhFaU1VRWFabnc3MVZjb29O?oc=5" },
   { time: "18:45", tag: "ai", tagText: "AI", text: "南非宣布设立570万美元AI基金，加入由美国和中国主导的AI竞赛；与此同时，欧洲计划投入549亿美元以缩小差距。两者投资规模形成鲜明对比，凸显全球AI竞赛正从模型和算力延伸到国家产业政策与资本投入。", source: "Business Insider Africa", url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZTlVMV9fMzBhblJoLXVkc3A4ZzVtQ0hNbVFkZlE3YU9Gd3BfRml3M0FDN0Ewam4wUW5zUk8zSV92SlJqWjVyWk1ZQnRDZm1mQWgtRjZsOEpzMWlaa1h6YjBqNUtqZjJDeHFfSkpxdExoZ2RrVzdBUXdFa0RRYXJyTHMyM0dEQllBZzc1dzNSYUotSGR5blEzLTlXYkZfRUpocXVZNHFYOGZwcVZscC1pUFF1MXZkR2diTktuMjBXMjhBV3FUUDRkZWk5WTFrSTd5cWZsUnR3?oc=5" },
 ];
-const aiBreakingDate = "2026年11月29日 08:27 CST";
+const aiBreakingDate = "2026年11月29日 16:37 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
