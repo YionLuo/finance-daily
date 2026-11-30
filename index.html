@@ -1623,12 +1623,17 @@ const fearGreedData = {
   previous1Week: 18.59,
   previous1Month: 32.89,
   previous1Year: 17.66,
-  date: "2026年11月30日 07:59 CST"
+  date: "2026年11月30日 15:57 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "13:01", tag: "ai", tagText: "AI", text: "FT报道，AI对法律服务业商业模式的冲击正促使美国律所推迟私募股权交易；投资者要求律所保证能适应新技术并调整计费方式，交易估值与尽职调查因此受阻。", source: "FT", url: "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "西班牙大选投票，极右翼Vox党有望成为人民党主导政府的初级伙伴，标志极右翼进一步逼近权力中心；组阁谈判将影响欧洲政治版图。", source: "FT", url: "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "俄军袭击乌克兰钢厂，导致该国后苏联历史上首次钢铁生产全面停摆，引发“僵尸城市”担忧；钢铁业停摆将打击出口、就业和地方经济。", source: "FT", url: "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a" },
+  { time: "13:00", tag: "ai", tagText: "AI", text: "Google DeepMind负责人Kavukcuoglu称，近期AI能力跃升主要来自模型自我改进；最新模型成功让该集团重回前沿AI领导者位置。", source: "FT", url: "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "macro", tagText: "宏观", text: "礼来利用减肥药业务带来的巨额收益，启动340亿美元并购潮，收购多元资产以在减肥药之外布局未来增长。", source: "FT", url: "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1" },
   { time: "07:25", tag: "geo", tagText: "地缘", text: "《华盛顿邮报》报道，伊朗在对美军力量的袭击中使用了马斯克的星链（Starlink）服务；马斯克团队认定其中两次未经授权的使用与伊朗战争有关，马斯克得知后愤怒。此事凸显卫星通信在冲突中被滥用的风险，并可能引发美国监管与安全审查。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html" },
   { time: "06:40", tag: "geo", tagText: "地缘", text: "泽连斯基敦促美国向普京施压，并质疑特朗普称普京为“朋友”的说法；他在基辅接受英国广播公司采访时称“他不可能是朋友”，并将特朗普的表态比作二战期间称希特勒为朋友。此番言论反映乌方对美国斡旋立场的担忧。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html" },
   { time: "06:28", tag: "macro", tagText: "宏观", text: "美国联邦存款保险公司（FDIC）宣布接管印第安纳州埃文斯维尔的United Fidelity Bank，为2024年以来美国最大银行倒闭案；First Citizens Bank将接手其全部存款和资产。事件可能加剧市场对地区银行压力的关注。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html" },
@@ -1644,13 +1649,8 @@ const breakingNews = [
   { time: "20:06", tag: "macro", tagText: "宏观", text: "OPEC+料维持石油产量不变，伊朗战争与产能分歧令该组织面临又一个艰难年份；与此同时，竞争对手美国继续扩大市场份额。", source: "CNBC", url: "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html" },
   { time: "20:01", tag: "macro", tagText: "宏观", text: "美国民主党拟针对科技亿万富翁青睐的‘授予人保留年金信托’（GRAT）税制漏洞采取行动，黄仁勋、马斯克、纳德拉和苏姿丰等均曾使用该工具；若被关闭，将影响科技富豪财富传承与税务规划。", source: "Financial Times", url: "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1" },
   { time: "16:01", tag: "macro", tagText: "宏观", text: "《华尔街日报》报道，美国民众通过直接持股、共同基金和退休账户对股市的敞口达到历史最高水平，家庭财富与股市波动绑定更深，可能放大市场下跌对消费和经济的冲击。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5" },
-  { time: "13:01", tag: "ai", tagText: "AI", text: "FT报道，AI对法律服务业商业模式的冲击正促使美国律所推迟私募股权交易；投资者要求律所保证能适应新技术并调整计费方式，交易估值与尽职调查因此受阻。", source: "FT", url: "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "geo", tagText: "地缘", text: "西班牙大选投票，极右翼Vox党有望成为人民党主导政府的初级伙伴，标志极右翼进一步逼近权力中心；组阁谈判将影响欧洲政治版图。", source: "FT", url: "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "geo", tagText: "地缘", text: "俄军袭击乌克兰钢厂，导致该国后苏联历史上首次钢铁生产全面停摆，引发“僵尸城市”担忧；钢铁业停摆将打击出口、就业和地方经济。", source: "FT", url: "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a" },
-  { time: "13:00", tag: "ai", tagText: "AI", text: "Google DeepMind负责人Kavukcuoglu称，近期AI能力跃升主要来自模型自我改进；最新模型成功让该集团重回前沿AI领导者位置。", source: "FT", url: "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "macro", tagText: "宏观", text: "礼来利用减肥药业务带来的巨额收益，启动340亿美元并购潮，收购多元资产以在减肥药之外布局未来增长。", source: "FT", url: "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年11月30日 07:59 CST";
+const breakingDate = "2026年11月30日 15:57 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
@@ -1675,7 +1675,7 @@ const aiBreakingNews = [
   { time: "22:00", tag: "ai", tagText: "AI", text: "Sakana AI CEO表示，其自研模型不仅关乎日本国家安全，更旨在增强日本产业竞争力。公司希望以本土AI模型降低对海外技术依赖，并在全球AI竞赛中提升日本产业地位。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/" },
   { time: "18:53", tag: "ai", tagText: "AI", text: "前OpenAI员工暗示，AI实验室在RSA加密漏洞研究上取得突破。若属实，可能对现有公钥加密体系和网络安全产生重大冲击，但相关细节尚未公开，仍待独立验证。", source: "ForkLog", url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVhGY0FFV0VlZF9RZkppTHFZLTJRZ25HSWFZSnZ1Q3g4VnY1aVhPQjR6QllOOG5xTktMd015SW9hMS1pS25oNUdLZDBBTklCWTlteF94QTJPNVBXV0pnMFoyUEY4LWlBdkY0RVoyMVppd0gxQ3hOd1BCN2d4N01nUTNSNHNJdC1ZYl9VLVZlZDM0bDJ1UERtZTJDcUhFaU1VRWFabnc3MVZjb29O?oc=5" },
 ];
-const aiBreakingDate = "2026年11月30日 07:59 CST";
+const aiBreakingDate = "2026年11月30日 15:57 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
