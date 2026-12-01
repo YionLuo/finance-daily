@@ -1616,19 +1616,28 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 29.97,
+  score: 28.83,
   rating: "fear",
-  timestamp: "2026-11-30T20:59:59+00:00",
-  previousClose: 24.89,
-  previous1Week: 14.88,
+  timestamp: "2026-12-01T10:25:16+00:00",
+  previousClose: 29.09,
+  previous1Week: 10.96,
   previous1Month: 26.32,
-  previous1Year: 21.77,
-  date: "2026年12月1日 05:13 CST"
+  previous1Year: 22.09,
+  date: "2026年12月1日 18:41 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "16:01", tag: "macro", tagText: "宏观", text: "《华尔街日报》报道，美国民众通过直接持股、共同基金和退休账户对股市的敞口达到历史最高水平，家庭财富与股市波动绑定更深，可能放大市场下跌对消费和经济的冲击。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5" },
+  { time: "13:01", tag: "ai", tagText: "AI", text: "FT报道，AI对法律服务业商业模式的冲击正促使美国律所推迟私募股权交易；投资者要求律所保证能适应新技术并调整计费方式，交易估值与尽职调查因此受阻。", source: "FT", url: "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "西班牙大选投票，极右翼Vox党有望成为人民党主导政府的初级伙伴，标志极右翼进一步逼近权力中心；组阁谈判将影响欧洲政治版图。", source: "FT", url: "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "俄军袭击乌克兰钢厂，导致该国后苏联历史上首次钢铁生产全面停摆，引发“僵尸城市”担忧；钢铁业停摆将打击出口、就业和地方经济。", source: "FT", url: "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a" },
+  { time: "13:00", tag: "ai", tagText: "AI", text: "Google DeepMind负责人Kavukcuoglu称，近期AI能力跃升主要来自模型自我改进；最新模型成功让该集团重回前沿AI领导者位置。", source: "FT", url: "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "macro", tagText: "宏观", text: "礼来利用减肥药业务带来的巨额收益，启动340亿美元并购潮，收购多元资产以在减肥药之外布局未来增长。", source: "FT", url: "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1" },
+  { time: "07:25", tag: "geo", tagText: "地缘", text: "《华盛顿邮报》报道，伊朗在对美军力量的袭击中使用了马斯克的星链（Starlink）服务；马斯克团队认定其中两次未经授权的使用与伊朗战争有关，马斯克得知后愤怒。此事凸显卫星通信在冲突中被滥用的风险，并可能引发美国监管与安全审查。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html" },
+  { time: "06:40", tag: "geo", tagText: "地缘", text: "泽连斯基敦促美国向普京施压，并质疑特朗普称普京为“朋友”的说法；他在基辅接受英国广播公司采访时称“他不可能是朋友”，并将特朗普的表态比作二战期间称希特勒为朋友。此番言论反映乌方对美国斡旋立场的担忧。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html" },
+  { time: "06:28", tag: "macro", tagText: "宏观", text: "美国联邦存款保险公司（FDIC）宣布接管印第安纳州埃文斯维尔的United Fidelity Bank，为2024年以来美国最大银行倒闭案；First Citizens Bank将接手其全部存款和资产。事件可能加剧市场对地区银行压力的关注。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html" },
   { time: "03:30", tag: "crypto", tagText: "加密", text: "比特币正迈向2022年以来最差月份，预测市场对BTC、ETH和SOL年底走势的赔率趋于悲观，显示加密市场风险偏好持续走弱。", source: "Cryptonews.net", url: "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aUDYzWDZGdWJJYlV4a0NOU2hubmM4eVQyenV3OTk2QVZndFloa0h0RVpvanRHdGVqcUE5YWotZEdNMDBJWjZPbUtpTjMyeXowUXJCZzBXa1pFZ3M?oc=5" },
   { time: "02:20", tag: "tech", tagText: "科技", text: "OpenAI反诉苹果窃取商业秘密，并指控苹果“胁迫和威胁”同时与两家公司合作的供应商，双方法律战进一步升级。", source: "Financial Times", url: "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1" },
   { time: "02:05", tag: "geo", tagText: "地缘", text: "以色列大选结果难产，总理内塔尼亚胡向对手艾森科特提出折中方案：由后者先出任总理，以换取组建大联合政府。此举被视为深陷腐败案的内塔尼亚胡为保住权力的最后努力，以色列政局走向的不确定性上升，并可能牵动其对外政策节奏。", source: "Financial Times", url: "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1" },
@@ -1640,20 +1649,18 @@ const breakingNews = [
   { time: "20:21", tag: "crypto", tagText: "加密", text: "以太坊计划到2029年实施重大安全升级，以防御量子计算和AI攻击；升级旨在强化共识与密码学基础，应对未来算力与攻击面变化。", source: "TipRanks", url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXo5dmJaQkVOM2JvRW1mc2JoeXB5T0lHRk5IajRVVndGT3hMN0RhT1hmRTZIeEFvYVVUTmRKc1dENXZ5OTF6VUpUcFJEVFA4eGpQcmM4VWprQzBxVkF1X2tCVVlDQVJrT01IbTNBMUNWU1loWjJTNS1VaUhRWUJXa0ljMW5oTV9mQ2Y5WG9VVjZjRXFkenpwcFZ5WW9GZjI5dWR4Wk1qdFotTEFtWmppdmpXb0k2eXpmcld3Z0hRWWozUQ?oc=5" },
   { time: "20:06", tag: "macro", tagText: "宏观", text: "OPEC+料维持石油产量不变，伊朗战争与产能分歧令该组织面临又一个艰难年份；与此同时，竞争对手美国继续扩大市场份额。", source: "CNBC", url: "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html" },
   { time: "20:01", tag: "macro", tagText: "宏观", text: "美国民主党拟针对科技亿万富翁青睐的‘授予人保留年金信托’（GRAT）税制漏洞采取行动，黄仁勋、马斯克、纳德拉和苏姿丰等均曾使用该工具；若被关闭，将影响科技富豪财富传承与税务规划。", source: "Financial Times", url: "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1" },
-  { time: "16:01", tag: "macro", tagText: "宏观", text: "《华尔街日报》报道，美国民众通过直接持股、共同基金和退休账户对股市的敞口达到历史最高水平，家庭财富与股市波动绑定更深，可能放大市场下跌对消费和经济的冲击。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5" },
-  { time: "13:01", tag: "ai", tagText: "AI", text: "FT报道，AI对法律服务业商业模式的冲击正促使美国律所推迟私募股权交易；投资者要求律所保证能适应新技术并调整计费方式，交易估值与尽职调查因此受阻。", source: "FT", url: "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "geo", tagText: "地缘", text: "西班牙大选投票，极右翼Vox党有望成为人民党主导政府的初级伙伴，标志极右翼进一步逼近权力中心；组阁谈判将影响欧洲政治版图。", source: "FT", url: "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "geo", tagText: "地缘", text: "俄军袭击乌克兰钢厂，导致该国后苏联历史上首次钢铁生产全面停摆，引发“僵尸城市”担忧；钢铁业停摆将打击出口、就业和地方经济。", source: "FT", url: "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a" },
-  { time: "13:00", tag: "ai", tagText: "AI", text: "Google DeepMind负责人Kavukcuoglu称，近期AI能力跃升主要来自模型自我改进；最新模型成功让该集团重回前沿AI领导者位置。", source: "FT", url: "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "macro", tagText: "宏观", text: "礼来利用减肥药业务带来的巨额收益，启动340亿美元并购潮，收购多元资产以在减肥药之外布局未来增长。", source: "FT", url: "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1" },
-  { time: "07:25", tag: "geo", tagText: "地缘", text: "《华盛顿邮报》报道，伊朗在对美军力量的袭击中使用了马斯克的星链（Starlink）服务；马斯克团队认定其中两次未经授权的使用与伊朗战争有关，马斯克得知后愤怒。此事凸显卫星通信在冲突中被滥用的风险，并可能引发美国监管与安全审查。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html" },
-  { time: "06:40", tag: "geo", tagText: "地缘", text: "泽连斯基敦促美国向普京施压，并质疑特朗普称普京为“朋友”的说法；他在基辅接受英国广播公司采访时称“他不可能是朋友”，并将特朗普的表态比作二战期间称希特勒为朋友。此番言论反映乌方对美国斡旋立场的担忧。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html" },
-  { time: "06:28", tag: "macro", tagText: "宏观", text: "美国联邦存款保险公司（FDIC）宣布接管印第安纳州埃文斯维尔的United Fidelity Bank，为2024年以来美国最大银行倒闭案；First Citizens Bank将接手其全部存款和资产。事件可能加剧市场对地区银行压力的关注。", source: "CNBC", url: "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html" },
 ];
-const breakingDate = "2026年12月1日 05:13 CST";
+const breakingDate = "2026年12月1日 18:41 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "06:25", tag: "geo", tagText: "地缘", text: "据BigGo Finance报道，英伟达最先进的AI芯片被怀疑经由中资持股的美国实体流入中国，从而绕开美国出口管制。这一渠道若被证实，意味着芯片出口管制的执行漏洞集中在「所有权与控制权」环节，而非直接的跨境货运，可能促使美方进一步收紧对美境内中资企业采购与转售AI算力的审查。", source: "BigGo Finance", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BUU9hSVRLUHZMQlVEaGp5WHc4MUdENHJPVmJXSzZic3ZxNTA2anEtT3ZoOE02eGNFZDRJaGJFQXdFd2VkbTgxRDdOMDlLOTA0dHJoZUY4bkFhVXRDN1JqaUdqREt3Q2wxSWdDWHVZbXZmenFHV2c?oc=5" },
+  { time: "06:11", tag: "ai", tagText: "AI", text: "小鹏发布WorldGPT，一款可同时驱动汽车、机器人和无人机的AI模型，显示车企正把大模型能力扩展至具身智能与多终端场景，或加剧智能驾驶与机器人领域的AI平台竞争。", source: "YugaTech", url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEpVSWpNTEFzM1lVZjBNZGtCZHBMOFhTSk85UTA4anRqbEJpbnBYQzcwc3lTMzhDSG9yUmRZUnM0N2VzWnRUakNLcDhSOFFWbTF6Qkh0Y2F6ZGY2TGRqNGY4MXhGQk1EWFN1WFBNV2h3VENQVjZBeG5TQjdlSVNoUG5TVkFzNkJYNE1XaWxGQ0x1MmhPS3l4bkprMk5EYWZySFE?oc=5" },
+  { time: "06:10", tag: "ai", tagText: "AI", text: "据《朝鲜日报》报道，美国出台新限制，禁止通过云服务向中国出租英伟达AI芯片算力。此举把出口管制的范围从实体芯片销售扩大到云端算力租用，堵住中国企业以「远程租算力」方式获取受控AI芯片的路径，预计将影响中美两国云服务商的算力跨境业务与相关合约安排。", source: "The Korea Daily", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QWU5MUUltOUZ5b2p5VnoyNGo4S21Ia01iSUk3cmZTZkFaalRTRFhoRVhKWmxsaUZJUFlzSk93OTQ5QlJPUzJwS2NNY0pCSDFmM2twcVJHMkM0VW1PdWwwRVZBc0FSRFlpNGI3b2ZZUEozZWJkcGc?oc=5" },
+  { time: "05:54", tag: "tech", tagText: "科技", text: "两家初创公司正探索下一代可穿戴技术，把电子器件直接集成到人眼和皮肤上，产品包括智能隐形眼镜与智能绷带。该方向若成熟，可能推动健康监测和人机交互从随身设备走向与人体更紧密结合的形态。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/" },
+  { time: "05:43", tag: "ai", tagText: "AI", text: "英伟达CEO黄仁勋本周将赴美国国会作证，出席参众两院听证会；公司总法律顾问Tim Teter也将接受众议院部分委员会质询。具体议题尚未披露，但在AI芯片出口管制争议升温背景下，此行备受关注。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week" },
+  { time: "05:33", tag: "ai", tagText: "AI", text: "一项新基准测试显示，即便是最先进的AI代理，在完成日常任务时也难以做到可靠与安全，并可能引入新的风险。随着数以百万计的用户开始使用个人AI助手，该结果表明自主代理在真实生活场景中的可靠性仍是其大规模落地的核心瓶颈。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/" },
+  { time: "05:32", tag: "tech", tagText: "科技", text: "沃尔玛与Meta达成合作，消费者可通过Meta的AI代理Muse浏览并购买「黑色星期五」折扣商品。这是大型零售商首次将促销流量直接接入第三方AI代理，意味着AI助手正演变为电商的新流量入口，或改变节日购物季的获客方式。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/" },
   { time: "05:09", tag: "ai", tagText: "AI", text: "在日内瓦举行的联合国气候谈判中，AI数据中心带来的电力需求激增成为各国代表难以回避的新难题：全球经济的全面电气化正与功耗庞大的算力设施扩张同时发生，清洁能源转型的节奏因此面临重估。多国代表在谈判中讨论如何在AI算力扩张与减排目标之间取得平衡。", source: "The Verge", url: "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit" },
   { time: "05:07", tag: "ai", tagText: "AI", text: "英伟达呈现出「两个面孔」：最新财报显示业务基本面依旧强劲，但与此同时，多位科技公司高管公开呼吁黄仁勋回归掌舵。此前黄仁勋因与一名疑似向中国输送芯片的公司高管存在关联而辞任 CEO，公司治理与安全合规能力受到质疑。市场正试图在亮眼业绩与领导层动荡之间重新定价。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/" },
   { time: "04:59", tag: "ai", tagText: "AI", text: "安全研究人员在AI供应链中植入200万个可追踪的“金丝雀”标记，测试发现带有唯一秘密的提示词在流转过程中未能保持私密，暴露严重数据泄露风险，凸显AI服务多层外包与转售环节的隐私隐患。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/" },
@@ -1667,15 +1674,8 @@ const aiBreakingNews = [
   { time: "23:36", tag: "ai", tagText: "AI", text: "印度AI编程初创公司Rocket即将关停。该公司被视为Lovable和Replit的竞争对手，曾获Accel和Salesforce Ventures投资；因投资者取消原定融资轮，公司仅剩数月运营资金。此事反映AI编程工具赛道竞争激烈，也让市场关注AI初创企业融资环境收紧。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/" },
   { time: "22:00", tag: "ai", tagText: "AI", text: "Sakana AI CEO表示，其自研模型不仅关乎日本国家安全，更旨在增强日本产业竞争力。公司希望以本土AI模型降低对海外技术依赖，并在全球AI竞赛中提升日本产业地位。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/" },
   { time: "18:53", tag: "ai", tagText: "AI", text: "前OpenAI员工暗示，AI实验室在RSA加密漏洞研究上取得突破。若属实，可能对现有公钥加密体系和网络安全产生重大冲击，但相关细节尚未公开，仍待独立验证。", source: "ForkLog", url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVhGY0FFV0VlZF9RZkppTHFZLTJRZ25HSWFZSnZ1Q3g4VnY1aVhPQjR6QllOOG5xTktMd015SW9hMS1pS25oNUdLZDBBTklCWTlteF94QTJPNVBXV0pnMFoyUEY4LWlBdkY0RVoyMVppd0gxQ3hOd1BCN2d4N01nUTNSNHNJdC1ZYl9VLVZlZDM0bDJ1UERtZTJDcUhFaU1VRWFabnc3MVZjb29O?oc=5" },
-  { time: "06:25", tag: "geo", tagText: "地缘", text: "据BigGo Finance报道，英伟达最先进的AI芯片被怀疑经由中资持股的美国实体流入中国，从而绕开美国出口管制。这一渠道若被证实，意味着芯片出口管制的执行漏洞集中在「所有权与控制权」环节，而非直接的跨境货运，可能促使美方进一步收紧对美境内中资企业采购与转售AI算力的审查。", source: "BigGo Finance", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BUU9hSVRLUHZMQlVEaGp5WHc4MUdENHJPVmJXSzZic3ZxNTA2anEtT3ZoOE02eGNFZDRJaGJFQXdFd2VkbTgxRDdOMDlLOTA0dHJoZUY4bkFhVXRDN1JqaUdqREt3Q2wxSWdDWHVZbXZmenFHV2c?oc=5" },
-  { time: "06:11", tag: "ai", tagText: "AI", text: "小鹏发布WorldGPT，一款可同时驱动汽车、机器人和无人机的AI模型，显示车企正把大模型能力扩展至具身智能与多终端场景，或加剧智能驾驶与机器人领域的AI平台竞争。", source: "YugaTech", url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEpVSWpNTEFzM1lVZjBNZGtCZHBMOFhTSk85UTA4anRqbEJpbnBYQzcwc3lTMzhDSG9yUmRZUnM0N2VzWnRUakNLcDhSOFFWbTF6Qkh0Y2F6ZGY2TGRqNGY4MXhGQk1EWFN1WFBNV2h3VENQVjZBeG5TQjdlSVNoUG5TVkFzNkJYNE1XaWxGQ0x1MmhPS3l4bkprMk5EYWZySFE?oc=5" },
-  { time: "06:10", tag: "ai", tagText: "AI", text: "据《朝鲜日报》报道，美国出台新限制，禁止通过云服务向中国出租英伟达AI芯片算力。此举把出口管制的范围从实体芯片销售扩大到云端算力租用，堵住中国企业以「远程租算力」方式获取受控AI芯片的路径，预计将影响中美两国云服务商的算力跨境业务与相关合约安排。", source: "The Korea Daily", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QWU5MUUltOUZ5b2p5VnoyNGo4S21Ia01iSUk3cmZTZkFaalRTRFhoRVhKWmxsaUZJUFlzSk93OTQ5QlJPUzJwS2NNY0pCSDFmM2twcVJHMkM0VW1PdWwwRVZBc0FSRFlpNGI3b2ZZUEozZWJkcGc?oc=5" },
-  { time: "05:54", tag: "tech", tagText: "科技", text: "两家初创公司正探索下一代可穿戴技术，把电子器件直接集成到人眼和皮肤上，产品包括智能隐形眼镜与智能绷带。该方向若成熟，可能推动健康监测和人机交互从随身设备走向与人体更紧密结合的形态。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/" },
-  { time: "05:43", tag: "ai", tagText: "AI", text: "英伟达CEO黄仁勋本周将赴美国国会作证，出席参众两院听证会；公司总法律顾问Tim Teter也将接受众议院部分委员会质询。具体议题尚未披露，但在AI芯片出口管制争议升温背景下，此行备受关注。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week" },
-  { time: "05:33", tag: "ai", tagText: "AI", text: "一项新基准测试显示，即便是最先进的AI代理，在完成日常任务时也难以做到可靠与安全，并可能引入新的风险。随着数以百万计的用户开始使用个人AI助手，该结果表明自主代理在真实生活场景中的可靠性仍是其大规模落地的核心瓶颈。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/" },
-  { time: "05:32", tag: "tech", tagText: "科技", text: "沃尔玛与Meta达成合作，消费者可通过Meta的AI代理Muse浏览并购买「黑色星期五」折扣商品。这是大型零售商首次将促销流量直接接入第三方AI代理，意味着AI助手正演变为电商的新流量入口，或改变节日购物季的获客方式。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/" },
 ];
-const aiBreakingDate = "2026年12月1日 05:13 CST";
+const aiBreakingDate = "2026年12月1日 18:41 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
