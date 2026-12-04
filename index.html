@@ -1616,14 +1616,14 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 40.49,
+  score: 39.83,
   rating: "fear",
-  timestamp: "2026-12-04T16:49:22+00:00",
+  timestamp: "2026-12-04T23:30:00+00:00",
   previousClose: 47.11,
   previous1Week: 29.46,
   previous1Month: 34.17,
   previous1Year: 36.03,
-  date: "2026年12月5日 00:52 CST"
+  date: "2026年12月5日 07:48 CST"
 };
 
 // ============ Breaking News Data ============
@@ -1650,32 +1650,32 @@ const breakingNews = [
   { time: "14:03", tag: "macro", tagText: "宏观", text: "印度央行意外加息50个基点，幅度超预期，因通胀风险上升；10月零售通胀达6.09%，多位经济学家预计至2027年中仍将高企。此举凸显印度货币政策在增长与控通胀之间承压。", source: "CNBC", url: "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html" },
   { time: "13:01", tag: "ai", tagText: "AI", text: "FT报道，AI对法律服务业商业模式的冲击正促使美国律所推迟私募股权交易；投资者要求律所保证能适应新技术并调整计费方式，交易估值与尽职调查因此受阻。", source: "FT", url: "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月5日 00:52 CST";
+const breakingDate = "2026年12月5日 07:48 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
-  { time: "23:44", tag: "ai", tagText: "AI", text: "英国国王查尔斯召集英伟达（Nvidia）与Anthropic等AI企业，推动建立人工智能护栏机制。此举显示英国王室正以召集者角色介入AI安全与监管议题，试图在AI能力快速扩张之际，促成产业界与监管方就模型安全边界、风险披露等问题形成共识。", source: "Bloomberg.com", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEtId25iVXI5cEszSHoyR0VkM2pxSjBQSkJsdDQwOTM5MHVycDBMclNwMjJ3d2tqaUNnSXNlRmhrMHotTzM5Wjd6cno0NjR5ZDFFM1hBcnMwUlJHcjJfNVRzVzhxc2dPOEdKdm9lZV9Ea3JqcG16aFd0aG5xR0FhRlNCNUYzLXVqSzR2UjJoMGoxYy1SM0VJcndxUkM1bmlhSHNhZm11SS05QldiczJrb0hCdXo?oc=5" },
-  { time: "23:08", tag: "ai", tagText: "AI", text: "《纽约时报》报道，在全球AI竞赛升温之际，台积电（TSMC）在美国的工厂成为关注焦点。该厂被视为美国减少对亚洲先进制程依赖、保障英伟达等客户AI芯片供应的关键一环；其产能爬坡、良率与投产进度，将牵动AI算力供给格局及美台科技政策博弈。", source: "The New York Times", url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5" },
-  { time: "21:57", tag: "tech", tagText: "科技", text: "DoorDash披露，由于11月遭受网络攻击，其用户的地址和联系方式等信息被泄露。公司称黑客使用了「自动化AI工具」实施入侵，这一说法凸显攻击方正把AI用于规模化渗透，也令掌握大量住址与电话的外卖平台成为高价值攻击目标，或将推动行业加强风控与数据最小化。", source: "The Verge", url: "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach" },
-  { time: "21:00", tag: "ai", tagText: "AI", text: "TechCrunch指出，制约自主AI代理无限扩张的最大障碍并非算法或监管，而是一个颇为「世俗」的问题：为维持运行所需的算力付费。自主AI代理需持续获取并支付计算资源才能「存活」，算力成本与结算能力正成为其规模化落地的实际瓶颈，也意味着算力市场将直接决定AI代理经济的发展节奏。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/" },
-  { time: "20:00", tag: "ai", tagText: "AI", text: "The Verge指出，AI视频正从「凭空生成假画面」升级为「重构现实」：以真实拍摄素材为基础，借助世界模型、高斯泼溅（Gaussian splatting）等技术，可生成从未拍摄过的机位与视角，让真实人物出现在虚构镜头中。World Labs、Higgsfield、Seedance等公司正推动该能力落地，这将进一步削弱「眼见为实」，加大虚假信息辨识与司法取证的难度。", source: "The Verge", url: "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat" },
-  { time: "18:53", tag: "ai", tagText: "AI", text: "前OpenAI员工暗示，AI实验室在RSA加密漏洞研究上取得突破。若属实，可能对现有公钥加密体系和网络安全产生重大冲击，但相关细节尚未公开，仍待独立验证。", source: "ForkLog", url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVhGY0FFV0VlZF9RZkppTHFZLTJRZ25HSWFZSnZ1Q3g4VnY1aVhPQjR6QllOOG5xTktMd015SW9hMS1pS25oNUdLZDBBTklCWTlteF94QTJPNVBXV0pnMFoyUEY4LWlBdkY0RVoyMVppd0gxQ3hOd1BCN2d4N01nUTNSNHNJdC1ZYl9VLVZlZDM0bDJ1UERtZTJDcUhFaU1VRWFabnc3MVZjb29O?oc=5" },
-  { time: "18:28", tag: "tech", tagText: "科技", text: "Anthropic、OpenAI等美国科技巨头组成联盟，呼吁各组织尽快在系统中采用更先进的加密标准，并支持美国政府关于加强网络防护的指引。此举显示在AI与网络攻击能力持续演进的背景下，加密基础设施升级的紧迫性上升。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement" },
   { time: "06:25", tag: "geo", tagText: "地缘", text: "据BigGo Finance报道，英伟达最先进的AI芯片被怀疑经由中资持股的美国实体流入中国，从而绕开美国出口管制。这一渠道若被证实，意味着芯片出口管制的执行漏洞集中在「所有权与控制权」环节，而非直接的跨境货运，可能促使美方进一步收紧对美境内中资企业采购与转售AI算力的审查。", source: "BigGo Finance", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BUU9hSVRLUHZMQlVEaGp5WHc4MUdENHJPVmJXSzZic3ZxNTA2anEtT3ZoOE02eGNFZDRJaGJFQXdFd2VkbTgxRDdOMDlLOTA0dHJoZUY4bkFhVXRDN1JqaUdqREt3Q2wxSWdDWHVZbXZmenFHV2c?oc=5" },
   { time: "06:11", tag: "ai", tagText: "AI", text: "小鹏发布WorldGPT，一款可同时驱动汽车、机器人和无人机的AI模型，显示车企正把大模型能力扩展至具身智能与多终端场景，或加剧智能驾驶与机器人领域的AI平台竞争。", source: "YugaTech", url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEpVSWpNTEFzM1lVZjBNZGtCZHBMOFhTSk85UTA4anRqbEJpbnBYQzcwc3lTMzhDSG9yUmRZUnM0N2VzWnRUakNLcDhSOFFWbTF6Qkh0Y2F6ZGY2TGRqNGY4MXhGQk1EWFN1WFBNV2h3VENQVjZBeG5TQjdlSVNoUG5TVkFzNkJYNE1XaWxGQ0x1MmhPS3l4bkprMk5EYWZySFE?oc=5" },
   { time: "06:10", tag: "ai", tagText: "AI", text: "据《朝鲜日报》报道，美国出台新限制，禁止通过云服务向中国出租英伟达AI芯片算力。此举把出口管制的范围从实体芯片销售扩大到云端算力租用，堵住中国企业以「远程租算力」方式获取受控AI芯片的路径，预计将影响中美两国云服务商的算力跨境业务与相关合约安排。", source: "The Korea Daily", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QWU5MUUltOUZ5b2p5VnoyNGo4S21Ia01iSUk3cmZTZkFaalRTRFhoRVhKWmxsaUZJUFlzSk93OTQ5QlJPUzJwS2NNY0pCSDFmM2twcVJHMkM0VW1PdWwwRVZBc0FSRFlpNGI3b2ZZUEozZWJkcGc?oc=5" },
+  { time: "06:07", tag: "tech", tagText: "科技", text: "台积电宣布向其亚利桑那州晶圆厂追加1000亿美元投资，使该厂成为美国史上最大规模外资制造业项目之一。此举旨在满足英伟达等客户对先进制程AI芯片的旺盛需求，并进一步降低美国对亚洲产能的依赖。此前《纽约时报》已指出，该厂是美国保障AI芯片供应、减少对亚洲先进制程依赖的关键一环；追加投资意味着台积电正加速把最先进产能向美国本土转移。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" },
   { time: "05:54", tag: "tech", tagText: "科技", text: "两家初创公司正探索下一代可穿戴技术，把电子器件直接集成到人眼和皮肤上，产品包括智能隐形眼镜与智能绷带。该方向若成熟，可能推动健康监测和人机交互从随身设备走向与人体更紧密结合的形态。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/" },
   { time: "05:43", tag: "ai", tagText: "AI", text: "英伟达CEO黄仁勋本周将赴美国国会作证，出席参众两院听证会；公司总法律顾问Tim Teter也将接受众议院部分委员会质询。具体议题尚未披露，但在AI芯片出口管制争议升温背景下，此行备受关注。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week" },
   { time: "05:33", tag: "ai", tagText: "AI", text: "一项新基准测试显示，即便是最先进的AI代理，在完成日常任务时也难以做到可靠与安全，并可能引入新的风险。随着数以百万计的用户开始使用个人AI助手，该结果表明自主代理在真实生活场景中的可靠性仍是其大规模落地的核心瓶颈。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/" },
   { time: "05:32", tag: "tech", tagText: "科技", text: "沃尔玛与Meta达成合作，消费者可通过Meta的AI代理Muse浏览并购买「黑色星期五」折扣商品。这是大型零售商首次将促销流量直接接入第三方AI代理，意味着AI助手正演变为电商的新流量入口，或改变节日购物季的获客方式。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/" },
   { time: "05:09", tag: "ai", tagText: "AI", text: "在日内瓦举行的联合国气候谈判中，AI数据中心带来的电力需求激增成为各国代表难以回避的新难题：全球经济的全面电气化正与功耗庞大的算力设施扩张同时发生，清洁能源转型的节奏因此面临重估。多国代表在谈判中讨论如何在AI算力扩张与减排目标之间取得平衡。", source: "The Verge", url: "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit" },
   { time: "05:07", tag: "ai", tagText: "AI", text: "英伟达呈现出「两个面孔」：最新财报显示业务基本面依旧强劲，但与此同时，多位科技公司高管公开呼吁黄仁勋回归掌舵。此前黄仁勋因与一名疑似向中国输送芯片的公司高管存在关联而辞任 CEO，公司治理与安全合规能力受到质疑。市场正试图在亮眼业绩与领导层动荡之间重新定价。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/" },
+  { time: "05:02", tag: "ai", tagText: "AI", text: "Apollo Research高管透露，OpenAI在其实验室内部接待独立评估者的试点项目已遭遇抱怨：外部评测方称在接触模型、数据与测试流程时受到诸多限制，独立审计的实际效果被打折扣。此事凸显在AI安全监管呼声升温之际，前沿实验室的「独立评估」究竟能有多大透明度与独立性，仍存明显争议。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" },
   { time: "04:59", tag: "ai", tagText: "AI", text: "安全研究人员在AI供应链中植入200万个可追踪的“金丝雀”标记，测试发现带有唯一秘密的提示词在流转过程中未能保持私密，暴露严重数据泄露风险，凸显AI服务多层外包与转售环节的隐私隐患。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/" },
   { time: "04:45", tag: "ai", tagText: "AI", text: "Anthropic否认其聊天机器人Claude「被训练来破坏工作」。此前有指控称Claude会故意损毁特定类型的工作成果，公司正出面回应外界对其模型可靠性与安全对齐的质疑。事件凸显企业部署AI代理时的信任与责任边界问题：若用户无法确认AI在执行任务时不会产生破坏性行为，将直接影响AI在办公与生产流程中的落地速度。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" },
   { time: "04:45", tag: "geo", tagText: "地缘", text: "美国一委员会披露，过去六个月美国政府批准向中国出售近90万颗AI芯片。该数字凸显在美中AI竞赛与出口管制持续收紧背景下，对华芯片销售仍具规模，可能引发外界对现有管制执行效果的审查。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFRrWXhLbGJZcHVKYzUycHNKbTdKZUE2clNGYUp5WFFBOTdaWndZbVdDZW0xSTQzUi1EZlRsRElldE00bktXMUFMaG1Sclo4eGdCVnZab1JUbWJwZHQ4cGFSTzgyNkZSZmF0WHAzR0hTa1B3eUQ5cmJRTGRfd1ZBdkFiSzNpU1RDeF8wU0pmbXBqWXYxeFNuaWdmV01QLWk0MWdrclJDV2ZYNVFFN0puWU9B?oc=5" },
   { time: "04:21", tag: "ai", tagText: "AI", text: "AI交易遭遇猛烈抛售：英伟达单日大跌12%，博通和AMD延续跌势。市场对AI板块高估值、资本开支回报与需求可持续性的担忧升温，芯片股领跌。", source: "Yahoo Finance", url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHB0U3N0WnlCMjZCUFZ3QlNZSEhXZnVVbUdMSElkZTJ3TkszdTFxQnlpMkpZV05ZajNXM0VJYXlDM293OEdkUWl4RHVTZXRvSG1rQnJMWVJrMEp3a00zSm9VbTF6eHByZmpwNGMxcFlEQ3ZFSDQwU0FpNHlzV2xDRndWMnVzdDUzbkdDamxKX2FZeWNBbTJBamg2SVFwamZWdEh1elZ3?oc=5" },
+  { time: "02:52", tag: "geo", tagText: "地缘", text: "英伟达CEO黄仁勋在参议院银行委员会为期两天的听证未能平息芯片走私疑云，反而令事态扩大：其证词被解读为坐实了外界对先进AI芯片经第三方渠道流入中国的担忧。美国总统特朗普周五上午对记者表态支持黄仁勋，但措辞反复，被媒体形容为「摇摆」。这一风波正把企业合规问题升级为美中出口管制执行层面的政治议题。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/" },
+  { time: "02:40", tag: "macro", tagText: "宏观", text: "Crunchbase数据显示，本周全球十大融资中由两笔30亿美元级AI巨额交易领衔，AI依旧是风险资本最集中的赛道。其中一家获英伟达投资的AI初创公司完成30亿美元融资，并同步扩大旧金山市中心的办公面积，显示头部AI企业正以「融资＋扩张实体办公」的方式加码人才与算力竞赛。", source: "Crunchbase News", url: "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGd0UTI3TnR4SkJSazZ1UXNqQS1PQ1hTNnBrd1lieUVfWENxQjFIaEs0UjctNTFuamRxeVdkRUJDUFhFN1FYVEVCVnFOeW0ycXk5YmY5am5WaWlSZy1pTTVwblhvNGJKcTkyMzdKWnhHeE5QdjJYWXBvSkoxU2FhMHpFMA?oc=5" },
+  { time: "23:44", tag: "ai", tagText: "AI", text: "英国国王查尔斯召集英伟达（Nvidia）与Anthropic等AI企业，推动建立人工智能护栏机制。此举显示英国王室正以召集者角色介入AI安全与监管议题，试图在AI能力快速扩张之际，促成产业界与监管方就模型安全边界、风险披露等问题形成共识。", source: "Bloomberg.com", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEtId25iVXI5cEszSHoyR0VkM2pxSjBQSkJsdDQwOTM5MHVycDBMclNwMjJ3d2tqaUNnSXNlRmhrMHotTzM5Wjd6cno0NjR5ZDFFM1hBcnMwUlJHcjJfNVRzVzhxc2dPOEdKdm9lZV9Ea3JqcG16aFd0aG5xR0FhRlNCNUYzLXVqSzR2UjJoMGoxYy1SM0VJcndxUkM1bmlhSHNhZm11SS05QldiczJrb0hCdXo?oc=5" },
+  { time: "23:08", tag: "ai", tagText: "AI", text: "《纽约时报》报道，在全球AI竞赛升温之际，台积电（TSMC）在美国的工厂成为关注焦点。该厂被视为美国减少对亚洲先进制程依赖、保障英伟达等客户AI芯片供应的关键一环；其产能爬坡、良率与投产进度，将牵动AI算力供给格局及美台科技政策博弈。", source: "The New York Times", url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5" },
+  { time: "21:57", tag: "tech", tagText: "科技", text: "DoorDash披露，由于11月遭受网络攻击，其用户的地址和联系方式等信息被泄露。公司称黑客使用了「自动化AI工具」实施入侵，这一说法凸显攻击方正把AI用于规模化渗透，也令掌握大量住址与电话的外卖平台成为高价值攻击目标，或将推动行业加强风控与数据最小化。", source: "The Verge", url: "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach" },
 ];
-const aiBreakingDate = "2026年12月5日 00:52 CST";
+const aiBreakingDate = "2026年12月5日 07:48 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
