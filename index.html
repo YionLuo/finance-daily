@@ -1618,17 +1618,22 @@
 const fearGreedData = {
   score: 39.83,
   rating: "fear",
-  timestamp: "2026-12-04T23:30:00+00:00",
+  timestamp: "2026-12-04T23:59:54+00:00",
   previousClose: 47.11,
   previous1Week: 29.46,
   previous1Month: 34.17,
   previous1Year: 36.03,
-  date: "2026年12月5日 07:48 CST"
+  date: "2026年12月5日 15:27 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "15:26", tag: "ai", tagText: "AI", text: "《华尔街日报》报道OpenAI难以达成第四季度内部营收目标，引发AI交易全面回撤；纳斯达克期货一度跌2.5%，英伟达、甲骨文、AMD、博通、CoreWeave等AI概念股盘前重挫，软银等OpenAI相关投资者大幅下跌，华尔街料低开、债券走强。市场担忧AI商业化速度不足以支撑高估值。", source: "CNBC", url: "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html" },
+  { time: "14:57", tag: "geo", tagText: "地缘", text: "报道称，伊朗无人机袭击科威特美军基地的幸存士兵描述防御薄弱、医疗响应混乱，与陆军“已尽力”的结论相矛盾。该事件可能加剧外界对美军中东防空与应急能力的质疑，并加大伊朗战争相关政治压力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html" },
+  { time: "14:38", tag: "crypto", tagText: "加密", text: "市场担忧AI算力突破将削弱现有加密体系，比特币延续跌势，投资者转向量子安全资产；加密高管警告比特币因无单一决策主体而尤为脆弱，相关风险被视为“生存性”威胁。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5" },
+  { time: "14:03", tag: "macro", tagText: "宏观", text: "印度央行意外加息50个基点，幅度超预期，因通胀风险上升；10月零售通胀达6.09%，多位经济学家预计至2027年中仍将高企。此举凸显印度货币政策在增长与控通胀之间承压。", source: "CNBC", url: "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html" },
+  { time: "13:01", tag: "ai", tagText: "AI", text: "FT报道，AI对法律服务业商业模式的冲击正促使美国律所推迟私募股权交易；投资者要求律所保证能适应新技术并调整计费方式，交易估值与尽职调查因此受阻。", source: "FT", url: "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1" },
   { time: "00:51", tag: "geo", tagText: "地缘", text: "前特朗普顾问、前美国驻联合国大使约翰·博尔顿因离职后保留国防机密信息而面临量刑，检方寻求判处五年监禁。", source: "CNBC", url: "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html" },
   { time: "00:50", tag: "tech", tagText: "科技", text: "特朗普表示，在英伟达CEO黄仁勋的国会作证中“没有看到任何犯罪行为”，并希望国会尽快结束相关听证。黄仁勋此前就与其有婚外情、被怀疑为中国间谍的Alice Huang，以及芯片可能被转移等问题接受参议员质询；相关调查持续对英伟达的中国业务构成政策风险。", source: "CNBC", url: "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html" },
   { time: "23:52", tag: "macro", tagText: "宏观", text: "美国11月非农就业意外减少6,000人，与此前劳动力市场趋稳的迹象相悖，失业率则小幅回落。数据出炉正值下周美联储议息会议前夕，令政策前景更加模糊。当日美债收益率下行，但部分基金经理认为，这更多是股市抛售替美联储完成了“紧缩”，而非疲弱就业数据所致。", source: "CNBC", url: "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html" },
@@ -1644,16 +1649,13 @@ const breakingNews = [
   { time: "22:34", tag: "macro", tagText: "宏观", text: "据报特朗普政府考虑入股英伟达，此前已入股英特尔、MP Materials等被视为对美国技术主导地位至关重要的公司。消息提振英伟达及大盘，市场正评估此类国家持股的历史回报与政策风险。", source: "Bloomberg", url: "https://news.google.com/rss/articles/CBMilAFBVV95cUxNclNneTJUR195RHB5VlFsWE5VSklHR0p0RU5CWS1OQU8xTTRuNi11Q2RKbW1EZkJpUDJ2QVlxODdQZWJVRHcxVEVPQmRGTTZEV3VPM3RaajNmNEpOS1FiZF9tVW9qTTA3SkZlZFVPT2JrQ3A1RXQzd3Axc0hsUTM3VXcwOEFIeXlmQU5yZHlqbGRtckFz?oc=5" },
   { time: "22:33", tag: "geo", tagText: "地缘", text: "以色列亚沙尔党领袖艾森科特在达成多项联合协议后更接近组建政府，他表示将“迅速向议会提交政府方案以供批准”，以色列组阁进程出现实质进展。", source: "Financial Times", url: "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1" },
   { time: "22:32", tag: "ai", tagText: "AI", text: "Anthropic的AI驱动研究发现，美国两项后量子密码标准的数学基础存在理论上的量子计算捷径，但该公司表示目前不构成直接安全威胁，标准机构或需评估长期风险。", source: "CNBC", url: "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html" },
-  { time: "15:26", tag: "ai", tagText: "AI", text: "《华尔街日报》报道OpenAI难以达成第四季度内部营收目标，引发AI交易全面回撤；纳斯达克期货一度跌2.5%，英伟达、甲骨文、AMD、博通、CoreWeave等AI概念股盘前重挫，软银等OpenAI相关投资者大幅下跌，华尔街料低开、债券走强。市场担忧AI商业化速度不足以支撑高估值。", source: "CNBC", url: "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html" },
-  { time: "14:57", tag: "geo", tagText: "地缘", text: "报道称，伊朗无人机袭击科威特美军基地的幸存士兵描述防御薄弱、医疗响应混乱，与陆军“已尽力”的结论相矛盾。该事件可能加剧外界对美军中东防空与应急能力的质疑，并加大伊朗战争相关政治压力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html" },
-  { time: "14:38", tag: "crypto", tagText: "加密", text: "市场担忧AI算力突破将削弱现有加密体系，比特币延续跌势，投资者转向量子安全资产；加密高管警告比特币因无单一决策主体而尤为脆弱，相关风险被视为“生存性”威胁。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5" },
-  { time: "14:03", tag: "macro", tagText: "宏观", text: "印度央行意外加息50个基点，幅度超预期，因通胀风险上升；10月零售通胀达6.09%，多位经济学家预计至2027年中仍将高企。此举凸显印度货币政策在增长与控通胀之间承压。", source: "CNBC", url: "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html" },
-  { time: "13:01", tag: "ai", tagText: "AI", text: "FT报道，AI对法律服务业商业模式的冲击正促使美国律所推迟私募股权交易；投资者要求律所保证能适应新技术并调整计费方式，交易估值与尽职调查因此受阻。", source: "FT", url: "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月5日 07:48 CST";
+const breakingDate = "2026年12月5日 15:27 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "14:08", tag: "tech", tagText: "科技", text: "《华尔街日报》报道，美国国家安全局（NSA）与多家科技巨头呼吁立即采取行动，应对加密技术面临的安全威胁。此举显示，相关风险正在上升，加密安全已从技术议题升级为产业与政策层面的紧迫事项。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUhuQ2V4U0gyT0E3YmZTdFBpRnhDUElhMUtuT0VUZHBIT0tnSDhHdFB6V2NBaExPSVB6aFNrS3VlTVBhaTRCbTlHbFRpM1VnNy1YbjdUYURZQ21xWm5FZ09CYmFzUGhDRk9hZHYycnUzWU5MallYVVdrNVJKb2lWWTk4UmtrSVBzdGp4OUZnNVhKNTduU01rRzN0VjNodXVoZGFGX3d3cXRCRnFuMVE?oc=5" },
+  { time: "09:29", tag: "ai", tagText: "AI", text: "英伟达在最新SEC文件中将季度报告延迟归因于公司治理层面的「高层基调」问题，并承认管理层存在责任；在黄仁勋相关调查持续之际，这一表述令外界对公司内部控制和治理风险更加关注。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/" },
   { time: "06:25", tag: "geo", tagText: "地缘", text: "据BigGo Finance报道，英伟达最先进的AI芯片被怀疑经由中资持股的美国实体流入中国，从而绕开美国出口管制。这一渠道若被证实，意味着芯片出口管制的执行漏洞集中在「所有权与控制权」环节，而非直接的跨境货运，可能促使美方进一步收紧对美境内中资企业采购与转售AI算力的审查。", source: "BigGo Finance", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BUU9hSVRLUHZMQlVEaGp5WHc4MUdENHJPVmJXSzZic3ZxNTA2anEtT3ZoOE02eGNFZDRJaGJFQXdFd2VkbTgxRDdOMDlLOTA0dHJoZUY4bkFhVXRDN1JqaUdqREt3Q2wxSWdDWHVZbXZmenFHV2c?oc=5" },
   { time: "06:11", tag: "ai", tagText: "AI", text: "小鹏发布WorldGPT，一款可同时驱动汽车、机器人和无人机的AI模型，显示车企正把大模型能力扩展至具身智能与多终端场景，或加剧智能驾驶与机器人领域的AI平台竞争。", source: "YugaTech", url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEpVSWpNTEFzM1lVZjBNZGtCZHBMOFhTSk85UTA4anRqbEJpbnBYQzcwc3lTMzhDSG9yUmRZUnM0N2VzWnRUakNLcDhSOFFWbTF6Qkh0Y2F6ZGY2TGRqNGY4MXhGQk1EWFN1WFBNV2h3VENQVjZBeG5TQjdlSVNoUG5TVkFzNkJYNE1XaWxGQ0x1MmhPS3l4bkprMk5EYWZySFE?oc=5" },
   { time: "06:10", tag: "ai", tagText: "AI", text: "据《朝鲜日报》报道，美国出台新限制，禁止通过云服务向中国出租英伟达AI芯片算力。此举把出口管制的范围从实体芯片销售扩大到云端算力租用，堵住中国企业以「远程租算力」方式获取受控AI芯片的路径，预计将影响中美两国云服务商的算力跨境业务与相关合约安排。", source: "The Korea Daily", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QWU5MUUltOUZ5b2p5VnoyNGo4S21Ia01iSUk3cmZTZkFaalRTRFhoRVhKWmxsaUZJUFlzSk93OTQ5QlJPUzJwS2NNY0pCSDFmM2twcVJHMkM0VW1PdWwwRVZBc0FSRFlpNGI3b2ZZUEozZWJkcGc?oc=5" },
@@ -1672,10 +1674,8 @@ const aiBreakingNews = [
   { time: "02:52", tag: "geo", tagText: "地缘", text: "英伟达CEO黄仁勋在参议院银行委员会为期两天的听证未能平息芯片走私疑云，反而令事态扩大：其证词被解读为坐实了外界对先进AI芯片经第三方渠道流入中国的担忧。美国总统特朗普周五上午对记者表态支持黄仁勋，但措辞反复，被媒体形容为「摇摆」。这一风波正把企业合规问题升级为美中出口管制执行层面的政治议题。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/" },
   { time: "02:40", tag: "macro", tagText: "宏观", text: "Crunchbase数据显示，本周全球十大融资中由两笔30亿美元级AI巨额交易领衔，AI依旧是风险资本最集中的赛道。其中一家获英伟达投资的AI初创公司完成30亿美元融资，并同步扩大旧金山市中心的办公面积，显示头部AI企业正以「融资＋扩张实体办公」的方式加码人才与算力竞赛。", source: "Crunchbase News", url: "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGd0UTI3TnR4SkJSazZ1UXNqQS1PQ1hTNnBrd1lieUVfWENxQjFIaEs0UjctNTFuamRxeVdkRUJDUFhFN1FYVEVCVnFOeW0ycXk5YmY5am5WaWlSZy1pTTVwblhvNGJKcTkyMzdKWnhHeE5QdjJYWXBvSkoxU2FhMHpFMA?oc=5" },
   { time: "23:44", tag: "ai", tagText: "AI", text: "英国国王查尔斯召集英伟达（Nvidia）与Anthropic等AI企业，推动建立人工智能护栏机制。此举显示英国王室正以召集者角色介入AI安全与监管议题，试图在AI能力快速扩张之际，促成产业界与监管方就模型安全边界、风险披露等问题形成共识。", source: "Bloomberg.com", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEtId25iVXI5cEszSHoyR0VkM2pxSjBQSkJsdDQwOTM5MHVycDBMclNwMjJ3d2tqaUNnSXNlRmhrMHotTzM5Wjd6cno0NjR5ZDFFM1hBcnMwUlJHcjJfNVRzVzhxc2dPOEdKdm9lZV9Ea3JqcG16aFd0aG5xR0FhRlNCNUYzLXVqSzR2UjJoMGoxYy1SM0VJcndxUkM1bmlhSHNhZm11SS05QldiczJrb0hCdXo?oc=5" },
-  { time: "23:08", tag: "ai", tagText: "AI", text: "《纽约时报》报道，在全球AI竞赛升温之际，台积电（TSMC）在美国的工厂成为关注焦点。该厂被视为美国减少对亚洲先进制程依赖、保障英伟达等客户AI芯片供应的关键一环；其产能爬坡、良率与投产进度，将牵动AI算力供给格局及美台科技政策博弈。", source: "The New York Times", url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSHRCUDYtWURJWVlGZlBRcWxZc0oyb1htWkQxbnY0aThEY2RCaGRlYVFVWlRFemFmSFZsSjdtQUxFV28yblBVaU40bFNYR0xBXzJWcTRpZ2ZJNUtLMHdHWl9mMWUxX3JzZXlad1JUZ0p5eWNHRGVOSE9QdzJSREh6Qk1RSm1WQVgzRFVEampB?oc=5" },
-  { time: "21:57", tag: "tech", tagText: "科技", text: "DoorDash披露，由于11月遭受网络攻击，其用户的地址和联系方式等信息被泄露。公司称黑客使用了「自动化AI工具」实施入侵，这一说法凸显攻击方正把AI用于规模化渗透，也令掌握大量住址与电话的外卖平台成为高价值攻击目标，或将推动行业加强风控与数据最小化。", source: "The Verge", url: "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach" },
 ];
-const aiBreakingDate = "2026年12月5日 07:48 CST";
+const aiBreakingDate = "2026年12月5日 15:27 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
