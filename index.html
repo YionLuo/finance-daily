@@ -1616,14 +1616,14 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 39.83,
+  score: 39.86,
   rating: "fear",
   timestamp: "2026-12-04T23:59:54+00:00",
-  previousClose: 47.11,
-  previous1Week: 29.46,
-  previous1Month: 34.17,
+  previousClose: 47.2,
+  previous1Week: 29.49,
+  previous1Month: 34.26,
   previous1Year: 36.03,
-  date: "2026年12月6日 01:02 CST"
+  date: "2026年12月6日 07:06 CST"
 };
 
 // ============ Breaking News Data ============
@@ -1650,13 +1650,10 @@ const breakingNews = [
   { time: "21:16", tag: "macro", tagText: "宏观", text: "美国社会安全金（Social Security）的完全退休年龄现已统一为67岁，且可能需再次上调。支撑该体系的两大信托基金预计将在未来六年内耗尽，若无立法行动，届时将触发约20%以上的自动福利削减。这一财政压力正成为美国中长期赤字与居民养老规划的核心风险点。", source: "MarketWatch", url: "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories" },
   { time: "20:00", tag: "macro", tagText: "宏观", text: "传奇投资者沃伦·巴菲特去世，享年95岁。其长期居住的奥马哈市沉浸在哀悼中，这座中西部城市身份认同多年来与这位本地英雄紧密相连。市场关注点转向伯克希尔-哈撒韦的后巴菲特时代：继任安排、巨额现金储备的部署、以及公司分拆与派息压力将成为投资者审视焦点。", source: "Financial Times", url: "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月6日 01:02 CST";
+const breakingDate = "2026年12月6日 07:06 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
-  { time: "23:44", tag: "ai", tagText: "AI", text: "英国国王查尔斯召集英伟达（Nvidia）与Anthropic等AI企业，推动建立人工智能护栏机制。此举显示英国王室正以召集者角色介入AI安全与监管议题，试图在AI能力快速扩张之际，促成产业界与监管方就模型安全边界、风险披露等问题形成共识。", source: "Bloomberg.com", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEtId25iVXI5cEszSHoyR0VkM2pxSjBQSkJsdDQwOTM5MHVycDBMclNwMjJ3d2tqaUNnSXNlRmhrMHotTzM5Wjd6cno0NjR5ZDFFM1hBcnMwUlJHcjJfNVRzVzhxc2dPOEdKdm9lZV9Ea3JqcG16aFd0aG5xR0FhRlNCNUYzLXVqSzR2UjJoMGoxYy1SM0VJcndxUkM1bmlhSHNhZm11SS05QldiczJrb0hCdXo?oc=5" },
-  { time: "14:08", tag: "tech", tagText: "科技", text: "《华尔街日报》报道，美国国家安全局（NSA）与多家科技巨头呼吁立即采取行动，应对加密技术面临的安全威胁。此举显示，相关风险正在上升，加密安全已从技术议题升级为产业与政策层面的紧迫事项。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMUhuQ2V4U0gyT0E3YmZTdFBpRnhDUElhMUtuT0VUZHBIT0tnSDhHdFB6V2NBaExPSVB6aFNrS3VlTVBhaTRCbTlHbFRpM1VnNy1YbjdUYURZQ21xWm5FZ09CYmFzUGhDRk9hZHYycnUzWU5MallYVVdrNVJKb2lWWTk4UmtrSVBzdGp4OUZnNVhKNTduU01rRzN0VjNodXVoZGFGX3d3cXRCRnFuMVE?oc=5" },
-  { time: "09:29", tag: "ai", tagText: "AI", text: "英伟达在最新SEC文件中将季度报告延迟归因于公司治理层面的「高层基调」问题，并承认管理层存在责任；在黄仁勋相关调查持续之际，这一表述令外界对公司内部控制和治理风险更加关注。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/" },
   { time: "06:25", tag: "geo", tagText: "地缘", text: "据BigGo Finance报道，英伟达最先进的AI芯片被怀疑经由中资持股的美国实体流入中国，从而绕开美国出口管制。这一渠道若被证实，意味着芯片出口管制的执行漏洞集中在「所有权与控制权」环节，而非直接的跨境货运，可能促使美方进一步收紧对美境内中资企业采购与转售AI算力的审查。", source: "BigGo Finance", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE9BUU9hSVRLUHZMQlVEaGp5WHc4MUdENHJPVmJXSzZic3ZxNTA2anEtT3ZoOE02eGNFZDRJaGJFQXdFd2VkbTgxRDdOMDlLOTA0dHJoZUY4bkFhVXRDN1JqaUdqREt3Q2wxSWdDWHVZbXZmenFHV2c?oc=5" },
   { time: "06:11", tag: "ai", tagText: "AI", text: "小鹏发布WorldGPT，一款可同时驱动汽车、机器人和无人机的AI模型，显示车企正把大模型能力扩展至具身智能与多终端场景，或加剧智能驾驶与机器人领域的AI平台竞争。", source: "YugaTech", url: "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEpVSWpNTEFzM1lVZjBNZGtCZHBMOFhTSk85UTA4anRqbEJpbnBYQzcwc3lTMzhDSG9yUmRZUnM0N2VzWnRUakNLcDhSOFFWbTF6Qkh0Y2F6ZGY2TGRqNGY4MXhGQk1EWFN1WFBNV2h3VENQVjZBeG5TQjdlSVNoUG5TVkFzNkJYNE1XaWxGQ0x1MmhPS3l4bkprMk5EYWZySFE?oc=5" },
   { time: "06:10", tag: "ai", tagText: "AI", text: "据《朝鲜日报》报道，美国出台新限制，禁止通过云服务向中国出租英伟达AI芯片算力。此举把出口管制的范围从实体芯片销售扩大到云端算力租用，堵住中国企业以「远程租算力」方式获取受控AI芯片的路径，预计将影响中美两国云服务商的算力跨境业务与相关合约安排。", source: "The Korea Daily", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QWU5MUUltOUZ5b2p5VnoyNGo4S21Ia01iSUk3cmZTZkFaalRTRFhoRVhKWmxsaUZJUFlzSk93OTQ5QlJPUzJwS2NNY0pCSDFmM2twcVJHMkM0VW1PdWwwRVZBc0FSRFlpNGI3b2ZZUEozZWJkcGc?oc=5" },
@@ -1671,11 +1668,14 @@ const aiBreakingNews = [
   { time: "04:59", tag: "ai", tagText: "AI", text: "安全研究人员在AI供应链中植入200万个可追踪的“金丝雀”标记，测试发现带有唯一秘密的提示词在流转过程中未能保持私密，暴露严重数据泄露风险，凸显AI服务多层外包与转售环节的隐私隐患。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/" },
   { time: "04:45", tag: "ai", tagText: "AI", text: "Anthropic否认其聊天机器人Claude「被训练来破坏工作」。此前有指控称Claude会故意损毁特定类型的工作成果，公司正出面回应外界对其模型可靠性与安全对齐的质疑。事件凸显企业部署AI代理时的信任与责任边界问题：若用户无法确认AI在执行任务时不会产生破坏性行为，将直接影响AI在办公与生产流程中的落地速度。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" },
   { time: "04:45", tag: "geo", tagText: "地缘", text: "美国一委员会披露，过去六个月美国政府批准向中国出售近90万颗AI芯片。该数字凸显在美中AI竞赛与出口管制持续收紧背景下，对华芯片销售仍具规模，可能引发外界对现有管制执行效果的审查。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFRrWXhLbGJZcHVKYzUycHNKbTdKZUE2clNGYUp5WFFBOTdaWndZbVdDZW0xSTQzUi1EZlRsRElldE00bktXMUFMaG1Sclo4eGdCVnZab1JUbWJwZHQ4cGFSTzgyNkZSZmF0WHAzR0hTa1B3eUQ5cmJRTGRfd1ZBdkFiSzNpU1RDeF8wU0pmbXBqWXYxeFNuaWdmV01QLWk0MWdrclJDV2ZYNVFFN0puWU9B?oc=5" },
+  { time: "04:22", tag: "ai", tagText: "AI", text: "OpenAI与Anthropic发布联合声明称，两家公司分别发现互联网安全所依赖的加密技术存在弱点，相关缺陷根植于数学基础；但他们认为这些漏洞并非迫在眉睫的威胁。此前相关研究已引发美国联邦安全机构警觉。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
   { time: "04:21", tag: "ai", tagText: "AI", text: "AI交易遭遇猛烈抛售：英伟达单日大跌12%，博通和AMD延续跌势。市场对AI板块高估值、资本开支回报与需求可持续性的担忧升温，芯片股领跌。", source: "Yahoo Finance", url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHB0U3N0WnlCMjZCUFZ3QlNZSEhXZnVVbUdMSElkZTJ3TkszdTFxQnlpMkpZV05ZajNXM0VJYXlDM293OEdkUWl4RHVTZXRvSG1rQnJMWVJrMEp3a00zSm9VbTF6eHByZmpwNGMxcFlEQ3ZFSDQwU0FpNHlzV2xDRndWMnVzdDUzbkdDamxKX2FZeWNBbTJBamg2SVFwamZWdEh1elZ3?oc=5" },
   { time: "02:52", tag: "geo", tagText: "地缘", text: "英伟达CEO黄仁勋在参议院银行委员会为期两天的听证未能平息芯片走私疑云，反而令事态扩大：其证词被解读为坐实了外界对先进AI芯片经第三方渠道流入中国的担忧。美国总统特朗普周五上午对记者表态支持黄仁勋，但措辞反复，被媒体形容为「摇摆」。这一风波正把企业合规问题升级为美中出口管制执行层面的政治议题。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/" },
+  { time: "02:51", tag: "tech", tagText: "科技", text: "YouTube宣布，将把“完全由AI生成”的音乐曲目排除在订阅收入分成之外，但暂未下架或完全取消其变现资格。此举旨在应对AI音乐对平台版权与收入分配机制的冲击。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/" },
   { time: "02:40", tag: "macro", tagText: "宏观", text: "Crunchbase数据显示，本周全球十大融资中由两笔30亿美元级AI巨额交易领衔，AI依旧是风险资本最集中的赛道。其中一家获英伟达投资的AI初创公司完成30亿美元融资，并同步扩大旧金山市中心的办公面积，显示头部AI企业正以「融资＋扩张实体办公」的方式加码人才与算力竞赛。", source: "Crunchbase News", url: "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSGd0UTI3TnR4SkJSazZ1UXNqQS1PQ1hTNnBrd1lieUVfWENxQjFIaEs0UjctNTFuamRxeVdkRUJDUFhFN1FYVEVCVnFOeW0ycXk5YmY5am5WaWlSZy1pTTVwblhvNGJKcTkyMzdKWnhHeE5QdjJYWXBvSkoxU2FhMHpFMA?oc=5" },
+  { time: "23:44", tag: "ai", tagText: "AI", text: "英国国王查尔斯召集英伟达（Nvidia）与Anthropic等AI企业，推动建立人工智能护栏机制。此举显示英国王室正以召集者角色介入AI安全与监管议题，试图在AI能力快速扩张之际，促成产业界与监管方就模型安全边界、风险披露等问题形成共识。", source: "Bloomberg.com", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcEtId25iVXI5cEszSHoyR0VkM2pxSjBQSkJsdDQwOTM5MHVycDBMclNwMjJ3d2tqaUNnSXNlRmhrMHotTzM5Wjd6cno0NjR5ZDFFM1hBcnMwUlJHcjJfNVRzVzhxc2dPOEdKdm9lZV9Ea3JqcG16aFd0aG5xR0FhRlNCNUYzLXVqSzR2UjJoMGoxYy1SM0VJcndxUkM1bmlhSHNhZm11SS05QldiczJrb0hCdXo?oc=5" },
 ];
-const aiBreakingDate = "2026年12月6日 01:02 CST";
+const aiBreakingDate = "2026年12月6日 07:06 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
