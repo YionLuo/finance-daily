@@ -1616,27 +1616,19 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 28.83,
-  rating: "fear",
-  timestamp: "2026-12-10T09:07:31+00:00",
+  score: 24.11,
+  rating: "extreme fear",
+  timestamp: "2026-12-10T23:59:49+00:00",
   previousClose: 28.83,
   previous1Week: 41.94,
   previous1Month: 37.37,
   previous1Year: 36.37,
-  date: "2026年12月10日 17:23 CST"
+  date: "2026年12月11日 11:15 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
-  { time: "17:16", tag: "geo", tagText: "地缘", text: "美国国务卿卢比奥称乌克兰总统泽连斯基对特朗普政府的支持“不知感恩”，并罕见表态对结束俄乌战争的谈判前景持悲观看法。此番言论凸显华盛顿与基辅之间的裂痕扩大。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html" },
-  { time: "17:07", tag: "macro", tagText: "宏观", text: "美联储如期加息25个基点，但最新利率预测显示后续仍有更多加息，鹰派基调令市场承压：纳指期货跌超1%，标普500与道指期货同步走低。投资者正等待CPI通胀数据公布，并消化数据中心项目延期消息；此前市场一度因英伟达上涨而收复部分跌幅。", source: "CNBC", url: "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" },
-  { time: "15:24", tag: "ai", tagText: "AI", text: "CNBC报道，中国AI模型在第三方评测机构Artificial Analysis的排名中跌出前十，美国竞争对手在性能上全面领先并逐步抹平此前的成本优势，中美AI竞赛格局出现新变化。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html" },
-  { time: "14:22", tag: "tech", tagText: "科技", text: "台积电公布11月营收5619.1亿新台币，同比增长63.5%，显示AI芯片代工需求依旧强劲，为全球半导体与AI产业链提供重要景气度参考。", source: "MLQ.ai", url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGlIOUNDbnRSN2pqdklnbFRnSnJ0aFFoWHBPS2hDNk9kZkxCMWlpUUJoVUR2aEp5RnhTQktXMjc2Ry1hVTJjUG45RkhyanN2X1JvZ1JfWmpzVTNWNnQ3OFhIUk9TT3oxQk40dlAwa0Vwd0s0dHo4bWVXclFfX1NGOVIwZWJkRExhbU5UZmlR" },
-  { time: "13:27", tag: "tech", tagText: "科技", text: "英伟达在延迟提交的10-Q财报中披露，公司因Megaspeed相关事宜收到传票。此前公司因CEO私生活事件曝光而标注“重大缺陷”并错过季报截止期限，消息令其股价承压，并拖累AI交易情绪。", source: "Financial Times", url: "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1" },
-  { time: "13:27", tag: "macro", tagText: "宏观", text: "黄金料将录得2013年以来最差年度表现，但市场人士认为这轮猛烈抛售或已接近极限，正寻找价格底部。此前加息预期升温与美元走强持续压制贵金属。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html" },
-  { time: "13:00", tag: "geo", tagText: "地缘", text: "FT报道，根据与西方伙伴商定的情景，乌克兰与俄罗斯停火后十年的防务重建成本最高可达9000亿美元；若基辅加入北约，这一估算将减半。巨额账单将给欧洲安全架构与财政带来长期压力。", source: "Financial Times", url: "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55" },
-  { time: "11:25", tag: "geo", tagText: "地缘", text: "特朗普表示，尽管民主党人要求撤回美军，但美国不能从伊朗撤军，因为“伊朗永远不能拥有核武器”。与此同时，FT披露美以联手推翻伊朗政权的计划在库尔德地区受挫，美方对伊战略正陷入进退两难。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html" },
   { time: "23:30", tag: "crypto", tagText: "加密", text: "代币化股票平台OKXICE计划周一首秀，尽管其最初拟上市的股票中约90%的公司表示反对；与此同时，纽交所和纳斯达克正调整布局以应对股票代币化新市场。传统交易所、加密平台与上市公司在股权代币化上的监管与利益冲突升温。", source: "CNBC", url: "https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html" },
   { time: "23:29", tag: "macro", tagText: "宏观", text: "美股周五在缩短交易时段中上涨，道指涨约300点，标普500与纳指同步走高，涨势扩散至科技股以外；主要股指有望录得2025年4月以来最佳单周表现。市场在AI板块剧烈波动后迎来反弹，但历史显示快速修正后的反弹未必持久。", source: "CNBC", url: "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html" },
   { time: "23:28", tag: "macro", tagText: "宏观", text: "美国10月职位空缺升至774万个，环比增加21.4万个，创2024年5月以来最高水平，显示劳动力市场韧性仍强，为美联储后续政策路径增添变数。", source: "CNBC", url: "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html" },
@@ -1649,13 +1641,19 @@ const breakingNews = [
   { time: "22:57", tag: "geo", tagText: "地缘", text: "瑞士公投以超过54%的票数通过放宽严格武器出口法，允许向更多目的地出售武器并放宽买方使用限制；此举将扩大瑞士军工出口，但在欧洲安全环境紧张之际引发争议。", source: "Financial Times", url: "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1" },
   { time: "22:49", tag: "tech", tagText: "科技", text: "英伟达CEO黄仁勋在众议院外交事务委员会与中共问题特别委员会闭门作证时称，他不认为曾与其有婚外情的Alice Huang是中国间谍，也未向其提供敏感信息；他还表示英伟达并不认为受限芯片会流入中国，且政府未就疑似间谍一事警告他。", source: "CNBC", url: "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html" },
   { time: "22:47", tag: "tech", tagText: "科技", text: "特斯拉与SpaceX终止潜在合并谈判，双方特别委员会未能就估值等条款达成一致，特斯拉股价随之下跌。分析师称，特斯拉股东与董事会认为公司估值应享有显著溢价，不愿接受低估条款。", source: "CNBC", url: "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html" },
+  { time: "17:16", tag: "geo", tagText: "地缘", text: "美国国务卿卢比奥称乌克兰总统泽连斯基对特朗普政府的支持“不知感恩”，并罕见表态对结束俄乌战争的谈判前景持悲观看法。此番言论凸显华盛顿与基辅之间的裂痕扩大。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html" },
+  { time: "17:07", tag: "macro", tagText: "宏观", text: "美联储如期加息25个基点，但最新利率预测显示后续仍有更多加息，鹰派基调令市场承压：纳指期货跌超1%，标普500与道指期货同步走低。投资者正等待CPI通胀数据公布，并消化数据中心项目延期消息；此前市场一度因英伟达上涨而收复部分跌幅。", source: "CNBC", url: "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" },
+  { time: "15:24", tag: "ai", tagText: "AI", text: "CNBC报道，中国AI模型在第三方评测机构Artificial Analysis的排名中跌出前十，美国竞争对手在性能上全面领先并逐步抹平此前的成本优势，中美AI竞赛格局出现新变化。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html" },
+  { time: "14:22", tag: "tech", tagText: "科技", text: "台积电公布11月营收5619.1亿新台币，同比增长63.5%，显示AI芯片代工需求依旧强劲，为全球半导体与AI产业链提供重要景气度参考。", source: "MLQ.ai", url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGlIOUNDbnRSN2pqdklnbFRnSnJ0aFFoWHBPS2hDNk9kZkxCMWlpUUJoVUR2aEp5RnhTQktXMjc2Ry1hVTJjUG45RkhyanN2X1JvZ1JfWmpzVTNWNnQ3OFhIUk9TT3oxQk40dlAwa0Vwd0s0dHo4bWVXclFfX1NGOVIwZWJkRExhbU5UZmlR" },
+  { time: "13:27", tag: "tech", tagText: "科技", text: "英伟达在延迟提交的10-Q财报中披露，公司因Megaspeed相关事宜收到传票。此前公司因CEO私生活事件曝光而标注“重大缺陷”并错过季报截止期限，消息令其股价承压，并拖累AI交易情绪。", source: "Financial Times", url: "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1" },
+  { time: "13:27", tag: "macro", tagText: "宏观", text: "黄金料将录得2013年以来最差年度表现，但市场人士认为这轮猛烈抛售或已接近极限，正寻找价格底部。此前加息预期升温与美元走强持续压制贵金属。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "FT报道，根据与西方伙伴商定的情景，乌克兰与俄罗斯停火后十年的防务重建成本最高可达9000亿美元；若基辅加入北约，这一估算将减半。巨额账单将给欧洲安全架构与财政带来长期压力。", source: "Financial Times", url: "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55" },
+  { time: "11:25", tag: "geo", tagText: "地缘", text: "特朗普表示，尽管民主党人要求撤回美军，但美国不能从伊朗撤军，因为“伊朗永远不能拥有核武器”。与此同时，FT披露美以联手推翻伊朗政权的计划在库尔德地区受挫，美方对伊战略正陷入进退两难。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html" },
 ];
-const breakingDate = "2026年12月10日 17:23 CST";
+const breakingDate = "2026年12月11日 11:15 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
-  { time: "13:27", tag: "ai", tagText: "AI", text: "马斯克表示，全球每年生产的AI芯片算力约20吉瓦，而他希望将这一规模扩大至50倍。该表态凸显其对AI算力扩张的激进预期，也可能加剧市场对芯片制造、电力供应与资本开支的讨论。", source: "TIKR.com", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUEFrbFVBRzlxVUhQb1VpUW1xZ2NSSEg0aFFTWU82M2liaU94UU0wMDRHbHpNdzUzMHpHREY0UXRBSTVjY2JqOEhJVlA1b0VsU2RhV090b2MwV19zYzl1d1pkV3hDNlliR20wWWZvNUEtcVVZeU9MeWtYQnRnQkh2ZjlYdHlveTRZMU03TFdhODAwQ0NzZUY1M05SLTFMelpncGpDRFNvcmdwcmxIbU15bEQwMA?oc=5" },
-  { time: "13:23", tag: "ai", tagText: "AI", text: "诺贝尔生理学或医学奖得主认为，AI有望成为科学研究的下一项重大突破，但强调这一前景存在前提条件。相关表态显示科学界对AI加速科研发现持谨慎乐观态度。", source: "India Today", url: "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMlpOSW95ZGFneHFDNFAzYldmZGV1bW9oNDN4NGY4WkFCSmJPUWM3RkJpV3Jxb2NCbDlLbm1FRVJ3TkxST0p4T2UyNzk5emY2TEpENzhNR0dFSmNtVzJJMGNLZmx4Zmc1SzJ5aHFobElBb2ZiTE03amdQaHN5Y3lyWXFlTHBaMVNSRUp1YTgwUi1FQVpOZnNJVVNwcGRZOFhJeEJ4UFJwdm9YNGh4NEFlaGxqTGl2R3EtcHJld2lSb3NFV1VlYTR2VWNfekJDZTdpM0lPLXJCM3p4VVVhT1Nhclp6OTNPMjdiRVhvdUFWbzVpRDZrT01GdDhMMUFDa2tVQVpBNdIBigJBVV95cUxQaFNURlhvSGp4bG1taVFhWWtzTWlxVVlNUzBDLTZlMUY1R3hCMHFzOHdDSzRmdXdEQTByM0RncUNwYkROLUFvMlJtYy1oZ2E0d0lnekpVVXVSQmNnaXVkekI2amxCVWRhWVNMZDZKT2YzR0ZUYzZ4bGJqWFBDVlpRVkp1RVJ6b1k1bDAxS1Q2a21nczY3dXgwbWYzbU5vRWRZS1NfOEt5a0tzMW1kRWJDR3E4LV9BbVR4azBUVWtoZklNMmF4cjNzSmlkOHpoQTVzOG13bWJodFo5aWJENW1LX1czRTFDMmttUzZ0MDVVWGwtQlE5TTBIWFUybGNHODNGUzR4ajJVSlVKQQ?oc=5" },
   { time: "05:43", tag: "ai", tagText: "AI", text: "英伟达CEO黄仁勋本周将赴美国国会作证，出席参众两院听证会；公司总法律顾问Tim Teter也将接受众议院部分委员会质询。具体议题尚未披露，但在AI芯片出口管制争议升温背景下，此行备受关注。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week" },
   { time: "05:42", tag: "ai", tagText: "AI", text: "AI编程初创公司Anything在估值达到1亿美元一年后关闭其AI应用构建器，并建议客户迁移至竞争对手Replit。此举反映vibe-coding赛道热度降温与商业化压力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" },
   { time: "05:33", tag: "ai", tagText: "AI", text: "一项新基准测试显示，即便是最先进的AI代理，在完成日常任务时也难以做到可靠与安全，并可能引入新的风险。随着数以百万计的用户开始使用个人AI助手，该结果表明自主代理在真实生活场景中的可靠性仍是其大规模落地的核心瓶颈。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/" },
@@ -1674,8 +1672,10 @@ const aiBreakingNews = [
   { time: "22:09", tag: "ai", tagText: "AI", text: "伦敦证券交易所集团（LSEG）支持初创公司Reflexivity，推动AI代理进入交易台。若落地，可能改变交易流程自动化与金融数据服务竞争格局。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSEJiczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5" },
   { time: "22:00", tag: "tech", tagText: "科技", text: "TechCrunch记者体验Amazon Bee Eclipse：这款常亮粉色AI设备连续四天监听其对话，也监听周围他人，凸显持续在线AI硬件的隐私风险与监管缺口。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/" },
   { time: "20:00", tag: "ai", tagText: "AI", text: "纽约州州长霍赫尔表示，借助AI在数十个州机构推动超过500项监管改革和流程调整，以削减繁文缛节。此举将AI纳入政府治理，也引发透明度与问责讨论。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms" },
+  { time: "13:27", tag: "ai", tagText: "AI", text: "马斯克表示，全球每年生产的AI芯片算力约20吉瓦，而他希望将这一规模扩大至50倍。该表态凸显其对AI算力扩张的激进预期，也可能加剧市场对芯片制造、电力供应与资本开支的讨论。", source: "TIKR.com", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUEFrbFVBRzlxVUhQb1VpUW1xZ2NSSEg0aFFTWU82M2liaU94UU0wMDRHbHpNdzUzMHpHREY0UXRBSTVjY2JqOEhJVlA1b0VsU2RhV090b2MwV19zYzl1d1pkV3hDNlliR20wWWZvNUEtcVVZeU9MeWtYQnRnQkh2ZjlYdHlveTRZMU03TFdhODAwQ0NzZUY1M05SLTFMelpncGpDRFNvcmdwcmxIbU15bEQwMA?oc=5" },
+  { time: "13:23", tag: "ai", tagText: "AI", text: "诺贝尔生理学或医学奖得主认为，AI有望成为科学研究的下一项重大突破，但强调这一前景存在前提条件。相关表态显示科学界对AI加速科研发现持谨慎乐观态度。", source: "India Today", url: "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMlpOSW95ZGFneHFDNFAzYldmZGV1bW9oNDN4NGY4WkFCSmJPUWM3RkJpV3Jxb2NCbDlLbm1FRVJ3TkxST0p4T2UyNzk5emY2TEpENzhNR0dFSmNtVzJJMGNLZmx4Zmc1SzJ5aHFobElBb2ZiTE03amdQaHN5Y3lyWXFlTHBaMVNSRUp1YTgwUi1FQVpOZnNJVVNwcGRZOFhJeEJ4UFJwdm9YNGh4NEFlaGxqTGl2R3EtcHJld2lSb3NFV1VlYTR2VWNfekJDZTdpM0lPLXJCM3p4VVVhT1Nhclp6OTNPMjdiRVhvdUFWbzVpRDZrT01GdDhMMUFDa2tVQVpBNdIBigJBVV95cUxQaFNURlhvSGp4bG1taVFhWWtzTWlxVVlNUzBDLTZlMUY1R3hCMHFzOHdDSzRmdXdEQTByM0RncUNwYkROLUFvMlJtYy1oZ2E0d0lnekpVVXVSQmNnaXVkekI2amxCVWRhWVNMZDZKT2YzR0ZUYzZ4bGJqWFBDVlpRVkp1RVJ6b1k1bDAxS1Q2a21nczY3dXgwbWYzbU5vRWRZS1NfOEt5a0tzMW1kRWJDR3E4LV9BbVR4azBUVWtoZklNMmF4cjNzSmlkOHpoQTVzOG13bWJodFo5aWJENW1LX1czRTFDMmttUzZ0MDVVWGwtQlE5TTBIWFUybGNHODNGUzR4ajJVSlVKQQ?oc=5" },
 ];
-const aiBreakingDate = "2026年12月10日 17:23 CST";
+const aiBreakingDate = "2026年12月11日 11:15 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
