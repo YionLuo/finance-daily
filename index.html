@@ -1616,19 +1616,26 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 23.94,
+  score: 24.37,
   rating: "extreme fear",
-  timestamp: "2026-12-11T15:27:56+00:00",
+  timestamp: "2026-12-11T20:36:00+00:00",
   previousClose: 24.11,
   previous1Week: 33.66,
   previous1Month: 35.94,
   previous1Year: 43.74,
-  date: "2026年12月11日 23:30 CST"
+  date: "2026年12月12日 04:42 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "04:24", tag: "geo", tagText: "地缘", text: "特朗普与普京通话后同意在乌克兰实施“节日停火”，特朗普称通话“富有成效”，俄方将暂停战斗。此举被视为俄乌战争走向降温的关键一步，但停火范围、时长与执行细节仍待明确，后续谈判仍存变数。", source: "Financial Times", url: "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1" },
+  { time: "04:23", tag: "geo", tagText: "地缘", text: "美国对伊朗实施海上封锁，随着德黑兰石油收入枯竭，此举可能引发中东局势进一步升级。分析人士警告，一旦发生重大军事升级，将抹去此前持续压低油价的供应预期，并重塑全球原油市场格局。", source: "CNBC", url: "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html" },
+  { time: "03:52", tag: "macro", tagText: "宏观", text: "芝加哥联储主席古尔斯比担忧通胀“正在恶化”，点名服务业及与AI基建相关项目价格压力；美联储理事沃勒则力主进一步加息。官员们对通胀态度转向强硬，主因是溢出效应，市场对后续加息路径预期随之升温。", source: "CNBC", url: "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html" },
+  { time: "03:48", tag: "tech", tagText: "科技", text: "Netflix以约38亿美元击败亚马逊及Fox-Univision，赢得2030年与2034年世界杯美国转播权，显示流媒体平台正加速进军顶级体育赛事版权，行业竞争格局进一步演变。", source: "CNBC", url: "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html" },
+  { time: "03:00", tag: "ai", tagText: "AI", text: "OpenAI发布最新模型GPT-6.3 Astra，距上一代GPT-6.2 Astra推出仅约一个月，后者因表现不及预期令用户失望。新模型能否挽回口碑、巩固其在日益激烈的AI竞争中的地位备受关注。", source: "CNBC", url: "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html" },
+  { time: "02:15", tag: "geo", tagText: "地缘", text: "加迪·艾森科特在以色列崛起掌权，誓言落实特朗普的加沙和平计划并与阿拉伯公民合作，市场押注伊朗战争有望结束，布伦特与WTI原油价格创11月初以来最大单日跌幅。美方对“后内塔尼亚胡”时代的以色列表示乐观。", source: "MarketWatch", url: "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories" },
+  { time: "01:49", tag: "tech", tagText: "科技", text: "美国大型退休计划提供商Principal Financial遭遇网络安全事件，截至周五已连续第九天导致客户无法访问401(k)账户，美国运通、味好美等多家企业向员工发出服务中断通知，公司股价随之大幅下挫。", source: "MarketWatch", url: "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories" },
   { time: "23:30", tag: "crypto", tagText: "加密", text: "代币化股票平台OKXICE计划周一首秀，尽管其最初拟上市的股票中约90%的公司表示反对；与此同时，纽交所和纳斯达克正调整布局以应对股票代币化新市场。传统交易所、加密平台与上市公司在股权代币化上的监管与利益冲突升温。", source: "CNBC", url: "https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html" },
   { time: "23:29", tag: "macro", tagText: "宏观", text: "美股周五在缩短交易时段中上涨，道指涨约300点，标普500与纳指同步走高，涨势扩散至科技股以外；主要股指有望录得2025年4月以来最佳单周表现。市场在AI板块剧烈波动后迎来反弹，但历史显示快速修正后的反弹未必持久。", source: "CNBC", url: "https://www.cnbc.com/2026/11/26/stock-market-today-live-updates.html" },
   { time: "23:28", tag: "macro", tagText: "宏观", text: "美国10月职位空缺升至774万个，环比增加21.4万个，创2024年5月以来最高水平，显示劳动力市场韧性仍强，为美联储后续政策路径增添变数。", source: "CNBC", url: "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html" },
@@ -1642,18 +1649,15 @@ const breakingNews = [
   { time: "22:49", tag: "tech", tagText: "科技", text: "英伟达CEO黄仁勋在众议院外交事务委员会与中共问题特别委员会闭门作证时称，他不认为曾与其有婚外情的Alice Huang是中国间谍，也未向其提供敏感信息；他还表示英伟达并不认为受限芯片会流入中国，且政府未就疑似间谍一事警告他。", source: "CNBC", url: "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html" },
   { time: "22:47", tag: "tech", tagText: "科技", text: "特斯拉与SpaceX终止潜在合并谈判，双方特别委员会未能就估值等条款达成一致，特斯拉股价随之下跌。分析师称，特斯拉股东与董事会认为公司估值应享有显著溢价，不愿接受低估条款。", source: "CNBC", url: "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html" },
   { time: "17:16", tag: "geo", tagText: "地缘", text: "美国国务卿卢比奥称乌克兰总统泽连斯基对特朗普政府的支持“不知感恩”，并罕见表态对结束俄乌战争的谈判前景持悲观看法。此番言论凸显华盛顿与基辅之间的裂痕扩大。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html" },
-  { time: "17:07", tag: "macro", tagText: "宏观", text: "美联储如期加息25个基点，但最新利率预测显示后续仍有更多加息，鹰派基调令市场承压：纳指期货跌超1%，标普500与道指期货同步走低。投资者正等待CPI通胀数据公布，并消化数据中心项目延期消息；此前市场一度因英伟达上涨而收复部分跌幅。", source: "CNBC", url: "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" },
-  { time: "15:24", tag: "ai", tagText: "AI", text: "CNBC报道，中国AI模型在第三方评测机构Artificial Analysis的排名中跌出前十，美国竞争对手在性能上全面领先并逐步抹平此前的成本优势，中美AI竞赛格局出现新变化。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html" },
-  { time: "14:22", tag: "tech", tagText: "科技", text: "台积电公布11月营收5619.1亿新台币，同比增长63.5%，显示AI芯片代工需求依旧强劲，为全球半导体与AI产业链提供重要景气度参考。", source: "MLQ.ai", url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGlIOUNDbnRSN2pqdklnbFRnSnJ0aFFoWHBPS2hDNk9kZkxCMWlpUUJoVUR2aEp5RnhTQktXMjc2Ry1hVTJjUG45RkhyanN2X1JvZ1JfWmpzVTNWNnQ3OFhIUk9TT3oxQk40dlAwa0Vwd0s0dHo4bWVXclFfX1NGOVIwZWJkRExhbU5UZmlR" },
-  { time: "13:27", tag: "tech", tagText: "科技", text: "英伟达在延迟提交的10-Q财报中披露，公司因Megaspeed相关事宜收到传票。此前公司因CEO私生活事件曝光而标注“重大缺陷”并错过季报截止期限，消息令其股价承压，并拖累AI交易情绪。", source: "Financial Times", url: "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1" },
-  { time: "13:27", tag: "macro", tagText: "宏观", text: "黄金料将录得2013年以来最差年度表现，但市场人士认为这轮猛烈抛售或已接近极限，正寻找价格底部。此前加息预期升温与美元走强持续压制贵金属。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html" },
-  { time: "13:00", tag: "geo", tagText: "地缘", text: "FT报道，根据与西方伙伴商定的情景，乌克兰与俄罗斯停火后十年的防务重建成本最高可达9000亿美元；若基辅加入北约，这一估算将减半。巨额账单将给欧洲安全架构与财政带来长期压力。", source: "Financial Times", url: "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55" },
-  { time: "11:25", tag: "geo", tagText: "地缘", text: "特朗普表示，尽管民主党人要求撤回美军，但美国不能从伊朗撤军，因为“伊朗永远不能拥有核武器”。与此同时，FT披露美以联手推翻伊朗政权的计划在库尔德地区受挫，美方对伊战略正陷入进退两难。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html" },
 ];
-const breakingDate = "2026年12月11日 23:30 CST";
+const breakingDate = "2026年12月12日 04:42 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "03:00", tag: "ai", tagText: "AI", text: "OpenAI 推出新一代旗舰模型 GPT-6.3 Astra，公司称这是其首个能原生感知音频与视频的模型，不再依赖过去频繁失效的外部工具，整体效率更高。此举意味着多模态能力从「拼接工具」转向模型内生，将直接冲击视频理解、实时语音交互及多模态应用生态的竞争格局。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra" },
+  { time: "00:10", tag: "tech", tagText: "科技", text: "受 SpaceX 工程思路启发的热泵初创公司 Karman 完成 3.2 亿美元融资，用于为数据中心散热。其 HPU 单机可搬运 10 兆瓦热量，公司称一台可替代五台传统冷水机组，同时省电约 10%。在AI算力扩张推高数据中心功耗与散热瓶颈的背景下，该笔融资显示资本正加速涌入算力基础设施的能效环节。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/" },
+  { time: "00:05", tag: "ai", tagText: "AI", text: "TechCrunch 报道，美国官员正探讨对 AI 行业实施「软国有化」，但安全审查成为现实障碍：外籍身份、药物使用经历与非传统生活方式，都可能令硅谷最抢手的 AI 人才难以通过安全许可审查。这凸显政府深度介入前沿AI后，人才流动、隐私边界与国家安全要求之间的结构性冲突。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/" },
+  { time: "23:49", tag: "geo", tagText: "地缘", text: "据朝鲜日报报道，英伟达正转向以「租赁」方式提供 AI 芯片，以替代直接销售，从而掌握芯片的实际位置与使用方，防止其经灰色渠道流入中国。该模式若推广，将改变AI算力的交付与计价方式，也反映在出口管制持续收紧下，芯片厂商被迫以服务化手段承接合规责任。", source: "조선일보", url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdlB5MzdMNExkamVXVzc2NXdJUlZlTG51RkFaZ0FrM2dyNXJDQkdWUHlwZXNWRFFRN0JrZ3paYk9iQTRub1ltc0NGZGVtdnhNZG1KSy0yNEZJN3JYSnZqMGZSQlBwSTJ5TEpxbFE0TTI3bzlSc2RLaVYtak5lRGZ0bnNwWklwLWRF?oc=5" },
   { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
   { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
   { time: "22:09", tag: "ai", tagText: "AI", text: "伦敦证券交易所集团（LSEG）支持初创公司Reflexivity，推动AI代理进入交易台。若落地，可能改变交易流程自动化与金融数据服务竞争格局。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSEJiczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5" },
@@ -1670,12 +1674,8 @@ const aiBreakingNews = [
   { time: "05:32", tag: "tech", tagText: "科技", text: "沃尔玛与Meta达成合作，消费者可通过Meta的AI代理Muse浏览并购买「黑色星期五」折扣商品。这是大型零售商首次将促销流量直接接入第三方AI代理，意味着AI助手正演变为电商的新流量入口，或改变节日购物季的获客方式。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/" },
   { time: "05:23", tag: "geo", tagText: "地缘", text: "TechCrunch报道，DeepSeek称其在2024年训练前沿大模型时，使用了受英伟达与中国政府秘密协议约束的技术。该协议据称帮助中国AI实验室缩小与美国的差距，若属实将引发美国出口管制与国安审查。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/" },
   { time: "05:09", tag: "ai", tagText: "AI", text: "在日内瓦举行的联合国气候谈判中，AI数据中心带来的电力需求激增成为各国代表难以回避的新难题：全球经济的全面电气化正与功耗庞大的算力设施扩张同时发生，清洁能源转型的节奏因此面临重估。多国代表在谈判中讨论如何在AI算力扩张与减排目标之间取得平衡。", source: "The Verge", url: "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit" },
-  { time: "05:07", tag: "ai", tagText: "AI", text: "英伟达呈现出「两个面孔」：最新财报显示业务基本面依旧强劲，但与此同时，多位科技公司高管公开呼吁黄仁勋回归掌舵。此前黄仁勋因与一名疑似向中国输送芯片的公司高管存在关联而辞任 CEO，公司治理与安全合规能力受到质疑。市场正试图在亮眼业绩与领导层动荡之间重新定价。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/" },
-  { time: "05:02", tag: "ai", tagText: "AI", text: "Apollo Research高管透露，OpenAI在其实验室内部接待独立评估者的试点项目已遭遇抱怨：外部评测方称在接触模型、数据与测试流程时受到诸多限制，独立审计的实际效果被打折扣。此事凸显在AI安全监管呼声升温之际，前沿实验室的「独立评估」究竟能有多大透明度与独立性，仍存明显争议。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" },
-  { time: "04:59", tag: "ai", tagText: "AI", text: "安全研究人员在AI供应链中植入200万个可追踪的“金丝雀”标记，测试发现带有唯一秘密的提示词在流转过程中未能保持私密，暴露严重数据泄露风险，凸显AI服务多层外包与转售环节的隐私隐患。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/" },
-  { time: "04:45", tag: "ai", tagText: "AI", text: "Anthropic否认其聊天机器人Claude「被训练来破坏工作」。此前有指控称Claude会故意损毁特定类型的工作成果，公司正出面回应外界对其模型可靠性与安全对齐的质疑。事件凸显企业部署AI代理时的信任与责任边界问题：若用户无法确认AI在执行任务时不会产生破坏性行为，将直接影响AI在办公与生产流程中的落地速度。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" },
 ];
-const aiBreakingDate = "2026年12月11日 23:30 CST";
+const aiBreakingDate = "2026年12月12日 04:42 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
