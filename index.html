@@ -1616,14 +1616,14 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 24.11,
+  score: 23.94,
   rating: "extreme fear",
-  timestamp: "2026-12-10T23:59:49+00:00",
-  previousClose: 28.83,
-  previous1Week: 41.94,
-  previous1Month: 37.37,
-  previous1Year: 36.37,
-  date: "2026年12月11日 11:15 CST"
+  timestamp: "2026-12-11T15:27:56+00:00",
+  previousClose: 24.11,
+  previous1Week: 33.66,
+  previous1Month: 35.94,
+  previous1Year: 43.74,
+  date: "2026年12月11日 23:30 CST"
 };
 
 // ============ Breaking News Data ============
@@ -1650,10 +1650,20 @@ const breakingNews = [
   { time: "13:00", tag: "geo", tagText: "地缘", text: "FT报道，根据与西方伙伴商定的情景，乌克兰与俄罗斯停火后十年的防务重建成本最高可达9000亿美元；若基辅加入北约，这一估算将减半。巨额账单将给欧洲安全架构与财政带来长期压力。", source: "Financial Times", url: "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55" },
   { time: "11:25", tag: "geo", tagText: "地缘", text: "特朗普表示，尽管民主党人要求撤回美军，但美国不能从伊朗撤军，因为“伊朗永远不能拥有核武器”。与此同时，FT披露美以联手推翻伊朗政权的计划在库尔德地区受挫，美方对伊战略正陷入进退两难。", source: "CNBC", url: "https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html" },
 ];
-const breakingDate = "2026年12月11日 11:15 CST";
+const breakingDate = "2026年12月11日 23:30 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
+  { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
+  { time: "22:09", tag: "ai", tagText: "AI", text: "伦敦证券交易所集团（LSEG）支持初创公司Reflexivity，推动AI代理进入交易台。若落地，可能改变交易流程自动化与金融数据服务竞争格局。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSEJiczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5" },
+  { time: "22:02", tag: "ai", tagText: "AI", text: "AI安全初创公司Runlayer完成9000万美元融资。在AI代理大规模落地、模型与数据供应链风险频发的背景下，AI安全赛道持续获得资本加注，反映市场对企业级AI防护与合规需求的预期上升。", source: "SC Media", url: "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlc0S1VLdlQwMmhBTnRjOEZ0OE9oNzlfMUVKRDd6ZHFBMklMNmlMSEM0RThHZVIwQ0xfMmg3Rl9pN1NZblJNdkRoalhzdzhNZTctT0owTkxRVXREYWVVVEFid1J0Ul9rUHVreUk3QzVQeHVPMnU5LVBDbDBCZHdwZkJtMVByd1JOa05wVGhEdzFadm16Q0RGWWtmcw?oc=5" },
+  { time: "22:00", tag: "tech", tagText: "科技", text: "TechCrunch记者体验Amazon Bee Eclipse：这款常亮粉色AI设备连续四天监听其对话，也监听周围他人，凸显持续在线AI硬件的隐私风险与监管缺口。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/" },
+  { time: "21:00", tag: "ai", tagText: "AI", text: "美国参议员伊丽莎白·沃伦（Elizabeth Warren）即将出任参议院银行委员会主席，她表示将动用这一权力整顿AI行业，并不排除以刑事责任威胁企业高管。此举意味着AI监管压力可能从听证与立法层面升级为实质性调查与执法，对大型AI公司的合规架构和高管责任边界构成新的不确定性。", source: "AI | The Verge", url: "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang" },
+  { time: "20:00", tag: "ai", tagText: "AI", text: "纽约州州长霍赫尔表示，借助AI在数十个州机构推动超过500项监管改革和流程调整，以削减繁文缛节。此举将AI纳入政府治理，也引发透明度与问责讨论。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms" },
+  { time: "19:45", tag: "tech", tagText: "科技", text: "报道指出，英伟达自身并不生产芯片，而是管理一条高度分散的全球供应链，这使其在出口管制与合规审查趋严的背景下难以掌握芯片最终流向。如何在代工、封测、分销等环节实现可追溯，已成为其应对监管与地缘政治风险的关键问题。", source: "The American Bazaar", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUUh1M1FnT2dIcUlKSncySF84T2p6aExyM3hIdmVfNzhsRjBPMHFTRXR5ekVQOXJXYUVVVlVWd3VCeVpZNnVwTzhjSjF5Z25ScVRTVGcxY3BJMF9BOVM5OGVET2JlS1B1TnhTc05YdXF6bU8tbmIzRDBBUzBJSXV2bkhLODRWS3ZmYmo2ZDZvOGJJQmY1Ym5KWGpWRGRabmg4YUh2RnJaWkNHY3F6Y0hMX2NMYXM?oc=5" },
+  { time: "13:27", tag: "ai", tagText: "AI", text: "马斯克表示，全球每年生产的AI芯片算力约20吉瓦，而他希望将这一规模扩大至50倍。该表态凸显其对AI算力扩张的激进预期，也可能加剧市场对芯片制造、电力供应与资本开支的讨论。", source: "TIKR.com", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUEFrbFVBRzlxVUhQb1VpUW1xZ2NSSEg0aFFTWU82M2liaU94UU0wMDRHbHpNdzUzMHpHREY0UXRBSTVjY2JqOEhJVlA1b0VsU2RhV090b2MwV19zYzl1d1pkV3hDNlliR20wWWZvNUEtcVVZeU9MeWtYQnRnQkh2ZjlYdHlveTRZMU03TFdhODAwQ0NzZUY1M05SLTFMelpncGpDRFNvcmdwcmxIbU15bEQwMA?oc=5" },
+  { time: "13:23", tag: "ai", tagText: "AI", text: "诺贝尔生理学或医学奖得主认为，AI有望成为科学研究的下一项重大突破，但强调这一前景存在前提条件。相关表态显示科学界对AI加速科研发现持谨慎乐观态度。", source: "India Today", url: "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMlpOSW95ZGFneHFDNFAzYldmZGV1bW9oNDN4NGY4WkFCSmJPUWM3RkJpV3Jxb2NCbDlLbm1FRVJ3TkxST0p4T2UyNzk5emY2TEpENzhNR0dFSmNtVzJJMGNLZmx4Zmc1SzJ5aHFobElBb2ZiTE03amdQaHN5Y3lyWXFlTHBaMVNSRUp1YTgwUi1FQVpOZnNJVVNwcGRZOFhJeEJ4UFJwdm9YNGh4NEFlaGxqTGl2R3EtcHJld2lSb3NFV1VlYTR2VWNfekJDZTdpM0lPLXJCM3p4VVVhT1Nhclp6OTNPMjdiRVhvdUFWbzVpRDZrT01GdDhMMUFDa2tVQVpBNdIBigJBVV95cUxQaFNURlhvSGp4bG1taVFhWWtzTWlxVVlNUzBDLTZlMUY1R3hCMHFzOHdDSzRmdXdEQTByM0RncUNwYkROLUFvMlJtYy1oZ2E0d0lnekpVVXVSQmNnaXVkekI2amxCVWRhWVNMZDZKT2YzR0ZUYzZ4bGJqWFBDVlpRVkp1RVJ6b1k1bDAxS1Q2a21nczY3dXgwbWYzbU5vRWRZS1NfOEt5a0tzMW1kRWJDR3E4LV9BbVR4azBUVWtoZklNMmF4cjNzSmlkOHpoQTVzOG13bWJodFo5aWJENW1LX1czRTFDMmttUzZ0MDVVWGwtQlE5TTBIWFUybGNHODNGUzR4ajJVSlVKQQ?oc=5" },
   { time: "05:43", tag: "ai", tagText: "AI", text: "英伟达CEO黄仁勋本周将赴美国国会作证，出席参众两院听证会；公司总法律顾问Tim Teter也将接受众议院部分委员会质询。具体议题尚未披露，但在AI芯片出口管制争议升温背景下，此行备受关注。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week" },
   { time: "05:42", tag: "ai", tagText: "AI", text: "AI编程初创公司Anything在估值达到1亿美元一年后关闭其AI应用构建器，并建议客户迁移至竞争对手Replit。此举反映vibe-coding赛道热度降温与商业化压力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" },
   { time: "05:33", tag: "ai", tagText: "AI", text: "一项新基准测试显示，即便是最先进的AI代理，在完成日常任务时也难以做到可靠与安全，并可能引入新的风险。随着数以百万计的用户开始使用个人AI助手，该结果表明自主代理在真实生活场景中的可靠性仍是其大规模落地的核心瓶颈。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/" },
@@ -1664,18 +1674,8 @@ const aiBreakingNews = [
   { time: "05:02", tag: "ai", tagText: "AI", text: "Apollo Research高管透露，OpenAI在其实验室内部接待独立评估者的试点项目已遭遇抱怨：外部评测方称在接触模型、数据与测试流程时受到诸多限制，独立审计的实际效果被打折扣。此事凸显在AI安全监管呼声升温之际，前沿实验室的「独立评估」究竟能有多大透明度与独立性，仍存明显争议。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" },
   { time: "04:59", tag: "ai", tagText: "AI", text: "安全研究人员在AI供应链中植入200万个可追踪的“金丝雀”标记，测试发现带有唯一秘密的提示词在流转过程中未能保持私密，暴露严重数据泄露风险，凸显AI服务多层外包与转售环节的隐私隐患。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/" },
   { time: "04:45", tag: "ai", tagText: "AI", text: "Anthropic否认其聊天机器人Claude「被训练来破坏工作」。此前有指控称Claude会故意损毁特定类型的工作成果，公司正出面回应外界对其模型可靠性与安全对齐的质疑。事件凸显企业部署AI代理时的信任与责任边界问题：若用户无法确认AI在执行任务时不会产生破坏性行为，将直接影响AI在办公与生产流程中的落地速度。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" },
-  { time: "04:45", tag: "geo", tagText: "地缘", text: "美国一委员会披露，过去六个月美国政府批准向中国出售近90万颗AI芯片。该数字凸显在美中AI竞赛与出口管制持续收紧背景下，对华芯片销售仍具规模，可能引发外界对现有管制执行效果的审查。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFRrWXhLbGJZcHVKYzUycHNKbTdKZUE2clNGYUp5WFFBOTdaWndZbVdDZW0xSTQzUi1EZlRsRElldE00bktXMUFMaG1Sclo4eGdCVnZab1JUbWJwZHQ4cGFSTzgyNkZSZmF0WHAzR0hTa1B3eUQ5cmJRTGRfd1ZBdkFiSzNpU1RDeF8wU0pmbXBqWXYxeFNuaWdmV01QLWk0MWdrclJDV2ZYNVFFN0puWU9B?oc=5" },
-  { time: "04:29", tag: "ai", tagText: "AI", text: "美国司法部长Todd Blanche在多个周日新闻节目中为英伟达辩护，称不认为英伟达犯下任何罪行。在AI芯片出口管制与相关争议升温之际，监管高层表态可能影响市场对英伟达法律风险的判断。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/" },
-  { time: "04:22", tag: "ai", tagText: "AI", text: "OpenAI与Anthropic发布联合声明称，两家公司分别发现互联网安全所依赖的加密技术存在弱点，相关缺陷根植于数学基础；但他们认为这些漏洞并非迫在眉睫的威胁。此前相关研究已引发美国联邦安全机构警觉。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/" },
-  { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
-  { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
-  { time: "22:09", tag: "ai", tagText: "AI", text: "伦敦证券交易所集团（LSEG）支持初创公司Reflexivity，推动AI代理进入交易台。若落地，可能改变交易流程自动化与金融数据服务竞争格局。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSEJiczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5" },
-  { time: "22:00", tag: "tech", tagText: "科技", text: "TechCrunch记者体验Amazon Bee Eclipse：这款常亮粉色AI设备连续四天监听其对话，也监听周围他人，凸显持续在线AI硬件的隐私风险与监管缺口。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/" },
-  { time: "20:00", tag: "ai", tagText: "AI", text: "纽约州州长霍赫尔表示，借助AI在数十个州机构推动超过500项监管改革和流程调整，以削减繁文缛节。此举将AI纳入政府治理，也引发透明度与问责讨论。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms" },
-  { time: "13:27", tag: "ai", tagText: "AI", text: "马斯克表示，全球每年生产的AI芯片算力约20吉瓦，而他希望将这一规模扩大至50倍。该表态凸显其对AI算力扩张的激进预期，也可能加剧市场对芯片制造、电力供应与资本开支的讨论。", source: "TIKR.com", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUEFrbFVBRzlxVUhQb1VpUW1xZ2NSSEg0aFFTWU82M2liaU94UU0wMDRHbHpNdzUzMHpHREY0UXRBSTVjY2JqOEhJVlA1b0VsU2RhV090b2MwV19zYzl1d1pkV3hDNlliR20wWWZvNUEtcVVZeU9MeWtYQnRnQkh2ZjlYdHlveTRZMU03TFdhODAwQ0NzZUY1M05SLTFMelpncGpDRFNvcmdwcmxIbU15bEQwMA?oc=5" },
-  { time: "13:23", tag: "ai", tagText: "AI", text: "诺贝尔生理学或医学奖得主认为，AI有望成为科学研究的下一项重大突破，但强调这一前景存在前提条件。相关表态显示科学界对AI加速科研发现持谨慎乐观态度。", source: "India Today", url: "https://news.google.com/rss/articles/CBMihAJBVV95cUxNMlpOSW95ZGFneHFDNFAzYldmZGV1bW9oNDN4NGY4WkFCSmJPUWM3RkJpV3Jxb2NCbDlLbm1FRVJ3TkxST0p4T2UyNzk5emY2TEpENzhNR0dFSmNtVzJJMGNLZmx4Zmc1SzJ5aHFobElBb2ZiTE03amdQaHN5Y3lyWXFlTHBaMVNSRUp1YTgwUi1FQVpOZnNJVVNwcGRZOFhJeEJ4UFJwdm9YNGh4NEFlaGxqTGl2R3EtcHJld2lSb3NFV1VlYTR2VWNfekJDZTdpM0lPLXJCM3p4VVVhT1Nhclp6OTNPMjdiRVhvdUFWbzVpRDZrT01GdDhMMUFDa2tVQVpBNdIBigJBVV95cUxQaFNURlhvSGp4bG1taVFhWWtzTWlxVVlNUzBDLTZlMUY1R3hCMHFzOHdDSzRmdXdEQTByM0RncUNwYkROLUFvMlJtYy1oZ2E0d0lnekpVVXVSQmNnaXVkekI2amxCVWRhWVNMZDZKT2YzR0ZUYzZ4bGJqWFBDVlpRVkp1RVJ6b1k1bDAxS1Q2a21nczY3dXgwbWYzbU5vRWRZS1NfOEt5a0tzMW1kRWJDR3E4LV9BbVR4azBUVWtoZklNMmF4cjNzSmlkOHpoQTVzOG13bWJodFo5aWJENW1LX1czRTFDMmttUzZ0MDVVWGwtQlE5TTBIWFUybGNHODNGUzR4ajJVSlVKQQ?oc=5" },
 ];
-const aiBreakingDate = "2026年12月11日 11:15 CST";
+const aiBreakingDate = "2026年12月11日 23:30 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
