@@ -1616,14 +1616,14 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 21.89,
+  score: 22.57,
   rating: "extreme fear",
-  timestamp: "2026-12-16T15:26:34+00:00",
+  timestamp: "2026-12-16T21:22:17+00:00",
   previousClose: 22.09,
   previous1Week: 27.91,
   previous1Month: 31.07,
   previous1Year: 46.4,
-  date: "2026年12月16日 23:27 CST"
+  date: "2026年12月17日 05:39 CST"
 };
 
 // ============ Breaking News Data ============
@@ -1650,10 +1650,17 @@ const breakingNews = [
   { time: "07:51", tag: "ai", tagText: "AI", text: "甲骨文季度业绩与指引双超预期，云业务收入同比大增80%；公司数据中心建设与上线进度快于预期，被视为对AI交易的一大利好，股价盘后走强。", source: "CNBC", url: "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html" },
   { time: "07:36", tag: "macro", tagText: "宏观", text: "巴菲特遗嘱细节曝光：约1600亿美元身家的绝大部分将捐给慈善机构，仅向亲友留下约1.8亿美元告别馈赠。遗嘱安排折射出其核心圈子，其分配思路与其投资决策一脉相承。", source: "Financial Times", url: "https://www.ft.com/content/89fc72f9-fd48-4224-a400-2d68bbae7ee2?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月16日 23:27 CST";
+const breakingDate = "2026年12月17日 05:39 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "05:34", tag: "ai", tagText: "AI", text: "英伟达推出首个开放权重决策模型，加入挑战Jev的竞争。报道称，尽管外界关注其CEO处境，英伟达员工仍在持续交付产品。该模型或推动决策型AI应用发展，并拓展英伟达在模型层的布局。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/" },
+  { time: "05:33", tag: "ai", tagText: "AI", text: "一项新基准测试显示，即便是最先进的AI代理，在完成日常任务时也难以做到可靠与安全，并可能引入新的风险。随着数以百万计的用户开始使用个人AI助手，该结果表明自主代理在真实生活场景中的可靠性仍是其大规模落地的核心瓶颈。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/" },
+  { time: "05:05", tag: "geo", tagText: "地缘", text: "中国称特朗普在G20峰会后承诺在芯片领域“合作”，英伟达领涨半导体股；特朗普同时为黄仁勋辩护，称应“让他回去造芯片”。黄仁勋此前因涉中国间谍的婚外情指控辞职并复职，相关丑闻时间线仍在更新。", source: "Yahoo Finance", url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5" },
+  { time: "03:13", tag: "ai", tagText: "AI", text: "网络安全初创公司Cyera以200亿美元估值融资10亿美元，其平台用于帮助企业监控和审批AI代理行为，显示代理安全赛道正获资本高度关注。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/" },
+  { time: "02:27", tag: "macro", tagText: "宏观", text: "美联储理事鲍曼警告，AI数据中心建设中的循环融资模式可能威胁金融稳定。", source: "Startup Fortune", url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmJSc3ZkU1liNzF4YzV3NmNnYmg3QW1OOXFLQlRyQTZPdFdUaFBlc1d0Rmp6WjFqS1RucV92aVlqa25yYkdfa2RQTThXVDlONlZ4TllybHVwam4zTXN0bEYxbDFTNXhsTkZRQ1hsRzJMU1hydWpyWXhkdjI1YzhnWjB6ck9JWDhUN3IzSTVXUTFxZXFIQmxOeEZZV3dacFJNRFJoUnl1T2VrZVFURDBQZA?oc=5" },
+  { time: "01:39", tag: "tech", tagText: "科技", text: "谷歌与FTC达成10亿美元和解，撤销此前要求学校产品启用AI摘要的政策，并将允许学校在Search中关闭AI功能。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/" },
+  { time: "23:54", tag: "tech", tagText: "科技", text: "金融运营平台Ramp融资30亿美元，估值达780亿美元，较6个月前近乎翻倍；公司计划扩展其平台及AI工具套件。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/" },
   { time: "23:11", tag: "tech", tagText: "科技", text: "英伟达 reportedly 暂停向中国发运多款AI芯片，尽管按现行美国出口管制法律技术上仍被允许销售。此举可能影响中国AI算力供给与英伟达在华收入，也凸显出口管制与企业合规之间的张力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" },
   { time: "23:00", tag: "ai", tagText: "AI", text: "研究人员发现，像俄罗斯方块这样的电子游戏可作为一种非常规工具，帮助抵御日益增长的AI驱动网络攻击。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" },
   { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
@@ -1667,15 +1674,8 @@ const aiBreakingNews = [
   { time: "08:46", tag: "ai", tagText: "AI", text: "印度AI投资公司Mettle完成首期基金募集，规模达3.35亿美元，将重点投资印度本土AI初创企业。此举显示全球资本正加速布局印度AI生态，或推动当地基础模型、应用及算力基础设施发展。", source: "Bloomberg", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXhSVkd4OTJvbnFxS0lRMktKMXR1WUE1RU15OVgtOU1XM2Nrck83cUk4RlpRQ3Y5UDl4UXZERllFUXZVdzd1MnA1LXcxcUtMUlhoLTJIV2Yzb21aSG56UDZ6SVpGMWNrNm9KVjczWElZTDliRkZ5YkdQUHd2RmdadzRLV1p6OFZlVEYta1dOTWw2ZWhBYVZHNkxQcTBlVU91a05XVzBGZVc0bFphRVJQbFA1WQ?oc=5" },
   { time: "08:46", tag: "ai", tagText: "AI", text: "甲骨文回应AI泡沫质疑，称其AI基础设施扩建到2030年「资金完全充足」，并以剩余履约义务（RPO）佐证需求；但报道指出，其资本开支与已确认收入之间仍存在明显缺口，市场对AI基建融资可持续性的争论未止。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/" },
   { time: "08:03", tag: "tech", tagText: "科技", text: "BBC报道，多家竞争对手正从英伟达手中蚕食市场份额，反映AI芯片竞争格局趋于多元；在定制ASIC、云厂商自研芯片与租赁模式并行的背景下，英伟达GPU的主导地位面临更实质挑战。", source: "BBC", url: "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZUpuSXp2ZHFKSGw0MHZxNS1KV3JqNXFhRHFzYVhKLWRMbG5qM2pHaU4yT2JfbGtuOTd1a1F0OVZPZEpuanJxVzc1cFpnUDN3eTd1SHFiX1huOWM?oc=5" },
-  { time: "07:48", tag: "ai", tagText: "AI", text: "美国保险巨头Allstate承认，此前大规模技术系统中断由AI驱动的网络攻击造成。公司称仍在调查事件范围和影响，但预计不会产生重大财务影响。事件凸显AI赋能攻击对关键企业系统的现实威胁。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" },
-  { time: "07:35", tag: "ai", tagText: "AI", text: "OpenAI模型安全审计合作方之一Goodfire完成2亿美元融资，估值达21亿美元。该公司成立于2024年，近期被OpenAI选中协助理解和控制其强大模型，反映AI可解释性与安全控制赛道获资本高度关注。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/" },
-  { time: "05:45", tag: "tech", tagText: "科技", text: "谷歌在macOS版Gemini应用中免费开放“电脑使用”功能，可让Gemini在后台窗口处理重复性或繁琐的桌面任务，并提供实时预览。此举将代理式AI推向普通Mac用户，加剧桌面端AI助手竞争。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free" },
-  { time: "05:43", tag: "ai", tagText: "AI", text: "英伟达CEO黄仁勋本周将赴美国国会作证，出席参众两院听证会；公司总法律顾问Tim Teter也将接受众议院部分委员会质询。具体议题尚未披露，但在AI芯片出口管制争议升温背景下，此行备受关注。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week" },
-  { time: "05:42", tag: "ai", tagText: "AI", text: "AI编程初创公司Anything在估值达到1亿美元一年后关闭其AI应用构建器，并建议客户迁移至竞争对手Replit。此举反映vibe-coding赛道热度降温与商业化压力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" },
-  { time: "05:34", tag: "ai", tagText: "AI", text: "英伟达推出首个开放权重决策模型，加入挑战Jev的竞争。报道称，尽管外界关注其CEO处境，英伟达员工仍在持续交付产品。该模型或推动决策型AI应用发展，并拓展英伟达在模型层的布局。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/" },
-  { time: "05:33", tag: "ai", tagText: "AI", text: "一项新基准测试显示，即便是最先进的AI代理，在完成日常任务时也难以做到可靠与安全，并可能引入新的风险。随着数以百万计的用户开始使用个人AI助手，该结果表明自主代理在真实生活场景中的可靠性仍是其大规模落地的核心瓶颈。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/" },
 ];
-const aiBreakingDate = "2026年12月16日 23:27 CST";
+const aiBreakingDate = "2026年12月17日 05:39 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
