@@ -1616,19 +1616,26 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 22.06,
+  score: 21.89,
   rating: "extreme fear",
-  timestamp: "2026-12-16T11:56:31+00:00",
+  timestamp: "2026-12-16T15:26:34+00:00",
   previousClose: 22.09,
   previous1Week: 27.91,
   previous1Month: 31.07,
   previous1Year: 46.4,
-  date: "2026年12月16日 20:14 CST"
+  date: "2026年12月16日 23:27 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "23:20", tag: "tech", tagText: "科技", text: "三星将美国得克萨斯州投资规模提升至1330亿美元，并计划再建三座芯片晶圆厂，进一步加剧得州芯片产能竞赛。此举凸显在特朗普政府关税与产业政策推动下，全球半导体制造持续向美国本土转移。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html" },
+  { time: "23:18", tag: "tech", tagText: "科技", text: "美光（Micron）与苹果达成85亿美元存储芯片协议，将在弗吉尼亚州工厂为苹果蜂窝调制解调器生产专用存储芯片。消息带动美光股价飙升，并成为周三芯片股反弹的领头羊，帮助标普500指数在几乎回吐2026年全部涨幅后企稳回升。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html" },
+  { time: "23:00", tag: "macro", tagText: "宏观", text: "美国12月住宅建筑商信心指数跌至15年低点，建筑商受高利率、经济不确定性及成本上升多重挤压。行业警告，处于“冻结”状态的住房市场可能对2027年美国经济造成拖累。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html" },
+  { time: "22:49", tag: "macro", tagText: "宏观", text: "德意志银行2027年市场调查显示，网络风险以55.2%的得票率成为投资者进入2027年时的头号担忧，一年前该比例仅为7%，现已超过科技股估值与AI泡沫担忧，反映近期金融机构遭攻击事件对市场情绪的影响。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/deutsche-bank-2027-cyber-risk-survey.html" },
+  { time: "22:22", tag: "crypto", tagText: "加密", text: "随着以太币（ETH）价格持续走弱，Tether发行的USDT稳定币市值已超越以太坊，成为全球市值第二大的加密货币，仅次于比特币。这反映资金在加密市场调整中向稳定币避险。", source: "CoinDesk", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXByNWl3dGFic29HNm9fNHRBOWkwOFVOdG9OU0ZFejlUalJJWERoNFdJdkVCX2lwaTYyS08xNER2RnlWRmZ2djB3eWM0WlVtX21sN2NTNEdYRGhLRWplaFFjaFg1LWJUdlU0N2dXZS1kemtfLXNmZUJ1Yi01dWtOeURUSTBRb0RBcmgwYXpyZzBRWHJ4d0o5X01ocFlaMUp2eVJjd3c2ZF9JOC1EQWtxbk5LUTg?oc=5" },
+  { time: "21:46", tag: "macro", tagText: "宏观", text: "美国11月零售销售大幅增长，假日购物季全面展开，汽油价格骤降为消费者带来意外红利。数据指向消费韧性仍强、经济动能稳健。", source: "MarketWatch", url: "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories" },
+  { time: "20:30", tag: "macro", tagText: "宏观", text: "英国《金融时报》报道，美国企业首席财务官预计2027年将再次大幅提价，尽管美联储已加息，强劲的通胀压力仍将持续。该调查显示企业定价能力未明显减弱，可能加剧市场对货币政策路径的担忧。", source: "Financial Times", url: "https://www.ft.com/content/7d6e8cc1-1af4-4a09-92fc-2bf763587b83" },
   { time: "20:09", tag: "tech", tagText: "科技", text: "据消息人士透露，英伟达CEO黄仁勋已向国会披露，除已知情况外，他还与至少两名外籍女性存在性关系，其中一人来自斯洛文尼亚，至少一人来自台湾。在英伟达对华芯片出口受到严格审查、相关交易安排引发国会关注的背景下，这一披露再度提升了围绕黄仁勋本人及其公司的政治与舆论风险。", source: "CNBC", url: "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html" },
   { time: "20:05", tag: "ai", tagText: "AI", text: "MarketWatch援引最新测算称，芯片制造商约97%的收入与循环交易相关，即投资方、客户与供应商之间存在互相投资或互相采购的关系。该测算意在量化“AI资金闭环”的紧密程度，引发市场对AI产业链收入真实性和可持续性的担忧；此前，英伟达向客户投资、云厂商巨额资本开支等安排已受到质疑。", source: "MarketWatch", url: "https://www.marketwatch.com/story/inside-the-artificial-intelligence-money-loop-97-of-chip-makers-revenue-is-tied-to-circular-deals-new-calculations-show-ec03e4b3?mod=mw_rss_topstories" },
   { time: "20:00", tag: "macro", tagText: "宏观", text: "美国抵押贷款银行协会（MBA）经济学家表示，美国房贷市场处于“冻结”状态：尽管利率近期略有下行，但住房贷款需求已连续数周未见实质性变化，购房者与再融资借款人都缺乏行动动力。高房价、低库存与利率仍处高位的组合，令房地产对经济的支撑作用受限。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html" },
@@ -1642,18 +1649,19 @@ const breakingNews = [
   { time: "08:28", tag: "macro", tagText: "宏观", text: "日本11月出口同比增长11.5%，为2月以来最慢增速，明显低于市场预期；同期进口则大幅超出预期。数据表明外需动能放缓，给依赖出口的日本经济及日本央行政策路径带来新的不确定性。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html" },
   { time: "07:51", tag: "ai", tagText: "AI", text: "甲骨文季度业绩与指引双超预期，云业务收入同比大增80%；公司数据中心建设与上线进度快于预期，被视为对AI交易的一大利好，股价盘后走强。", source: "CNBC", url: "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html" },
   { time: "07:36", tag: "macro", tagText: "宏观", text: "巴菲特遗嘱细节曝光：约1600亿美元身家的绝大部分将捐给慈善机构，仅向亲友留下约1.8亿美元告别馈赠。遗嘱安排折射出其核心圈子，其分配思路与其投资决策一脉相承。", source: "Financial Times", url: "https://www.ft.com/content/89fc72f9-fd48-4224-a400-2d68bbae7ee2?syn-25a6b1a6=1" },
-  { time: "07:29", tag: "tech", tagText: "科技", text: "特朗普媒体科技集团股东批准与资金紧张的核聚变开发商TAE Technologies的合并。TAE迄今尚未建成具备商业可行性的反应堆，交易凸显“核聚变概念+高关注度壳资源”融资热度。", source: "CNBC", url: "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html" },
-  { time: "07:24", tag: "geo", tagText: "地缘", text: "美国副总统万斯宣称“全球化已经终结”，并在向商界高管强化民粹主义主张时警告：如果劳动者不能分享经济成果，企业将面临“社会主义式报复”。", source: "Financial Times", url: "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1" },
-  { time: "07:21", tag: "geo", tagText: "地缘", text: "加拿大与印度签署协议，将削减或降低95%的关税。协议在莫迪访问结束时达成，标志着两国关系明显回暖。", source: "Financial Times", url: "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1" },
-  { time: "07:13", tag: "geo", tagText: "地缘", text: "特朗普称，在与埃尔多安会面后，美方正就向土耳其出售F-35战机进行谈判；土耳其方面承诺放弃俄制S-400导弹系统，此举可能重塑美土防务关系与地区军力格局。", source: "Financial Times", url: "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1" },
-  { time: "06:12", tag: "crypto", tagText: "加密", text: "美国证券交易委员会（SEC）向WisdomTree发出“无异议”函，允许其推进将核心美股大盘指数ETF代币化而无需担心执法风险。这是传统资产管理机构在股票资产代币化领域获得的重要监管放行，可能加快华尔街将主流ETF搬上链上的进程。", source: "CNBC", url: "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html" },
-  { time: "06:01", tag: "macro", tagText: "宏观", text: "美国总统特朗普签署临时拨款法案，避免政府停摆。该措施将为多个政府机构提供资金至明年3月中旬。", source: "CNBC", url: "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html" },
-  { time: "23:30", tag: "crypto", tagText: "加密", text: "代币化股票平台OKXICE计划周一首秀，尽管其最初拟上市的股票中约90%的公司表示反对；与此同时，纽交所和纳斯达克正调整布局以应对股票代币化新市场。传统交易所、加密平台与上市公司在股权代币化上的监管与利益冲突升温。", source: "CNBC", url: "https://www.cnbc.com/2026/11/23/tokenized-stocks-face-pushback-as-nyse-nasdaq-pivot-for-a-new-market-.html" },
 ];
-const breakingDate = "2026年12月16日 20:14 CST";
+const breakingDate = "2026年12月16日 23:27 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "23:11", tag: "tech", tagText: "科技", text: "英伟达 reportedly 暂停向中国发运多款AI芯片，尽管按现行美国出口管制法律技术上仍被允许销售。此举可能影响中国AI算力供给与英伟达在华收入，也凸显出口管制与企业合规之间的张力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" },
+  { time: "23:00", tag: "ai", tagText: "AI", text: "研究人员发现，像俄罗斯方块这样的电子游戏可作为一种非常规工具，帮助抵御日益增长的AI驱动网络攻击。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" },
+  { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
+  { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
+  { time: "22:25", tag: "tech", tagText: "科技", text: "Susquehanna称，博通未公开的AI芯片客户中，第五家可能是xAI；若大型AI公司加速采用定制芯片，将对英伟达GPU主导地位构成竞争警告。", source: "TIKR.com", url: "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeFVsaENJTi03QlJYWEdMUFprRTJlVk4ycEcyTWZyV3huZzdHMU9Xenp2MjRVTUNYYlhuUE45bG9YWU03bzY3Q1NYQmhOUVBYbkFDbU9PbFotQ0pwZDE5WTFSS0pIdDJHTUNHM3UzYXNnT3dmVWtiMHJmLUM1WmpCNjRMWXJxcERtMjRXRlNhN3l0bWdLbnhJTXZzWEYyNGpLbS1hcXVaZklTUjd5blBQcUdkeDZxMUdRY2Q5VlBqMVNDeWZzcTlORDJab0h6bGd2TDZVWFRoZVNKZThpRjRXNmNkVzhYOXpTeTRPek5mSDJRVWhOTkhlUFllSFo5dw?oc=5" },
+  { time: "22:09", tag: "ai", tagText: "AI", text: "伦敦证券交易所集团（LSEG）支持初创公司Reflexivity，推动AI代理进入交易台。若落地，可能改变交易流程自动化与金融数据服务竞争格局。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSEJiczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5" },
+  { time: "22:00", tag: "tech", tagText: "科技", text: "Adobe宣布为Photoshop和Lightroom用户提供新开关，可整体关闭“生成式填充（Generative Fill）”等生成式AI功能。此举源于摄影师对AI编辑工具的持续投诉：他们担心AI改动破坏作品真实性，也担心工具被默认启用后侵蚀职业摄影的可信度。Adobe此次让步，显示创意软件厂商正面临专业用户群体抵制AI默认开启的压力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/" },
+  { time: "21:13", tag: "ai", tagText: "AI", text: "美国四个州对包括OpenAI、Anthropic、谷歌、Meta和SpaceX在内的全球最大AI公司提起诉讼，试图以“超危险活动（ultrahazardous activity）”法律理论为由，阻止其继续开发能力日益强大的AI模型。该诉讼把AI训练比作高度危险行为，寻求法院干预前沿模型研发；若获受理，可能为监管前沿AI打开司法新路径，并对AI企业研发节奏与责任承担方式产生实质影响。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity" },
   { time: "14:52", tag: "tech", tagText: "科技", text: "美国国会正将韩国等10个市场列为审查对象，调查其是否涉嫌将英伟达芯片转运至中国。此举反映美国正加大力度堵截AI芯片出口管制漏洞，可能波及韩国等中转市场的芯片贸易与供应链合规。", source: "Korea JoongAng Daily", url: "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNOEdxMklENkNGakRQaFFtelJkd1lwallvai1IQmUyMThuREQ2R2ZLeXczdVF3VzhwRWRZR1ZXMXZhX0VuUWRuZWFNV0x6X29rdEZ5d3pEamFsckc3R0YtVE9Od2ViUVZvREo4Smt2QkNOS19BRFN1MW9mV296dHdGd0ZzZGZnREM1Mllqb1JYeEJRRlNHX2dHTGwwdTBnQktxNURvak5EbE5VMHBTS0o2UnpJTVhRV25rT3U0VWluVVlRY0VwS09wbFJNQzY2YTFBZ1JMdnJQU3FCaXpkaFhVVGMweko?oc=5" },
   { time: "14:50", tag: "ai", tagText: "AI", text: "comma.ai发布openpilot 1.0，采用统一的端到端驾驶模型。该版本将感知与决策整合到单一模型中，标志开源辅助驾驶系统向更接近端到端自动驾驶架构演进。", source: "MLQ.ai", url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSnlPclFpWTdFYTN2aFRkQ3k1c1c1Szh3RXNDLWt1Qm0wTlliek1iYjRIQkFwa2lLUFBfMC1Ua3hjS2FBVnlHYkdVaThSV0txREM0ek43UXhCcHZzTWNOdXNheHRIMEh0VENlNE81Y180R1pZY0F3SHgwakVfZkpkbmZIbUJZVHd3S2d4UGdB?oc=5" },
   { time: "08:46", tag: "ai", tagText: "AI", text: "印度AI投资公司Mettle完成首期基金募集，规模达3.35亿美元，将重点投资印度本土AI初创企业。此举显示全球资本正加速布局印度AI生态，或推动当地基础模型、应用及算力基础设施发展。", source: "Bloomberg", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXhSVkd4OTJvbnFxS0lRMktKMXR1WUE1RU15OVgtOU1XM2Nrck83cUk4RlpRQ3Y5UDl4UXZERllFUXZVdzd1MnA1LXcxcUtMUlhoLTJIV2Yzb21aSG56UDZ6SVpGMWNrNm9KVjczWElZTDliRkZ5YkdQUHd2RmdadzRLV1p6OFZlVEYta1dOTWw2ZWhBYVZHNkxQcTBlVU91a05XVzBGZVc0bFphRVJQbFA1WQ?oc=5" },
@@ -1666,16 +1674,8 @@ const aiBreakingNews = [
   { time: "05:42", tag: "ai", tagText: "AI", text: "AI编程初创公司Anything在估值达到1亿美元一年后关闭其AI应用构建器，并建议客户迁移至竞争对手Replit。此举反映vibe-coding赛道热度降温与商业化压力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" },
   { time: "05:34", tag: "ai", tagText: "AI", text: "英伟达推出首个开放权重决策模型，加入挑战Jev的竞争。报道称，尽管外界关注其CEO处境，英伟达员工仍在持续交付产品。该模型或推动决策型AI应用发展，并拓展英伟达在模型层的布局。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/" },
   { time: "05:33", tag: "ai", tagText: "AI", text: "一项新基准测试显示，即便是最先进的AI代理，在完成日常任务时也难以做到可靠与安全，并可能引入新的风险。随着数以百万计的用户开始使用个人AI助手，该结果表明自主代理在真实生活场景中的可靠性仍是其大规模落地的核心瓶颈。", source: "TechCrunch", url: "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/" },
-  { time: "05:09", tag: "ai", tagText: "AI", text: "《纽约时报》与谷歌达成多年期AI内容授权协议，谷歌可用《纽约时报》文章训练AI模型。协议反映新闻出版商正通过授权变现AI训练数据，也可能为媒体与科技公司之间的内容合作树立参考模式。", source: "The Verge", url: "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal" },
-  { time: "04:49", tag: "ai", tagText: "AI", text: "研究人员发现一种新型网络攻击正针对AI编程代理：恶意程序通过篡改目标配置文件，在代理每次启动会话时被读取并执行。随着编程代理普及，此类供应链式攻击可能带来新的企业安全风险。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/" },
-  { time: "23:11", tag: "tech", tagText: "科技", text: "英伟达 reportedly 暂停向中国发运多款AI芯片，尽管按现行美国出口管制法律技术上仍被允许销售。此举可能影响中国AI算力供给与英伟达在华收入，也凸显出口管制与企业合规之间的张力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" },
-  { time: "23:00", tag: "ai", tagText: "AI", text: "研究人员发现，像俄罗斯方块这样的电子游戏可作为一种非常规工具，帮助抵御日益增长的AI驱动网络攻击。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" },
-  { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
-  { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
-  { time: "22:25", tag: "tech", tagText: "科技", text: "Susquehanna称，博通未公开的AI芯片客户中，第五家可能是xAI；若大型AI公司加速采用定制芯片，将对英伟达GPU主导地位构成竞争警告。", source: "TIKR.com", url: "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeFVsaENJTi03QlJYWEdMUFprRTJlVk4ycEcyTWZyV3huZzdHMU9Xenp2MjRVTUNYYlhuUE45bG9YWU03bzY3Q1NYQmhOUVBYbkFDbU9PbFotQ0pwZDE5WTFSS0pIdDJHTUNHM3UzYXNnT3dmVWtiMHJmLUM1WmpCNjRMWXJxcERtMjRXRlNhN3l0bWdLbnhJTXZzWEYyNGpLbS1hcXVaZklTUjd5blBQcUdkeDZxMUdRY2Q5VlBqMVNDeWZzcTlORDJab0h6bGd2TDZVWFRoZVNKZThpRjRXNmNkVzhYOXpTeTRPek5mSDJRVWhOTkhlUFllSFo5dw?oc=5" },
-  { time: "22:09", tag: "ai", tagText: "AI", text: "伦敦证券交易所集团（LSEG）支持初创公司Reflexivity，推动AI代理进入交易台。若落地，可能改变交易流程自动化与金融数据服务竞争格局。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSEJiczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5" },
 ];
-const aiBreakingDate = "2026年12月16日 20:14 CST";
+const aiBreakingDate = "2026年12月16日 23:27 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
