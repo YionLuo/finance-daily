@@ -1618,17 +1618,24 @@
 const fearGreedData = {
   score: 22.57,
   rating: "extreme fear",
-  timestamp: "2026-12-16T23:59:53+00:00",
-  previousClose: 22.09,
-  previous1Week: 27.91,
-  previous1Month: 31.07,
-  previous1Year: 46.4,
-  date: "2026年12月17日 10:13 CST"
+  timestamp: "2026-12-17T09:18:01+00:00",
+  previousClose: 22.57,
+  previous1Week: 24.49,
+  previous1Month: 25.95,
+  previous1Year: 37.69,
+  date: "2026年12月17日 17:36 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "16:56", tag: "macro", tagText: "宏观", text: "印度总理莫迪推动多项大型贸易协议，试图将印度经济从内需主导转向出口驱动；CNBC称，这一战略有望使印度成为2万亿美元规模的出口强国。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html" },
+  { time: "16:09", tag: "macro", tagText: "宏观", text: "伦敦上市烟草公司帝国品牌（Imperial Brands）拒绝奥驰亚与日本烟草提出的288亿英镑收购要约，称该报价“显著低估”公司价值。", source: "Financial Times", url: "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1" },
+  { time: "16:01", tag: "geo", tagText: "地缘", text: "埃克森美孚及其合作伙伴推进巴布亚新几内亚液化天然气项目，投资145亿美元；该国目标是将LNG产量接近翻倍，面向亚洲能源市场。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html" },
+  { time: "14:00", tag: "ai", tagText: "AI", text: "华尔街对AI债务愈发警惕，银行开始权衡在融资环境变化下仍愿为哪些数据中心项目提供资金；AI需求未见放缓，客户正评估如何确保数据中心如期建成。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html" },
+  { time: "13:00", tag: "macro", tagText: "宏观", text: "据英国《金融时报》，美国和英国银行因资本监管规则被稀释而获得约2.2万亿美元的资本空间提升；特朗普政府推动去监管，背后是银行业多年游说反对金融危机后的改革。", source: "Financial Times", url: "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "海湾国家寻求避免卷入伊朗打击范围，美国地区盟友担心华盛顿任何对伊行动都可能招致对其领土的袭击。", source: "Financial Times", url: "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1" },
+  { time: "12:08", tag: "geo", tagText: "地缘", text: "以色列国防军炮击叙利亚南部一处联合国设施，造成至少4名尼泊尔维和人员死亡、多人受伤。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html" },
   { time: "09:34", tag: "geo", tagText: "地缘", text: "美国与韩国官员否认英国《金融时报》报道。该报道称，在2025年8月峰会前美方曾要求获得三星电子15%的股份；两国官员均表示华盛顿未提出此类股权要求。此事波及韩美在半导体与关税协议上的谈判氛围。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html" },
   { time: "09:22", tag: "ai", tagText: "AI", text: "微软与亚马逊加入白宫主导的自愿性AI安全协议，与另外六家科技公司共同承诺设立内部AI安全团队、接受独立审计并强化董事会监督。特朗普政府倾向以行业自愿框架替代强制性监管。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html" },
   { time: "08:52", tag: "geo", tagText: "地缘", text: "美国参议院通过《联网车辆安全法案》，以国家安全为由限制与中国及其他外国对手有关联的联网汽车和相关技术进入美国市场，禁令至少持续至2042年。此举将进一步加剧中美汽车及车用芯片供应链的切割。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html" },
@@ -1642,18 +1649,13 @@ const breakingNews = [
   { time: "07:18", tag: "tech", tagText: "科技", text: "台积电确认计划在得克萨斯州追加投资226亿美元扩大产能。得州州长阿博特将该项目视为其任内标志性政绩，得州芯片产能竞赛在关税与产业政策推动下持续升温。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html" },
   { time: "06:51", tag: "macro", tagText: "宏观", text: "美股周三在科技股带动下反弹：道指上涨约200点终结五连跌，标普500涨1.2%，纳斯达克涨342点，年内表现重回正收益区间。不过标普500 12月至今仍下跌约5%，正走向1941年以来首次连续四个月（年末最后四个月）下跌。市场关注美光业绩及商务部长卢特尼克国会证词。", source: "MarketWatch", url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdGtxX3p3RDV4U19FZndoME9KY2tobVktRzVzOWM1VXZkdUhLMGlzSnJ1OVpDSnJ3SGxxNGphZTBVZUJzdnpKYjVaQWRqNmFZNXdSQV83TXI2cmdyZTRRUmxZVHo0bDZ0THV4TWtDbmk4VUhBQ3lCWk5DZ2FkaWc1dFBIMFZHZlF4MWdtT1NnRVYwQUo2RUFJWVJWLW9KbjdWR3FrNkhKUGREWG02MnNtYQ?oc=5" },
   { time: "06:44", tag: "macro", tagText: "宏观", text: "美国银行股连续12个交易日下跌，两只银行ETF截至周二收盘正式陷入熊市。投资者主要担忧国债收益率曲线趋平压缩净息差，以及AI赋能的网络攻击带来日益上升的安全与合规成本。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html" },
-  { time: "06:27", tag: "geo", tagText: "地缘", text: "联合国安理会就下任秘书长人选仍陷僵局，各方在接替古特雷斯的候选人问题上分歧明显，联合国正加紧筹备由临时负责人过渡的方案。", source: "Financial Times", url: "https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1" },
-  { time: "23:20", tag: "tech", tagText: "科技", text: "三星将美国得克萨斯州投资规模提升至1330亿美元，并计划再建三座芯片晶圆厂，进一步加剧得州芯片产能竞赛。此举凸显在特朗普政府关税与产业政策推动下，全球半导体制造持续向美国本土转移。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html" },
-  { time: "23:18", tag: "tech", tagText: "科技", text: "美光（Micron）与苹果达成85亿美元存储芯片协议，将在弗吉尼亚州工厂为苹果蜂窝调制解调器生产专用存储芯片。消息带动美光股价飙升，并成为周三芯片股反弹的领头羊，帮助标普500指数在几乎回吐2026年全部涨幅后企稳回升。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html" },
-  { time: "23:00", tag: "macro", tagText: "宏观", text: "美国12月住宅建筑商信心指数跌至15年低点，建筑商受高利率、经济不确定性及成本上升多重挤压。行业警告，处于“冻结”状态的住房市场可能对2027年美国经济造成拖累。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html" },
-  { time: "22:49", tag: "macro", tagText: "宏观", text: "德意志银行2027年市场调查显示，网络风险以55.2%的得票率成为投资者进入2027年时的头号担忧，一年前该比例仅为7%，现已超过科技股估值与AI泡沫担忧，反映近期金融机构遭攻击事件对市场情绪的影响。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/deutsche-bank-2027-cyber-risk-survey.html" },
-  { time: "22:22", tag: "crypto", tagText: "加密", text: "随着以太币（ETH）价格持续走弱，Tether发行的USDT稳定币市值已超越以太坊，成为全球市值第二大的加密货币，仅次于比特币。这反映资金在加密市场调整中向稳定币避险。", source: "CoinDesk", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXByNWl3dGFic29HNm9fNHRBOWkwOFVOdG9OU0ZFejlUalJJWERoNFdJdkVCX2lwaTYyS08xNER2RnlWRmZ2djB3eWM0WlVtX21sN2NTNEdYRGhLRWplaFFjaFg1LWJUdlU0N2dXZS1kemtfLXNmZUJ1Yi01dWtOeURUSTBRb0RBcmgwYXpyZzBRWHJ4d0o5X01ocFlaMUp2eVJjd3c2ZF9JOC1EQWtxbk5LUTg?oc=5" },
-  { time: "21:46", tag: "macro", tagText: "宏观", text: "美国11月零售销售大幅增长，假日购物季全面展开，汽油价格骤降为消费者带来意外红利。数据指向消费韧性仍强、经济动能稳健。", source: "MarketWatch", url: "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories" },
 ];
-const breakingDate = "2026年12月17日 10:13 CST";
+const breakingDate = "2026年12月17日 17:36 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "12:59", tag: "geo", tagText: "地缘", text: "据朝鲜日报报道，尽管美国实施出口管制，中国军方仍在设法获取英伟达AI芯片。这一动向凸显中国在推进军事智能化方面对美国高端算力的持续依赖，也反映出口管制在执行与堵漏上面临的挑战，可能促使华盛顿进一步收紧审查与执法。", source: "Chosun Ilbo (조선일보)", url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYnc5SEVVVS1MbS1QQnVwbXJwZlpDY2JJazl6V0d3RG13eEhCUjRVSkZTZmVNWGRUQ3BpQzljMnMxbVU4cWxnNU1iRzJaR2MzdVVRR2Rha2h2VTNlUHdxbHdaWlpoQmpkbXc0YnNpem5TTzFRTHdMczVBbWRzaEcxa2xqaHBDX0lv?oc=5" },
+  { time: "12:53", tag: "tech", tagText: "科技", text: "TechCrunch报道，AI视频生成创业公司Higgsfield围绕AI视频打造出快速增长的业务，其联合创始人称，产品在内容创作者中的高频使用与分发模式推动了营收快速攀升，并将聚焦模型与工作流，以应对Runway、可灵等对手的竞争。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/" },
   { time: "09:09", tag: "ai", tagText: "AI", text: "Meta的Muse代理现已能生成图像和视频，并可在Meta旗下各社交应用间分享；同时Muse登陆美国Meta AI智能眼镜，支持连接应用与服务、跨设备续聊和自定义唤醒词。这意味着节假日期间社交平台可能涌入大量AI生成内容，也显示Meta正把多模态生成和可穿戴入口整合进同一AI生态。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/" },
   { time: "08:46", tag: "ai", tagText: "AI", text: "印度AI投资公司Mettle完成首期基金募集，规模达3.35亿美元，将重点投资印度本土AI初创企业。此举显示全球资本正加速布局印度AI生态，或推动当地基础模型、应用及算力基础设施发展。", source: "Bloomberg", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXhSVkd4OTJvbnFxS0lRMktKMXR1WUE1RU15OVgtOU1XM2Nrck83cUk4RlpRQ3Y5UDl4UXZERllFUXZVdzd1MnA1LXcxcUtMUlhoLTJIV2Yzb21aSG56UDZ6SVpGMWNrNm9KVjczWElZTDliRkZ5YkdQUHd2RmdadzRLV1p6OFZlVEYta1dOTWw2ZWhBYVZHNkxQcTBlVU91a05XVzBGZVc0bFphRVJQbFA1WQ?oc=5" },
   { time: "08:46", tag: "ai", tagText: "AI", text: "甲骨文回应AI泡沫质疑，称其AI基础设施扩建到2030年「资金完全充足」，并以剩余履约义务（RPO）佐证需求；但报道指出，其资本开支与已确认收入之间仍存在明显缺口，市场对AI基建融资可持续性的争论未止。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/" },
@@ -1672,10 +1674,8 @@ const aiBreakingNews = [
   { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
   { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
   { time: "22:25", tag: "tech", tagText: "科技", text: "Susquehanna称，博通未公开的AI芯片客户中，第五家可能是xAI；若大型AI公司加速采用定制芯片，将对英伟达GPU主导地位构成竞争警告。", source: "TIKR.com", url: "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeFVsaENJTi03QlJYWEdMUFprRTJlVk4ycEcyTWZyV3huZzdHMU9Xenp2MjRVTUNYYlhuUE45bG9YWU03bzY3Q1NYQmhOUVBYbkFDbU9PbFotQ0pwZDE5WTFSS0pIdDJHTUNHM3UzYXNnT3dmVWtiMHJmLUM1WmpCNjRMWXJxcERtMjRXRlNhN3l0bWdLbnhJTXZzWEYyNGpLbS1hcXVaZklTUjd5blBQcUdkeDZxMUdRY2Q5VlBqMVNDeWZzcTlORDJab0h6bGd2TDZVWFRoZVNKZThpRjRXNmNkVzhYOXpTeTRPek5mSDJRVWhOTkhlUFllSFo5dw?oc=5" },
-  { time: "22:09", tag: "ai", tagText: "AI", text: "伦敦证券交易所集团（LSEG）支持初创公司Reflexivity，推动AI代理进入交易台。若落地，可能改变交易流程自动化与金融数据服务竞争格局。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29QTEpjeEdsTGhkYVVtXzMzLXlHWWVXekhjNDBSNGpjdVRBay01QTZlSEJiczNJamNUeFh6QU9nSTM2aWtQcHpJQUhEbk52X0ZpblJPMlk0a2t5Y0ZVR1hfLWRiUE8yMWtHVlFjMmI3MTk5c3JKUGJ0NVd6bmNINFkyWF93YXN1c1JHdWMxbDdWU3hxbTJkcGhfOEJ2OGpXX0hWOVJ6TklSR29YbFZ6SFRtRQ?oc=5" },
-  { time: "22:00", tag: "tech", tagText: "科技", text: "Adobe宣布为Photoshop和Lightroom用户提供新开关，可整体关闭“生成式填充（Generative Fill）”等生成式AI功能。此举源于摄影师对AI编辑工具的持续投诉：他们担心AI改动破坏作品真实性，也担心工具被默认启用后侵蚀职业摄影的可信度。Adobe此次让步，显示创意软件厂商正面临专业用户群体抵制AI默认开启的压力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/" },
 ];
-const aiBreakingDate = "2026年12月17日 10:13 CST";
+const aiBreakingDate = "2026年12月17日 17:36 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
