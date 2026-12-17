@@ -1616,23 +1616,30 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 30.51,
+  score: 31.11,
   rating: "fear",
-  timestamp: "2026-12-17T15:33:34+00:00",
+  timestamp: "2026-12-17T16:23:10+00:00",
   previousClose: 22.57,
   previous1Week: 24.49,
   previous1Month: 25.95,
   previous1Year: 37.69,
-  date: "2026年12月17日 23:35 CST"
+  date: "2026年12月18日 00:26 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "00:17", tag: "tech", tagText: "科技", text: "嘉信理财表示，Thinkorswim桌面端中断源于网络安全审查中发现的“可疑活动”。公司周三将该应用下线以进一步审查，但尚未披露具体问题细节。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html" },
+  { time: "00:11", tag: "tech", tagText: "科技", text: "欧盟对TikTok处以20亿美元罚款，称其推荐系统具有类似“老虎机”的成瘾性设计，违反《数字服务法》，并命令其取消无限滚动功能。这是欧盟DSA框架下史上最大罚单。", source: "MarketWatch", url: "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories" },
+  { time: "00:04", tag: "geo", tagText: "地缘", text: "油价上涨约3%，因伊朗在中东加大对油轮袭击。海事安全机构称，过去一天波斯湾和霍尔木兹海峡至少五艘油轮遇袭，供应担忧升温并推升能源价格与美债收益率。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html" },
+  { time: "23:57", tag: "macro", tagText: "宏观", text: "AI投资热潮正推动美国关键进口成本以创纪录最快速度上涨。报道称，本轮通胀压力可追溯至2025年关税及今春与伊朗开战后油价飙升，如今AI相关建设需求再添推力。", source: "MarketWatch", url: "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories" },
   { time: "23:34", tag: "geo", tagText: "地缘", text: "美国商务部长卢特尼克出席参议院银行委员会听证，就英伟达AI芯片及对华出口管制接受质询，并表示预计Alice Huang“很快”将被起诉。议员重点关注对华出货许可与企业如何遵守出口限制，听证结果料影响芯片股与对华科技政策走向。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html" },
   { time: "23:30", tag: "tech", tagText: "科技", text: "英伟达股价大涨，有望创下黄仁勋回归以来最大单日涨幅，此前有报道称其与Anthropic达成新的芯片供应协议，叠加半导体板块整体情绪回暖。市场同时关注商务部长卢特尼克听证与美光即将公布的财报。", source: "MarketWatch", url: "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories" },
+  { time: "23:20", tag: "macro", tagText: "宏观", text: "摩根大通指出，银行股交易表现宛如美国即将陷入衰退，但认为市场已计入高概率衰退。围绕经济放缓的担忧正在升温。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/jpmorgan-says-banks-are-trading-like-theres-a-recession-coming.html" },
+  { time: "23:19", tag: "tech", tagText: "科技", text: "美光宣布在纽约州投资250亿美元扩建制造基地，股价上涨。该投资瞄准AI热潮带来的存储芯片需求。", source: "Yahoo Finance", url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQnU0NG9CanI3UGVNOGxhTDZ0RDFXUEM5NUoyd0tWaURVYzlLMG5uRXgzM0RaT2JJS1dYTGpMYjAzSWJKSzU3MTQwWldhUzNMaVc1QWVfY0FyV0hKRllua3V3a3lUUmV0bGxnd09xOG03V3BwcDcyZkpLaUpuUjJEY2tzUFkxUVhObDhqU01tRVN3QnBLTmRVOWJmNGR6SXRNZXFHR3JQU0JJbXpLSDlPbzF0Nm5DSEdERlh2RG1WTlhpLUJzdFhYVUF5VU5Kdml3SUVXQnFVcTFFMC1DWm44?oc=5" },
   { time: "23:16", tag: "macro", tagText: "宏观", text: "美股周四连续第二日大幅反弹，标普500指数涨约2%，纳斯达克指数涨约3%（前一日已涨1.9%），英伟达和特斯拉领涨芯片与科技板块。不过油价上涨推升美债收益率，债市承压，投资者仍在权衡加息担忧与网络安全风险。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html" },
   { time: "23:05", tag: "macro", tagText: "宏观", text: "英国央行以5比4的接近票数维持基准利率在4%不变，行长贝利一派认为油价回落已足以缓解通胀压力；同日欧洲央行则将利率上调25个基点至2.75%，并逆着能源价格大幅下跌的趋势上调通胀预测。两大央行政策路径出现分化，凸显对通胀持续性判断的分歧。", source: "Financial Times", url: "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1" },
+  { time: "22:56", tag: "crypto", tagText: "加密", text: "比特币和以太坊反弹，涨幅最高达4%，加密市场回暖；分析师提示后续仍面临障碍。", source: "The Economic Times", url: "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVnFVSW9sZDVueXYwOFFnOGROeEhWT3FZN2gwVHNfLU1YVFJEdXZONk5pTnhGX2cwcGJDWTduLUlHemdSak03c1k3SzZWZ21jb2VkU3RRYTJqYVVuX3dyOEtkSXQzNVdwQjM3Xy1GQUpWQThrc3pQZXRoLUt6eGxzRjE4azBheEczemhJQ2lTOXBrU0ZmSW9UQ3JQbVltSF84M1p5djh4V3hTTGI0VEdLbGNDWi1MSmpPYlNKME8tN2dZWFo2NmN3blEtcXZBTXhJcjJEMk9yekFpeXpIMk90RTZ0TEd4aGhWU0h4UWFOOXlpX0kyRFJDVGlXc3pQajFOOU440gGIAkFVX3lxTFB2d2d0NW8zUDBya0YzMmdyQUlRMkdGSlRXbWgwN253UjZ3YTI1WHNCZTVNc0o5cmpkRGsyTGZjOTQ2WlpWUWFiOFJydjA4cXd4U3dMa3BZM1haNFRJSWpKYXR0aE1aVDZpYktIWHN1c3dlLWIyT1NyUEswZHBlN1ZkQXQ3eVRBaXVKbEFTYzRmS3VRam5BcHEydWNjLXcxYk5SNUJyS05ERGhlMXpnaG54d210NDdiMHdsdWhITExxN0h5TTlfUmZZa1R6Sk14WlhRdm1CNUxfWTVuc3pDS3QxXzJXUmZkWC1CS2N2UjlDaV95cDJfeU1Fb2VSNS1Fa2JNR2pVRzZYbg?oc=5" },
   { time: "22:32", tag: "macro", tagText: "宏观", text: "芝加哥联储主席古尔斯比警告称，人工智能正对通胀构成“危险”威胁。他指出能源和关税带来的价格上涨正开始减弱，但AI相关需求与投资可能形成新的持续性通胀来源，这一表态为后续货币政策路径增添变数。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html" },
   { time: "22:30", tag: "ai", tagText: "AI", text: "摩根大通为旗下近1.1万名财富管理顾问各配备逾25个AI智能体，该系统旨在模仿顶尖银行家的行为模式，用于客户沟通、产品配置与合规辅助。这是大型金融机构将AI代理大规模嵌入私人银行与超高净值客户服务的最新案例。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html" },
   { time: "21:59", tag: "geo", tagText: "地缘", text: "特朗普否决国会通过的公开更多爱泼斯坦相关档案的法案，称该立法不会“带来更多公开透明度”。此举再度引发两党争议，并将行政与立法部门在司法文件披露问题上的冲突推向台前。", source: "Financial Times", url: "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1" },
@@ -1642,15 +1649,8 @@ const breakingNews = [
   { time: "14:00", tag: "ai", tagText: "AI", text: "华尔街对AI债务愈发警惕，银行开始权衡在融资环境变化下仍愿为哪些数据中心项目提供资金；AI需求未见放缓，客户正评估如何确保数据中心如期建成。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html" },
   { time: "13:00", tag: "macro", tagText: "宏观", text: "据英国《金融时报》，美国和英国银行因资本监管规则被稀释而获得约2.2万亿美元的资本空间提升；特朗普政府推动去监管，背后是银行业多年游说反对金融危机后的改革。", source: "Financial Times", url: "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1" },
   { time: "13:00", tag: "geo", tagText: "地缘", text: "海湾国家寻求避免卷入伊朗打击范围，美国地区盟友担心华盛顿任何对伊行动都可能招致对其领土的袭击。", source: "Financial Times", url: "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1" },
-  { time: "12:08", tag: "geo", tagText: "地缘", text: "以色列国防军炮击叙利亚南部一处联合国设施，造成至少4名尼泊尔维和人员死亡、多人受伤。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html" },
-  { time: "09:34", tag: "geo", tagText: "地缘", text: "美国与韩国官员否认英国《金融时报》报道。该报道称，在2025年8月峰会前美方曾要求获得三星电子15%的股份；两国官员均表示华盛顿未提出此类股权要求。此事波及韩美在半导体与关税协议上的谈判氛围。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html" },
-  { time: "09:22", tag: "ai", tagText: "AI", text: "微软与亚马逊加入白宫主导的自愿性AI安全协议，与另外六家科技公司共同承诺设立内部AI安全团队、接受独立审计并强化董事会监督。特朗普政府倾向以行业自愿框架替代强制性监管。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html" },
-  { time: "08:52", tag: "geo", tagText: "地缘", text: "美国参议院通过《联网车辆安全法案》，以国家安全为由限制与中国及其他外国对手有关联的联网汽车和相关技术进入美国市场，禁令至少持续至2042年。此举将进一步加剧中美汽车及车用芯片供应链的切割。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html" },
-  { time: "08:40", tag: "macro", tagText: "宏观", text: "美股周二全线走低，道指与纳斯达克指数双双抹去2026年全年涨幅，标普500也逼近年内转负；周三盘前股指期货继续下跌。顽固通胀数据引发的加息担忧、对美联储政策的焦虑以及能源股拖累主导跌势，甲骨文财报超预期带来的提振也未能扭转颓势。英伟达股价在不到50个交易日内累计腰斩，进一步打击AI板块情绪，拖累主要指数转跌。", source: "CNBC", url: "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html" },
-  { time: "08:33", tag: "ai", tagText: "AI", text: "美国保险公司好事达（Allstate）证实正在调查由AI驱动的网络攻击事件，并表示事件未造成重大财务影响。该案凸显攻击者借助AI自动化工具提升攻击效率的风险，令金融与保险业对AI时代网络安全防护的关注升温。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaG1IOFpQTmhZS25Nb28zMGJfY24yQ0lFWklZN1A0ZXBxOHVhc05Yem5sSm9iTWhwczlrdFM5MGw0Z2p4cTV0T0ZvNFBYNHJHNTBvb2hhRHlmVjdGa3pIYmdKcHFuR25kOGtvWGlZVjJBSk9PT0F5ZE03cGw3Z1ZtNnpsSmtTeXhFS3J3aFg5bFo4Z3h5QTZjOGF0WG53Um9nVFg0aXp5cWpNV21XT2w4cjhPLTZIM1dEZDFkeDhNd09vUGFGd0lIdHgxbw?oc=5" },
-  { time: "08:28", tag: "macro", tagText: "宏观", text: "日本11月出口同比增长11.5%，为2月以来最慢增速，明显低于市场预期；同期进口则大幅超出预期。数据表明外需动能放缓，给依赖出口的日本经济及日本央行政策路径带来新的不确定性。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html" },
 ];
-const breakingDate = "2026年12月17日 23:35 CST";
+const breakingDate = "2026年12月18日 00:26 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
@@ -1675,7 +1675,7 @@ const aiBreakingNews = [
   { time: "08:03", tag: "tech", tagText: "科技", text: "BBC报道，多家竞争对手正从英伟达手中蚕食市场份额，反映AI芯片竞争格局趋于多元；在定制ASIC、云厂商自研芯片与租赁模式并行的背景下，英伟达GPU的主导地位面临更实质挑战。", source: "BBC", url: "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZUpuSXp2ZHFKSGw0MHZxNS1KV3JqNXFhRHFzYVhKLWRMbG5qM2pHaU4yT2JfbGtuOTd1a1F0OVZPZEpuanJxVzc1cFpnUDN3eTd1SHFiX1huOWM?oc=5" },
   { time: "06:01", tag: "ai", tagText: "AI", text: "谷歌发布首款专用前沿网络安全模型Titanium，称已用于协助研究人员发现关键系统中的零日漏洞。这表明AI厂商正将前沿模型垂直应用于网络攻防领域，可能重塑漏洞挖掘与安全防御的效率与竞争格局。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" },
 ];
-const aiBreakingDate = "2026年12月17日 23:35 CST";
+const aiBreakingDate = "2026年12月18日 00:26 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
