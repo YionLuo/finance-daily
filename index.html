@@ -1616,19 +1616,24 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 31.11,
+  score: 31.8,
   rating: "fear",
-  timestamp: "2026-12-17T16:23:10+00:00",
+  timestamp: "2026-12-17T20:59:59+00:00",
   previousClose: 22.57,
   previous1Week: 24.49,
   previous1Month: 25.95,
   previous1Year: 37.69,
-  date: "2026年12月18日 00:26 CST"
+  date: "2026年12月18日 05:06 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "04:54", tag: "macro", tagText: "宏观", text: "美国国会通过一揽子立法，内容包括更新《Secure 2.0》退休储蓄规则、改进国税局退税进度追踪以及加强对报税代理机构的监管。该法案被视为对退休制度与纳税人保护机制的一次系统性修补，具体条款将在未来数月逐步落地。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html" },
+  { time: "04:43", tag: "macro", tagText: "宏观", text: "周五将迎来创纪录的约9万亿美元“三重巫术日”期权到期（股指期货、股指期权与个股期权同日结算）。期权做市商的对冲头寸处于有利于推动股市上行的状态，市场人士认为这可能为年末“圣诞行情”扫清障碍；但同时也意味着波动率与成交量的集中放大。", source: "MarketWatch", url: "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae" },
+  { time: "03:30", tag: "geo", tagText: "地缘", text: "共和党控制的众议院与参议院以压倒性票数推翻特朗普对爱泼斯坦档案公开法案的否决，强制要求司法部披露更多相关文件。这是对总统否决权的一次罕见两党联合反制，进一步加剧白宫与国会在司法文件披露问题上的对立。", source: "Financial Times", url: "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1" },
+  { time: "03:06", tag: "crypto", tagText: "加密", text: "长期表现低迷的以太坊在“量子计算威胁”担忧下罕见地跑赢比特币。市场认为比特币的加密算法与地址体系对量子攻击的暴露度更高，而以太坊在账户抽象与可升级密码方案上的灵活性使其获得相对优势，资金开始押注这一结构性分化。", source: "Bloomberg", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGhzUllfR2UxLW5SWU81TzY2UUM0bHI4YWItUWNUX2dJdnNMelpEbzZlaEpBUTd5Z0FVUDc1QkRhNkdLajBieXFmcnktRXFCN3RjTThTbHZzRWlZZ2xGNXI5eDlQOUptLVZ5bDdtSHNHV3ZTTVlkUFBQb1ZyUkpiRE1ZdWtsT1hMMVZnX3JtYkxNX0ZYYXVkMnNkVm1MN3IzOHpndDg1Zl9TYU4xNURTVDNLWW8?oc=5" },
+  { time: "02:01", tag: "ai", tagText: "AI", text: "Anthropic 发布新语音功能，包括“quick write”：用户可在电脑上“几乎任何应用或网站”中以语音代替键盘输入，同时语音模式也获升级。此举距 OpenAI 推出备受关注的 Skydive 仅数日，显示 AI 助手竞争正从文本问答转向系统级语音交互入口。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html" },
   { time: "00:17", tag: "tech", tagText: "科技", text: "嘉信理财表示，Thinkorswim桌面端中断源于网络安全审查中发现的“可疑活动”。公司周三将该应用下线以进一步审查，但尚未披露具体问题细节。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html" },
   { time: "00:11", tag: "tech", tagText: "科技", text: "欧盟对TikTok处以20亿美元罚款，称其推荐系统具有类似“老虎机”的成瘾性设计，违反《数字服务法》，并命令其取消无限滚动功能。这是欧盟DSA框架下史上最大罚单。", source: "MarketWatch", url: "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories" },
   { time: "00:04", tag: "geo", tagText: "地缘", text: "油价上涨约3%，因伊朗在中东加大对油轮袭击。海事安全机构称，过去一天波斯湾和霍尔木兹海峡至少五艘油轮遇袭，供应担忧升温并推升能源价格与美债收益率。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html" },
@@ -1644,16 +1649,17 @@ const breakingNews = [
   { time: "22:30", tag: "ai", tagText: "AI", text: "摩根大通为旗下近1.1万名财富管理顾问各配备逾25个AI智能体，该系统旨在模仿顶尖银行家的行为模式，用于客户沟通、产品配置与合规辅助。这是大型金融机构将AI代理大规模嵌入私人银行与超高净值客户服务的最新案例。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html" },
   { time: "21:59", tag: "geo", tagText: "地缘", text: "特朗普否决国会通过的公开更多爱泼斯坦相关档案的法案，称该立法不会“带来更多公开透明度”。此举再度引发两党争议，并将行政与立法部门在司法文件披露问题上的冲突推向台前。", source: "Financial Times", url: "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1" },
   { time: "16:56", tag: "macro", tagText: "宏观", text: "印度总理莫迪推动多项大型贸易协议，试图将印度经济从内需主导转向出口驱动；CNBC称，这一战略有望使印度成为2万亿美元规模的出口强国。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html" },
-  { time: "16:09", tag: "macro", tagText: "宏观", text: "伦敦上市烟草公司帝国品牌（Imperial Brands）拒绝奥驰亚与日本烟草提出的288亿英镑收购要约，称该报价“显著低估”公司价值。", source: "Financial Times", url: "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1" },
-  { time: "16:01", tag: "geo", tagText: "地缘", text: "埃克森美孚及其合作伙伴推进巴布亚新几内亚液化天然气项目，投资145亿美元；该国目标是将LNG产量接近翻倍，面向亚洲能源市场。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html" },
-  { time: "14:00", tag: "ai", tagText: "AI", text: "华尔街对AI债务愈发警惕，银行开始权衡在融资环境变化下仍愿为哪些数据中心项目提供资金；AI需求未见放缓，客户正评估如何确保数据中心如期建成。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html" },
-  { time: "13:00", tag: "macro", tagText: "宏观", text: "据英国《金融时报》，美国和英国银行因资本监管规则被稀释而获得约2.2万亿美元的资本空间提升；特朗普政府推动去监管，背后是银行业多年游说反对金融危机后的改革。", source: "Financial Times", url: "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "geo", tagText: "地缘", text: "海湾国家寻求避免卷入伊朗打击范围，美国地区盟友担心华盛顿任何对伊行动都可能招致对其领土的袭击。", source: "Financial Times", url: "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月18日 00:26 CST";
+const breakingDate = "2026年12月18日 05:06 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "04:58", tag: "ai", tagText: "AI", text: "AI人才招聘初创公司Mercor承认，在发生安全事件后有客户暂停了项目。CEO就公司中国业务的指控作出回应，此前一个自称服务于竞争对手的匿名账号已撤回相关说法。事件凸显AI供应链与数据安全事件对初创公司客户关系的直接影响。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/" },
+  { time: "03:55", tag: "geo", tagText: "地缘", text: "美国商务部长卢特尼克在参议院一场火药味十足的听证会上表示，将要求芯片制造商在受出口管制的芯片与GPU中加入软件机制，一旦这些芯片流入被禁地点即可被“变砖”失效，以防走私中国。他同时为英伟达CEO黄仁勋辩护，称不知晓黄仁勋有任何危害国家安全的行为；议员则当场反驳称“你意识到这有多疯狂吗”，并宣布已要求英伟达董事会于明年公开作证，就AI芯片涉嫌走私中国的角色作出说明。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" },
+  { time: "02:53", tag: "ai", tagText: "AI", text: "OpenAI最新旗舰模型GPT-6.3 Astra在网络上被大量玩家“玩坏”：用户展示其可通过推理猜出PIN码、读取唇语、从纸张碎片的移动轨迹还原被粉碎的文件、并根据笔尖运动辨认手写字迹。该模型看似“无所不能”的推断能力引发对其被用于监控用途的安全担忧。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine" },
+  { time: "02:29", tag: "ai", tagText: "AI", text: "法国AI初创公司Mistral发布两款更小但能力更强的开放权重模型，宣称在性能与效率上可与中国的开源模型一较高下。此举被视为欧洲厂商正面挑战中国在开源AI领域的主导地位，并瞄准前沿AI领导权。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" },
+  { time: "02:09", tag: "tech", tagText: "科技", text: "AI应用构建工具Lovable突破网页应用范畴，用户现可通过“氛围编程”（vibe-coding）创建、测试原生iOS与Android应用并提交至苹果与谷歌应用商店。这表明AI代码生成工具正从网站向移动原生开发生态延伸。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/" },
+  { time: "02:00", tag: "ai", tagText: "AI", text: "Anthropic为Claude新增语音功能：桌面端上线quick write测试版，用户可在Windows、Mac和Linux的其他应用与网站中直接口述由AI代为输入，无需再复制粘贴；同时Claude支持通过语音触发任务、撰写邮件，并可对与他人的对话进行实时翻译。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" },
   { time: "23:21", tag: "ai", tagText: "AI", text: "AI安全研究人员指出，前沿实验室未向外部研究者开放聊天机器人，导致无法评估其对用户心理健康的安全性。在青少年和易受伤害群体广泛使用AI陪伴产品的背景下，缺乏独立审计正引发监管关注。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/" },
   { time: "23:11", tag: "tech", tagText: "科技", text: "英伟达 reportedly 暂停向中国发运多款AI芯片，尽管按现行美国出口管制法律技术上仍被允许销售。此举可能影响中国AI算力供给与英伟达在华收入，也凸显出口管制与企业合规之间的张力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" },
   { time: "23:00", tag: "tech", tagText: "科技", text: "Signal基金会总裁梅雷迪思·惠特克（Meredith Whittaker）在The Verge播客中警告，AI可能导致端到端加密私密通信在两年内终结；她强调必须推动后量子加密部署，以抵御密码破译能力提升和AI用于监控的风险。", source: "The Verge", url: "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption" },
@@ -1668,14 +1674,8 @@ const aiBreakingNews = [
   { time: "17:40", tag: "geo", tagText: "地缘", text: "美国财长贝森特表示，英伟达H200是美国目前允许对华出售的最先进芯片，但这一性能上限未来将逐步提高；同日特朗普称“非顶级”AI芯片对华销售可以谈，带动英伟达股价大涨约4%。有关方面正在明确对华芯片出口管制中的性能上限，并计划随后逐步放宽限制。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5" },
   { time: "12:59", tag: "geo", tagText: "地缘", text: "据朝鲜日报报道，尽管美国实施出口管制，中国军方仍在设法获取英伟达AI芯片。这一动向凸显中国在推进军事智能化方面对美国高端算力的持续依赖，也反映出口管制在执行与堵漏上面临的挑战，可能促使华盛顿进一步收紧审查与执法。", source: "Chosun Ilbo (조선일보)", url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYnc5SEVVVS1MbS1QQnVwbXJwZlpDY2JJazl6V0d3RG13eEhCUjRVSkZTZmVNWGRUQ3BpQzljMnMxbVU4cWxnNU1iRzJaR2MzdVVRR2Rha2h2VTNlUHdxbHdaWlpoQmpkbXc0YnNpem5TTzFRTHdMczVBbWRzaEcxa2xqaHBDX0lv?oc=5" },
   { time: "12:53", tag: "tech", tagText: "科技", text: "TechCrunch报道，AI视频生成创业公司Higgsfield围绕AI视频打造出快速增长的业务，其联合创始人称，产品在内容创作者中的高频使用与分发模式推动了营收快速攀升，并将聚焦模型与工作流，以应对Runway、可灵等对手的竞争。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/" },
-  { time: "09:09", tag: "ai", tagText: "AI", text: "Meta的Muse代理现已能生成图像和视频，并可在Meta旗下各社交应用间分享；同时Muse登陆美国Meta AI智能眼镜，支持连接应用与服务、跨设备续聊和自定义唤醒词。这意味着节假日期间社交平台可能涌入大量AI生成内容，也显示Meta正把多模态生成和可穿戴入口整合进同一AI生态。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/" },
-  { time: "08:46", tag: "ai", tagText: "AI", text: "印度AI投资公司Mettle完成首期基金募集，规模达3.35亿美元，将重点投资印度本土AI初创企业。此举显示全球资本正加速布局印度AI生态，或推动当地基础模型、应用及算力基础设施发展。", source: "Bloomberg", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXhSVkd4OTJvbnFxS0lRMktKMXR1WUE1RU15OVgtOU1XM2Nrck83cUk4RlpRQ3Y5UDl4UXZERllFUXZVdzd1MnA1LXcxcUtMUlhoLTJIV2Yzb21aSG56UDZ6SVpGMWNrNm9KVjczWElZTDliRkZ5YkdQUHd2RmdadzRLV1p6OFZlVEYta1dOTWw2ZWhBYVZHNkxQcTBlVU91a05XVzBGZVc0bFphRVJQbFA1WQ?oc=5" },
-  { time: "08:46", tag: "ai", tagText: "AI", text: "甲骨文回应AI泡沫质疑，称其AI基础设施扩建到2030年「资金完全充足」，并以剩余履约义务（RPO）佐证需求；但报道指出，其资本开支与已确认收入之间仍存在明显缺口，市场对AI基建融资可持续性的争论未止。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/" },
-  { time: "08:21", tag: "ai", tagText: "AI", text: "前OpenAI与Anthropic研究人员在宣誓证词中指控，两家公司在商业压力、员工财务激励和激烈竞争下压低安全标准，引发外界对其安全承诺可信度的质疑；此举可能加剧监管审查、诉讼风险及对前沿AI公司治理透明度的关注。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" },
-  { time: "08:03", tag: "tech", tagText: "科技", text: "BBC报道，多家竞争对手正从英伟达手中蚕食市场份额，反映AI芯片竞争格局趋于多元；在定制ASIC、云厂商自研芯片与租赁模式并行的背景下，英伟达GPU的主导地位面临更实质挑战。", source: "BBC", url: "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZUpuSXp2ZHFKSGw0MHZxNS1KV3JqNXFhRHFzYVhKLWRMbG5qM2pHaU4yT2JfbGtuOTd1a1F0OVZPZEpuanJxVzc1cFpnUDN3eTd1SHFiX1huOWM?oc=5" },
-  { time: "06:01", tag: "ai", tagText: "AI", text: "谷歌发布首款专用前沿网络安全模型Titanium，称已用于协助研究人员发现关键系统中的零日漏洞。这表明AI厂商正将前沿模型垂直应用于网络攻防领域，可能重塑漏洞挖掘与安全防御的效率与竞争格局。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" },
 ];
-const aiBreakingDate = "2026年12月18日 00:26 CST";
+const aiBreakingDate = "2026年12月18日 05:06 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
