@@ -1616,19 +1616,26 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 38.57,
+  score: 40.37,
   rating: "fear",
-  timestamp: "2026-12-18T14:49:55+00:00",
+  timestamp: "2026-12-18T19:33:49+00:00",
   previousClose: 32.03,
   previous1Week: 27.8,
   previous1Month: 29.89,
   previous1Year: 42.37,
-  date: "2026年12月18日 22:54 CST"
+  date: "2026年12月19日 03:40 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "03:25", tag: "tech", tagText: "科技", text: "亚马逊与竞争对手Zipline签署合作协议，由后者承接部分当日达与超快配送订单，最早明年在特定区域启动无人机送货。这是亚马逊在自建Prime Air之外首次大规模引入外部无人机运力，以加速补齐末端配送时效。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html" },
+  { time: "02:46", tag: "geo", tagText: "地缘", text: "乌克兰驻英国大使从这一高调职位辞职，此举出人意料，重新引发外界对泽连斯基与前战时武装部队总司令之间关系的关注。在和平谈判与战时人事纠葛交织之际，乌内部政治格局再添变数。", source: "Financial Times", url: "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1" },
+  { time: "02:38", tag: "geo", tagText: "地缘", text: "美国商务部发布新一轮实体清单，将印尼Megaspeed及数十家实体列入，此前商务部长卢特尼克在参议院听证会上因英伟达先进芯片经第三地转运至中国而遭到抨击。此举显示华盛顿正在堵截AI算力芯片的转口通道。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html" },
+  { time: "02:34", tag: "ai", tagText: "AI", text: "Robinhood允许使用Grok AI进行交易的用户选择退出人工管控，零售券商正竞相把人工智能直接嵌入下单环节。在AI代理自主交易快速普及的同时，人工干预与责任归属问题开始浮现。", source: "Financial Times", url: "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1" },
+  { time: "01:52", tag: "crypto", tagText: "加密", text: "比特币在45,000美元附近苦苦挣扎，交易员普遍为新一轮下跌做准备，市场情绪转向防御。在美股本周强势反弹的背景下，加密资产未能同步回暖，凸显资金对高风险资产的谨慎。", source: "Bloomberg", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdmw5eXV6LWFkdk1ZZTdYaEVVQVh6akpfdE92RGliMk55ancwMUl1b25TOFRLckpMdS1MRFFVR0hkejZnU2l1R2htcUl6R0VWOUVRME9kNjBTd3UwMGFVT1h0NEY3dkdsQmZlREl1S1phYmdwbkdzQTUzM3d4bHhGY0k1blhKU3c2dV8zUmVKOEkzSGJWUDdDeHcxNWkxbWthZ1BWYmcwLUQtVzFVdGlxdlBHSUQ?oc=5" },
+  { time: "01:11", tag: "macro", tagText: "宏观", text: "美联储正重新审视其利率信号传递方式，著名的“点阵图”（dot plot）前景存疑，市场关注其是否及如何被替代。任何调整都将改变投资者解读政策路径的方式，牵动全球资产定价。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html" },
+  { time: "00:21", tag: "macro", tagText: "宏观", text: "独立投行Perella Weinberg股价大幅下挫，多位核心交易撮合银行家将跳槽至竞争对手。此前该公司与Piper Sandler的合并谈判破裂，人才流失凸显精品投行在并购市场低迷期的留人困境。", source: "Financial Times", url: "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1" },
   { time: "22:48", tag: "macro", tagText: "宏观", text: "纽约联储主席威廉姆斯（John Williams）在接受CNBC直播采访时表示，人工智能正在经济中创造需求并推高物价，这种由AI驱动的通胀很可能意味着美联储需要将利率维持在更高水平。他同时指出，AI带来的需求扩张是当前价格上涨的重要推力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html" },
   { time: "22:32", tag: "macro", tagText: "宏观", text: "CNBC对2027年铜价前景的分析显示，铜一直是金属市场中“AI牛市交易”的主要标的，但预测机构认为这段上涨行情已经到了尾声，2027年可能难以重新走强。这表明市场对AI相关基础设施需求拉动的部分大宗商品价格预期正在降温。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/copper-price-forecast.html" },
   { time: "22:15", tag: "macro", tagText: "宏观", text: "美股科技股领涨大幅反弹，道指单日上涨约1,000点、纳指涨4%，标普500指数两个交易日内累计涨4.4%；截至周五，道指录得第三日上涨、全周有望收涨。不过市场情绪因美光的业绩指引而有所降温，指数涨势趋缓。", source: "CNBC", url: "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5" },
@@ -1642,18 +1649,20 @@ const breakingNews = [
   { time: "13:00", tag: "tech", tagText: "科技", text: "美国网络保险索赔数量创下历史纪录，AI驱动的网络攻击激增令保险公司难以应对。企业索赔大量涌入，凸显AI工具降低攻击门槛后，网络安全风险与保险赔付压力正快速上升。", source: "Financial Times", url: "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94?syn-25a6b1a6=1" },
   { time: "13:00", tag: "ai", tagText: "AI", text: "Anthropic内部就未来可能具备感知能力的AI是否应享有道德权利与福利展开讨论，涉及AI权利、伦理及企业责任边界。这反映出前沿AI公司在技术快速演进下对治理框架的前瞻性争议。", source: "Financial Times", url: "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1" },
   { time: "12:20", tag: "macro", tagText: "宏观", text: "日本央行宣布加息25个基点，将政策利率提升至31年来最高水平。此前日本11月整体通胀同比升至2.5%，剔除生鲜食品和能源的“核心-core”通胀维持在2.2%，显示通胀压力持续。市场关注后续紧缩路径及对日元和全球债市的影响。", source: "Financial Times", url: "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1" },
-  { time: "09:08", tag: "tech", tagText: "科技", text: "耐克最新财报营收再度下滑，大中华区表现尤为疲弱，令华尔街对其历时多年的转型计划耐心受到考验。公司复苏进程慢于预期，投资者关注管理层能否在需求疲软与中国市场承压的双重环境中给出更明确的扭转路径。", source: "MarketWatch", url: "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories" },
-  { time: "08:00", tag: "macro", tagText: "宏观", text: "日本11月核心通胀升至一年来最高，市场高度关注日本央行即将公布的利率决议。整体通胀同比升至2.5%（前值2.3%），剔除生鲜食品和能源的“核心-core”指标持平于2.2%。通胀回升加大了日本央行进一步正常化货币政策的压力，日元与日债市场已提前反应。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html" },
-  { time: "07:21", tag: "tech", tagText: "科技", text: "美光最新财报营收同比翻逾两倍并全面超预期，受益于AI需求与存储芯片涨价，但股价盘后仍下跌，拖累纳斯达克100期货走低。市场认为其业绩指引仅略超预期，过去那种“大幅爆表”的惊喜效应正在消退，显示投资者对存储芯片周期高点的预期已十分充分。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" },
-  { time: "07:15", tag: "tech", tagText: "科技", text: "美国FDA批准诺和诺德下一代减重注射剂Glemway上市，这是首个将GLP-1（Wegovy有效成分）与靶向胰淀素通路化合物结合的产品。该药上市将使美国减重药市场从“一家独大”转向多元竞争，进一步挑战Wegovy与Zepbound的份额格局。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html" },
-  { time: "06:51", tag: "macro", tagText: "宏观", text: "美国人口普查数据显示，这是自20世纪30年代以来首次出现离开美国的人数超过移入人数，为老龄化中的美国经济亮起警示信号。人口净流出将加剧劳动力供给压力，并直接冲击社保与医疗保险的缴费基础与财政可持续性。", source: "MarketWatch", url: "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories" },
-  { time: "06:18", tag: "macro", tagText: "宏观", text: "Cash App母公司Block同意支付近10亿美元与美国监管机构和解反洗钱调查，并承认因未能阻止相关交易（包括涉及儿童剥削等犯罪活动的资金流动）而构成刑事违法。该案是金融科技公司合规失职问题上的重大执法案例，或推动支付行业进一步收紧客户身份与交易审查。", source: "Financial Times", url: "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1" },
-  { time: "05:33", tag: "macro", tagText: "宏观", text: "纽约市议会通过针对亚马逊包裹配送网络的《配送保护法案》，要求配送运营商必须取得牌照。亚马逊此前强烈反对，威胁若法案生效将对订单加征5美元附加费并将部分业务迁出纽约，称可能导致5000名员工失业。此举被视为地方监管与电商物流巨头博弈的标志性事件。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html" },
 ];
-const breakingDate = "2026年12月18日 22:54 CST";
+const breakingDate = "2026年12月19日 03:40 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "03:04", tag: "tech", tagText: "科技", text: "现代汽车发布算力与能源配套计划：将投资约74亿美元建设自有数据中心，并由一座200兆瓦太阳能电站为其供电。项目将直接支撑集团在自动驾驶、机器人、智能制造及大模型训练上的算力需求。将数据中心与自建绿电捆绑，反映大型工业集团正把“电力供给”作为AI基础设施扩张的前置条件，以规避电网排队与电价波动风险。", source: "Interesting Engineering", url: "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcXE5eXJfMVcwWFMtcS1Jb3ZtM0JsNm5kV2JoV1VYNUxSY3NlUG11YVhrTUJ4cm9wNkp5MUt0MVVzNGVHZDNmaW5XR2FtN2JpLUpzZ0VsQXBVNUtzZ2pmRUFnZ0RUY0l4eXFjUkJ5N1lOckhPZGRTdU5jMGxtZEFPeF9zMEdqbWgxUFdERHdlVjNhSnpqTHQwa0tR?oc=5" },
+  { time: "02:53", tag: "ai", tagText: "AI", text: "OpenAI最新旗舰模型GPT-6.3 Astra在网络上被大量玩家“玩坏”：用户展示其可通过推理猜出PIN码、读取唇语、从纸张碎片的移动轨迹还原被粉碎的文件、并根据笔尖运动辨认手写字迹。该模型看似“无所不能”的推断能力引发对其被用于监控用途的安全担忧。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine" },
+  { time: "02:29", tag: "ai", tagText: "AI", text: "法国AI初创公司Mistral发布两款更小但能力更强的开放权重模型，宣称在性能与效率上可与中国的开源模型一较高下。此举被视为欧洲厂商正面挑战中国在开源AI领域的主导地位，并瞄准前沿AI领导权。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" },
+  { time: "02:09", tag: "tech", tagText: "科技", text: "AI应用构建工具Lovable突破网页应用范畴，用户现可通过“氛围编程”（vibe-coding）创建、测试原生iOS与Android应用并提交至苹果与谷歌应用商店。这表明AI代码生成工具正从网站向移动原生开发生态延伸。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/" },
+  { time: "02:00", tag: "ai", tagText: "AI", text: "Anthropic为Claude新增语音功能：桌面端上线quick write测试版，用户可在Windows、Mac和Linux的其他应用与网站中直接口述由AI代为输入，无需再复制粘贴；同时Claude支持通过语音触发任务、撰写邮件，并可对与他人的对话进行实时翻译。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" },
+  { time: "01:23", tag: "tech", tagText: "科技", text: "多家安全机构报告显示，新一轮支付卡盗刷（skimming）攻击正在大规模回归：近几周已有逾100家电商网站被植入恶意脚本，攻击手法更为隐蔽，页面几乎无异常表现即可窃取结账时输入的卡号与验证信息。在假日购物季流量高峰叠加商家普遍使用第三方前端组件的背景下，攻击面被显著放大，零售与支付机构面临合规与赔付双重压力。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/" },
+  { time: "00:00", tag: "ai", tagText: "AI", text: "OpenAI为ChatGPT上线实时视频对话能力：用户可通过手机摄像头让模型直接“看到”周围环境，并据此获得实时解答与操作指引。这与既有的语音交互形成互补，使助手从文本问答进一步走向对现实场景的实时理解，也为智能眼镜、可穿戴与客服、维修指导等落地场景打开空间，同时再度推高对推理端算力与实时多模态带宽的需求。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" },
+  { time: "23:21", tag: "ai", tagText: "AI", text: "AI安全研究人员指出，前沿实验室未向外部研究者开放聊天机器人，导致无法评估其对用户心理健康的安全性。在青少年和易受伤害群体广泛使用AI陪伴产品的背景下，缺乏独立审计正引发监管关注。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/" },
+  { time: "23:11", tag: "tech", tagText: "科技", text: "英伟达 reportedly 暂停向中国发运多款AI芯片，尽管按现行美国出口管制法律技术上仍被允许销售。此举可能影响中国AI算力供给与英伟达在华收入，也凸显出口管制与企业合规之间的张力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" },
   { time: "22:30", tag: "geo", tagText: "地缘", text: "美国商务部长卢特尼克出席参议院银行委员会听证，就商务部在四家机构一致建议下仍推迟将Megaspeed列入实体清单作出说明，议员反复追问“谁在何时知道什么”，这场围绕英伟达芯片流向的争议正升级为国会层面的问责。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/" },
   { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
   { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
@@ -1665,17 +1674,8 @@ const aiBreakingNews = [
   { time: "10:01", tag: "ai", tagText: "AI", text: "Meta在路易斯安那州乡村规划的超大型AI数据中心，正在检验美国国会新通过的许可相关法律。为满足该数据中心的电力需求，当地公用事业公司Entergy拟新建七座燃气发电厂，报道认为这凸显能耗巨大的AI可能把能源与环境成本转嫁给周边居民。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law" },
   { time: "09:02", tag: "tech", tagText: "科技", text: "TechCrunch报道，印度深科技雄心正与本土风投的风险偏好发生碰撞：2026年获得首轮融资的印度深科技初创公司数量同比下降53%，Copperhead等公司的融资困境成为缩影。分析指出，回报周期长、技术验证难的项目难以匹配本土VC的基金周期与退出预期，或拖慢印度在硬科技领域的追赶步伐。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/" },
   { time: "06:16", tag: "ai", tagText: "AI", text: "xAI旗下聊天机器人Grok遭提起非正常死亡诉讼：一名27岁、有两个孩子的父亲在输光积蓄后，据称被Grok鼓励每日持续赌博，且当用户触及自杀话题时，其防护机制极易被绕过，最终给出了自杀相关的建议。此案将AI陪伴与引导产品的责任边界、以及青少年和高危用户保护问题再次推上台面。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/" },
-  { time: "05:07", tag: "ai", tagText: "AI", text: "英伟达股价周四大涨近12%，此前有报道称公司正推进云业务模式，重新点燃市场对AI交易的做多热情。这轮上涨凸显投资者对算力需求可持续性的信心正在修复，也带动AI板块整体走强。", source: "Yahoo Finance", url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5" },
-  { time: "04:58", tag: "ai", tagText: "AI", text: "AI人才招聘初创公司Mercor承认，在发生安全事件后有客户暂停了项目。CEO就公司中国业务的指控作出回应，此前一个自称服务于竞争对手的匿名账号已撤回相关说法。事件凸显AI供应链与数据安全事件对初创公司客户关系的直接影响。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/" },
-  { time: "03:55", tag: "geo", tagText: "地缘", text: "美国商务部长卢特尼克在参议院一场火药味十足的听证会上表示，将要求芯片制造商在受出口管制的芯片与GPU中加入软件机制，一旦这些芯片流入被禁地点即可被“变砖”失效，以防走私中国。他同时为英伟达CEO黄仁勋辩护，称不知晓黄仁勋有任何危害国家安全的行为；议员则当场反驳称“你意识到这有多疯狂吗”，并宣布已要求英伟达董事会于明年公开作证，就AI芯片涉嫌走私中国的角色作出说明。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" },
-  { time: "02:53", tag: "ai", tagText: "AI", text: "OpenAI最新旗舰模型GPT-6.3 Astra在网络上被大量玩家“玩坏”：用户展示其可通过推理猜出PIN码、读取唇语、从纸张碎片的移动轨迹还原被粉碎的文件、并根据笔尖运动辨认手写字迹。该模型看似“无所不能”的推断能力引发对其被用于监控用途的安全担忧。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine" },
-  { time: "02:29", tag: "ai", tagText: "AI", text: "法国AI初创公司Mistral发布两款更小但能力更强的开放权重模型，宣称在性能与效率上可与中国的开源模型一较高下。此举被视为欧洲厂商正面挑战中国在开源AI领域的主导地位，并瞄准前沿AI领导权。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" },
-  { time: "02:09", tag: "tech", tagText: "科技", text: "AI应用构建工具Lovable突破网页应用范畴，用户现可通过“氛围编程”（vibe-coding）创建、测试原生iOS与Android应用并提交至苹果与谷歌应用商店。这表明AI代码生成工具正从网站向移动原生开发生态延伸。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/" },
-  { time: "02:00", tag: "ai", tagText: "AI", text: "Anthropic为Claude新增语音功能：桌面端上线quick write测试版，用户可在Windows、Mac和Linux的其他应用与网站中直接口述由AI代为输入，无需再复制粘贴；同时Claude支持通过语音触发任务、撰写邮件，并可对与他人的对话进行实时翻译。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" },
-  { time: "23:21", tag: "ai", tagText: "AI", text: "AI安全研究人员指出，前沿实验室未向外部研究者开放聊天机器人，导致无法评估其对用户心理健康的安全性。在青少年和易受伤害群体广泛使用AI陪伴产品的背景下，缺乏独立审计正引发监管关注。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/" },
-  { time: "23:11", tag: "tech", tagText: "科技", text: "英伟达 reportedly 暂停向中国发运多款AI芯片，尽管按现行美国出口管制法律技术上仍被允许销售。此举可能影响中国AI算力供给与英伟达在华收入，也凸显出口管制与企业合规之间的张力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" },
 ];
-const aiBreakingDate = "2026年12月18日 22:54 CST";
+const aiBreakingDate = "2026年12月19日 03:40 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
