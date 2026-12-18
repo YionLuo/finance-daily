@@ -1616,19 +1616,26 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 31.97,
+  score: 38.57,
   rating: "fear",
-  timestamp: "2026-12-18T01:00:00+00:00",
+  timestamp: "2026-12-18T14:49:55+00:00",
   previousClose: 32.03,
   previous1Week: 27.8,
   previous1Month: 29.89,
   previous1Year: 42.37,
-  date: "2026年12月18日 16:01 CST"
+  date: "2026年12月18日 22:54 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "22:48", tag: "macro", tagText: "宏观", text: "纽约联储主席威廉姆斯（John Williams）在接受CNBC直播采访时表示，人工智能正在经济中创造需求并推高物价，这种由AI驱动的通胀很可能意味着美联储需要将利率维持在更高水平。他同时指出，AI带来的需求扩张是当前价格上涨的重要推力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html" },
+  { time: "22:32", tag: "macro", tagText: "宏观", text: "CNBC对2027年铜价前景的分析显示，铜一直是金属市场中“AI牛市交易”的主要标的，但预测机构认为这段上涨行情已经到了尾声，2027年可能难以重新走强。这表明市场对AI相关基础设施需求拉动的部分大宗商品价格预期正在降温。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/copper-price-forecast.html" },
+  { time: "22:15", tag: "macro", tagText: "宏观", text: "美股科技股领涨大幅反弹，道指单日上涨约1,000点、纳指涨4%，标普500指数两个交易日内累计涨4.4%；截至周五，道指录得第三日上涨、全周有望收涨。不过市场情绪因美光的业绩指引而有所降温，指数涨势趋缓。", source: "CNBC", url: "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5" },
+  { time: "22:03", tag: "geo", tagText: "地缘", text: "英国《金融时报》报道，2026年已成为数十年来全球航运最危险的一年。从波斯湾到黑海的多地冲突中，遭袭船只超过500艘，航运保险费率与运费因此被推高，全球关键贸易通道的安全风险显著上升。", source: "Financial Times", url: "https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9?syn-25a6b1a6=1" },
+  { time: "21:00", tag: "ai", tagText: "AI", text: "英国《金融时报》将Anthropic联合创始人达里奥·阿莫迪（Dario Amodei）与丹妮拉·阿莫迪（Daniela Amodei）兄妹评为2026年度人物。FT指出，在完成历史上规模最大的IPO后，这对创始人兄妹正主导并定义AI行业的发展走向。", source: "Financial Times", url: "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1" },
+  { time: "20:30", tag: "macro", tagText: "宏观", text: "英国《金融时报》报道，美国财长贝森特（Scott Bessent）通过财政部操作实施的“隐形量化宽松”正在全速推进，并且已经引发部分融资市场压力。报道指出，这一避开传统购债渠道的变相宽松手段规模正在扩大，其对货币市场流动性的扰动值得关注。", source: "Financial Times", url: "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7?syn-25a6b1a6=1" },
+  { time: "20:00", tag: "macro", tagText: "宏观", text: "美联航、达美航空等美国航司表示，高端舱位是未来多年稳定利润的关键，正将运力与投资以前所未有地力度向头等舱、商务舱及其他溢价产品倾斜，以摆脱对经济舱需求的依赖，并将利润增长更多地寄托于高收入旅客群体。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html" },
   { time: "14:19", tag: "macro", tagText: "宏观", text: "韩国央行面临76年来首次罢工威胁。争议焦点是央行可能迁出首尔，员工反对该计划。若罢工成真，将影响韩国货币政策运作与金融市场信心。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html" },
   { time: "13:09", tag: "tech", tagText: "科技", text: "路透社独家报道，摩根大通CEO戴蒙已告知美国各大银行CEO，摩根大通目标是在明年7月前部署后量子加密技术，以防范未来量子计算对金融加密体系的威胁。此举可能推动银行业加快密码系统升级。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxPel9QUXA0TWhDMm5nb2NYR19iRHhIUGRTSUlqcjBnbmVrNXJFZnNzdk13QWFndEZUejFEUEFCbDlqRXlRemxTVVh5ckhNMWVscl9tNjhpdkVFSlNpTHd0LTZieEpXd2lKM2tvYWk3Rk5YWk44VjBlLXVGVldVNEozN2RzcmRWdzMxZVZEZEdpeG1RY2M5UkVDb0ZlcGdkM3JiWTRoUXloQkl3cC1yakl4MGs2QQ?oc=5" },
   { time: "13:00", tag: "macro", tagText: "宏观", text: "法国总理勒科尔努提出更为慷慨的养老金方案，以推动预算案通过。其少数派政府预计将在国民议会信任投票中过关，从而避免政治僵局。该预算案是法国恢复财政纪律和稳定市场信心的关键考验。", source: "Financial Times", url: "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1" },
@@ -1642,18 +1649,17 @@ const breakingNews = [
   { time: "06:51", tag: "macro", tagText: "宏观", text: "美国人口普查数据显示，这是自20世纪30年代以来首次出现离开美国的人数超过移入人数，为老龄化中的美国经济亮起警示信号。人口净流出将加剧劳动力供给压力，并直接冲击社保与医疗保险的缴费基础与财政可持续性。", source: "MarketWatch", url: "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories" },
   { time: "06:18", tag: "macro", tagText: "宏观", text: "Cash App母公司Block同意支付近10亿美元与美国监管机构和解反洗钱调查，并承认因未能阻止相关交易（包括涉及儿童剥削等犯罪活动的资金流动）而构成刑事违法。该案是金融科技公司合规失职问题上的重大执法案例，或推动支付行业进一步收紧客户身份与交易审查。", source: "Financial Times", url: "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1" },
   { time: "05:33", tag: "macro", tagText: "宏观", text: "纽约市议会通过针对亚马逊包裹配送网络的《配送保护法案》，要求配送运营商必须取得牌照。亚马逊此前强烈反对，威胁若法案生效将对订单加征5美元附加费并将部分业务迁出纽约，称可能导致5000名员工失业。此举被视为地方监管与电商物流巨头博弈的标志性事件。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html" },
-  { time: "04:54", tag: "macro", tagText: "宏观", text: "美国国会通过一揽子立法，内容包括更新《Secure 2.0》退休储蓄规则、改进国税局退税进度追踪以及加强对报税代理机构的监管。该法案被视为对退休制度与纳税人保护机制的一次系统性修补，具体条款将在未来数月逐步落地。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html" },
-  { time: "04:43", tag: "macro", tagText: "宏观", text: "周五将迎来创纪录的约9万亿美元“三重巫术日”期权到期（股指期货、股指期权与个股期权同日结算）。期权做市商的对冲头寸处于有利于推动股市上行的状态，市场人士认为这可能为年末“圣诞行情”扫清障碍；但同时也意味着波动率与成交量的集中放大。", source: "MarketWatch", url: "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae" },
-  { time: "03:30", tag: "geo", tagText: "地缘", text: "共和党控制的众议院与参议院以压倒性票数推翻特朗普对爱泼斯坦档案公开法案的否决，强制要求司法部披露更多相关文件。这是对总统否决权的一次罕见两党联合反制，进一步加剧白宫与国会在司法文件披露问题上的对立。", source: "Financial Times", url: "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1" },
-  { time: "03:06", tag: "crypto", tagText: "加密", text: "长期表现低迷的以太坊在“量子计算威胁”担忧下罕见地跑赢比特币。市场认为比特币的加密算法与地址体系对量子攻击的暴露度更高，而以太坊在账户抽象与可升级密码方案上的灵活性使其获得相对优势，资金开始押注这一结构性分化。", source: "Bloomberg", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZGhzUllfR2UxLW5SWU81TzY2UUM0bHI4YWItUWNUX2dJdnNMelpEbzZlaEpBUTd5Z0FVUDc1QkRhNkdLajBieXFmcnktRXFCN3RjTThTbHZzRWlZZ2xGNXI5eDlQOUptLVZ5bDdtSHNHV3ZTTVlkUFBQb1ZyUkpiRE1ZdWtsT1hMMVZnX3JtYkxNX0ZYYXVkMnNkVm1MN3IzOHpndDg1Zl9TYU4xNURTVDNLWW8?oc=5" },
-  { time: "02:01", tag: "ai", tagText: "AI", text: "Anthropic 发布新语音功能，包括“quick write”：用户可在电脑上“几乎任何应用或网站”中以语音代替键盘输入，同时语音模式也获升级。此举距 OpenAI 推出备受关注的 Skydive 仅数日，显示 AI 助手竞争正从文本问答转向系统级语音交互入口。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html" },
-  { time: "00:17", tag: "tech", tagText: "科技", text: "嘉信理财表示，Thinkorswim桌面端中断源于网络安全审查中发现的“可疑活动”。公司周三将该应用下线以进一步审查，但尚未披露具体问题细节。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html" },
-  { time: "00:11", tag: "tech", tagText: "科技", text: "欧盟对TikTok处以20亿美元罚款，称其推荐系统具有类似“老虎机”的成瘾性设计，违反《数字服务法》，并命令其取消无限滚动功能。这是欧盟DSA框架下史上最大罚单。", source: "MarketWatch", url: "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories" },
 ];
-const breakingDate = "2026年12月18日 16:01 CST";
+const breakingDate = "2026年12月18日 22:54 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "22:30", tag: "geo", tagText: "地缘", text: "美国商务部长卢特尼克出席参议院银行委员会听证，就商务部在四家机构一致建议下仍推迟将Megaspeed列入实体清单作出说明，议员反复追问“谁在何时知道什么”，这场围绕英伟达芯片流向的争议正升级为国会层面的问责。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/" },
+  { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
+  { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
+  { time: "22:25", tag: "tech", tagText: "科技", text: "Susquehanna称，博通未公开的AI芯片客户中，第五家可能是xAI；若大型AI公司加速采用定制芯片，将对英伟达GPU主导地位构成竞争警告。", source: "TIKR.com", url: "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeFVsaENJTi03QlJYWEdMUFprRTJlVk4ycEcyTWZyV3huZzdHMU9Xenp2MjRVTUNYYlhuUE45bG9YWU03bzY3Q1NYQmhOUVBYbkFDbU9PbFotQ0pwZDE5WTFSS0pIdDJHTUNHM3UzYXNnT3dmVWtiMHJmLUM1WmpCNjRMWXJxcERtMjRXRlNhN3l0bWdLbnhJTXZzWEYyNGpLbS1hcXVaZklTUjd5blBQcUdkeDZxMUdRY2Q5VlBqMVNDeWZzcTlORDJab0h6bGd2TDZVWFRoZVNKZThpRjRXNmNkVzhYOXpTeTRPek5mSDJRVWhOTkhlUFllSFo5dw?oc=5" },
+  { time: "21:44", tag: "ai", tagText: "AI", text: "《华尔街日报》报道，一名中国研究人员声称取得AI相关突破，引发外界对现有加密体系可能被攻破的担忧。该主张尚待同行验证，但已凸显AI在密码分析领域的潜在安全影响。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMGEtdlV2bkZ4ME1fRERHNmY1MkRyQ25lNmkzVnlIemRZTmRjU3NjbXBybVAzVkFQdk0talcwTVhybm5qT1BZNmNGeW1HTm5WVUJqQmhYTjF2YThKc1FDSHVhWHV3YUt3QXd4Zjhrb05JZ0cxTFJmb1lsM1U4VS1Gcy1KUjFhVHRTTmE5RlRhOFJpUjZ2bzNGTHFCOEx3UDNHU05VRklzREY0WnJM?oc=5" },
+  { time: "21:00", tag: "ai", tagText: "AI", text: "Anthropic表示，其Claude AI代理已在生物学领域生成“数万项”潜在发现或猜想，现呼吁人类科学家参与真实实验验证。此举显示AI正更深介入科研假设生成，但也带来验证成本与可靠性挑战。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses" },
   { time: "14:37", tag: "ai", tagText: "AI", text: "现代汽车宣布投资逾40亿美元建设下一代AI基础设施，以支撑其自动驾驶、机器人及智能制造等业务的大规模算力与研发需求。这表明传统车企正加快在AI基础设施上的投入，与科技巨头争夺算力资源。", source: "Vietnam.vn", url: "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaE4zUnNrb2lJTExkQlozdVhLTkZGQkpCTjQ5NzNWempjSGJPbTUwYkJSSGtrM0JLZW45SlN4azR4Nk9pcmVMTF83OVBLRklLdG1jUXlDa2pldTJLY1lGLTN5SXhubnh5VGtzN3dSTlVWMEF3TXdjTmR5NW5jcGk2V0wwRF9ZNGFZMHhYbA?oc=5" },
   { time: "13:55", tag: "ai", tagText: "AI", text: "《科学》杂志将AI对数学的变革评为2026年度科学突破。该评选指出，人工智能正从辅助计算工具转为参与前沿数学研究与证明探索，显著改变数学研究方式，反映AI在基础科学领域影响力快速上升。", source: "India Today", url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZkF6VWF6UGdlV014QmhHU0FDOFN6dDNNN0l0Sko2QUZQb0tTZk42VmthaW9XX01LYzc5QmdhS256RnRsSmZQN1pFOTB1QU82SmtKU0ZORGNjWkV4RWtENXJkT3FIeEZSLURjdlhBN0hoMENVN3RtVjV0OXBneGZTQmZWMmJNUkp4cW5pc1g1bmVWT0lrbWM1MWV3bGlDZF8wZW8xQ0MwV1NCTW05bG1DbDNVcnpxYWdtbnhTempKcm5KakdrYXBBZEZwOHNDUG1Rd0JOX2M1ZUR0bFhSOXfSAeMBQVVfeXFMUFlQbmszc2V6SVF5MklwdmtkZEVIaVJSNXkzOTlpUnQtMUZwZ09EajM3Uk1nUzdETVRYLUNBOEthbzVrS1I4NWh4aEgxWWg3Q0dkcFpQYjJBY3BMYm90NVc4bHZUeWRIYmFzNUxZNGRUanRnZU1IUnZBTlpWX3RPQ2RSTjFZTWx5dUNrRVpVVjM3SnRmVHZ2TUVLdUFhdnBKcFRnaklzTUZBSzJ0ZXdSV3F5YXBvN3U3WUdTampSdFBwWjFfWmY5OTdpanNOcy13V1IyMEUwMHlUa2Z0cnVQNlpyczQ?oc=5" },
   { time: "10:01", tag: "ai", tagText: "AI", text: "Meta在路易斯安那州乡村规划的超大型AI数据中心，正在检验美国国会新通过的许可相关法律。为满足该数据中心的电力需求，当地公用事业公司Entergy拟新建七座燃气发电厂，报道认为这凸显能耗巨大的AI可能把能源与环境成本转嫁给周边居民。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law" },
@@ -1668,14 +1674,8 @@ const aiBreakingNews = [
   { time: "02:00", tag: "ai", tagText: "AI", text: "Anthropic为Claude新增语音功能：桌面端上线quick write测试版，用户可在Windows、Mac和Linux的其他应用与网站中直接口述由AI代为输入，无需再复制粘贴；同时Claude支持通过语音触发任务、撰写邮件，并可对与他人的对话进行实时翻译。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" },
   { time: "23:21", tag: "ai", tagText: "AI", text: "AI安全研究人员指出，前沿实验室未向外部研究者开放聊天机器人，导致无法评估其对用户心理健康的安全性。在青少年和易受伤害群体广泛使用AI陪伴产品的背景下，缺乏独立审计正引发监管关注。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/" },
   { time: "23:11", tag: "tech", tagText: "科技", text: "英伟达 reportedly 暂停向中国发运多款AI芯片，尽管按现行美国出口管制法律技术上仍被允许销售。此举可能影响中国AI算力供给与英伟达在华收入，也凸显出口管制与企业合规之间的张力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" },
-  { time: "23:00", tag: "tech", tagText: "科技", text: "Signal基金会总裁梅雷迪思·惠特克（Meredith Whittaker）在The Verge播客中警告，AI可能导致端到端加密私密通信在两年内终结；她强调必须推动后量子加密部署，以抵御密码破译能力提升和AI用于监控的风险。", source: "The Verge", url: "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption" },
-  { time: "23:00", tag: "ai", tagText: "AI", text: "研究人员发现，像俄罗斯方块这样的电子游戏可作为一种非常规工具，帮助抵御日益增长的AI驱动网络攻击。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" },
-  { time: "22:30", tag: "geo", tagText: "地缘", text: "美国商务部长卢特尼克出席参议院银行委员会听证，就商务部在四家机构一致建议下仍推迟将Megaspeed列入实体清单作出说明，议员反复追问“谁在何时知道什么”，这场围绕英伟达芯片流向的争议正升级为国会层面的问责。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/" },
-  { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
-  { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
-  { time: "22:25", tag: "tech", tagText: "科技", text: "Susquehanna称，博通未公开的AI芯片客户中，第五家可能是xAI；若大型AI公司加速采用定制芯片，将对英伟达GPU主导地位构成竞争警告。", source: "TIKR.com", url: "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeFVsaENJTi03QlJYWEdMUFprRTJlVk4ycEcyTWZyV3huZzdHMU9Xenp2MjRVTUNYYlhuUE45bG9YWU03bzY3Q1NYQmhOUVBYbkFDbU9PbFotQ0pwZDE5WTFSS0pIdDJHTUNHM3UzYXNnT3dmVWtiMHJmLUM1WmpCNjRMWXJxcERtMjRXRlNhN3l0bWdLbnhJTXZzWEYyNGpLbS1hcXVaZklTUjd5blBQcUdkeDZxMUdRY2Q5VlBqMVNDeWZzcTlORDJab0h6bGd2TDZVWFRoZVNKZThpRjRXNmNkVzhYOXpTeTRPek5mSDJRVWhOTkhlUFllSFo5dw?oc=5" },
 ];
-const aiBreakingDate = "2026年12月18日 16:01 CST";
+const aiBreakingDate = "2026年12月18日 22:54 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
