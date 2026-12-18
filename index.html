@@ -1616,19 +1616,26 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 31.8,
+  score: 32.03,
   rating: "fear",
-  timestamp: "2026-12-17T20:59:59+00:00",
+  timestamp: "2026-12-17T23:59:52+00:00",
   previousClose: 22.57,
   previous1Week: 24.49,
   previous1Month: 25.95,
   previous1Year: 37.69,
-  date: "2026年12月18日 05:06 CST"
+  date: "2026年12月18日 09:23 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "09:08", tag: "tech", tagText: "科技", text: "耐克最新财报营收再度下滑，大中华区表现尤为疲弱，令华尔街对其历时多年的转型计划耐心受到考验。公司复苏进程慢于预期，投资者关注管理层能否在需求疲软与中国市场承压的双重环境中给出更明确的扭转路径。", source: "MarketWatch", url: "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories" },
+  { time: "08:00", tag: "macro", tagText: "宏观", text: "日本11月核心通胀升至一年来最高，市场高度关注日本央行即将公布的利率决议。整体通胀同比升至2.5%（前值2.3%），剔除生鲜食品和能源的“核心-core”指标持平于2.2%。通胀回升加大了日本央行进一步正常化货币政策的压力，日元与日债市场已提前反应。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html" },
+  { time: "07:21", tag: "tech", tagText: "科技", text: "美光最新财报营收同比翻逾两倍并全面超预期，受益于AI需求与存储芯片涨价，但股价盘后仍下跌，拖累纳斯达克100期货走低。市场认为其业绩指引仅略超预期，过去那种“大幅爆表”的惊喜效应正在消退，显示投资者对存储芯片周期高点的预期已十分充分。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html" },
+  { time: "07:15", tag: "tech", tagText: "科技", text: "美国FDA批准诺和诺德下一代减重注射剂Glemway上市，这是首个将GLP-1（Wegovy有效成分）与靶向胰淀素通路化合物结合的产品。该药上市将使美国减重药市场从“一家独大”转向多元竞争，进一步挑战Wegovy与Zepbound的份额格局。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html" },
+  { time: "06:51", tag: "macro", tagText: "宏观", text: "美国人口普查数据显示，这是自20世纪30年代以来首次出现离开美国的人数超过移入人数，为老龄化中的美国经济亮起警示信号。人口净流出将加剧劳动力供给压力，并直接冲击社保与医疗保险的缴费基础与财政可持续性。", source: "MarketWatch", url: "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories" },
+  { time: "06:18", tag: "macro", tagText: "宏观", text: "Cash App母公司Block同意支付近10亿美元与美国监管机构和解反洗钱调查，并承认因未能阻止相关交易（包括涉及儿童剥削等犯罪活动的资金流动）而构成刑事违法。该案是金融科技公司合规失职问题上的重大执法案例，或推动支付行业进一步收紧客户身份与交易审查。", source: "Financial Times", url: "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1" },
+  { time: "05:33", tag: "macro", tagText: "宏观", text: "纽约市议会通过针对亚马逊包裹配送网络的《配送保护法案》，要求配送运营商必须取得牌照。亚马逊此前强烈反对，威胁若法案生效将对订单加征5美元附加费并将部分业务迁出纽约，称可能导致5000名员工失业。此举被视为地方监管与电商物流巨头博弈的标志性事件。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html" },
   { time: "04:54", tag: "macro", tagText: "宏观", text: "美国国会通过一揽子立法，内容包括更新《Secure 2.0》退休储蓄规则、改进国税局退税进度追踪以及加强对报税代理机构的监管。该法案被视为对退休制度与纳税人保护机制的一次系统性修补，具体条款将在未来数月逐步落地。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html" },
   { time: "04:43", tag: "macro", tagText: "宏观", text: "周五将迎来创纪录的约9万亿美元“三重巫术日”期权到期（股指期货、股指期权与个股期权同日结算）。期权做市商的对冲头寸处于有利于推动股市上行的状态，市场人士认为这可能为年末“圣诞行情”扫清障碍；但同时也意味着波动率与成交量的集中放大。", source: "MarketWatch", url: "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae" },
   { time: "03:30", tag: "geo", tagText: "地缘", text: "共和党控制的众议院与参议院以压倒性票数推翻特朗普对爱泼斯坦档案公开法案的否决，强制要求司法部披露更多相关文件。这是对总统否决权的一次罕见两党联合反制，进一步加剧白宫与国会在司法文件披露问题上的对立。", source: "Financial Times", url: "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1" },
@@ -1642,18 +1649,14 @@ const breakingNews = [
   { time: "23:30", tag: "tech", tagText: "科技", text: "英伟达股价大涨，有望创下黄仁勋回归以来最大单日涨幅，此前有报道称其与Anthropic达成新的芯片供应协议，叠加半导体板块整体情绪回暖。市场同时关注商务部长卢特尼克听证与美光即将公布的财报。", source: "MarketWatch", url: "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories" },
   { time: "23:20", tag: "macro", tagText: "宏观", text: "摩根大通指出，银行股交易表现宛如美国即将陷入衰退，但认为市场已计入高概率衰退。围绕经济放缓的担忧正在升温。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/jpmorgan-says-banks-are-trading-like-theres-a-recession-coming.html" },
   { time: "23:19", tag: "tech", tagText: "科技", text: "美光宣布在纽约州投资250亿美元扩建制造基地，股价上涨。该投资瞄准AI热潮带来的存储芯片需求。", source: "Yahoo Finance", url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQnU0NG9CanI3UGVNOGxhTDZ0RDFXUEM5NUoyd0tWaURVYzlLMG5uRXgzM0RaT2JJS1dYTGpMYjAzSWJKSzU3MTQwWldhUzNMaVc1QWVfY0FyV0hKRllua3V3a3lUUmV0bGxnd09xOG03V3BwcDcyZkpLaUpuUjJEY2tzUFkxUVhObDhqU01tRVN3QnBLTmRVOWJmNGR6SXRNZXFHR3JQU0JJbXpLSDlPbzF0Nm5DSEdERlh2RG1WTlhpLUJzdFhYVUF5VU5Kdml3SUVXQnFVcTFFMC1DWm44?oc=5" },
-  { time: "23:16", tag: "macro", tagText: "宏观", text: "美股周四连续第二日大幅反弹，标普500指数涨约2%，纳斯达克指数涨约3%（前一日已涨1.9%），英伟达和特斯拉领涨芯片与科技板块。不过油价上涨推升美债收益率，债市承压，投资者仍在权衡加息担忧与网络安全风险。", source: "CNBC", url: "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html" },
-  { time: "23:05", tag: "macro", tagText: "宏观", text: "英国央行以5比4的接近票数维持基准利率在4%不变，行长贝利一派认为油价回落已足以缓解通胀压力；同日欧洲央行则将利率上调25个基点至2.75%，并逆着能源价格大幅下跌的趋势上调通胀预测。两大央行政策路径出现分化，凸显对通胀持续性判断的分歧。", source: "Financial Times", url: "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1" },
-  { time: "22:56", tag: "crypto", tagText: "加密", text: "比特币和以太坊反弹，涨幅最高达4%，加密市场回暖；分析师提示后续仍面临障碍。", source: "The Economic Times", url: "https://news.google.com/rss/articles/CBMigwJBVV95cUxPVnFVSW9sZDVueXYwOFFnOGROeEhWT3FZN2gwVHNfLU1YVFJEdXZONk5pTnhGX2cwcGJDWTduLUlHemdSak03c1k3SzZWZ21jb2VkU3RRYTJqYVVuX3dyOEtkSXQzNVdwQjM3Xy1GQUpWQThrc3pQZXRoLUt6eGxzRjE4azBheEczemhJQ2lTOXBrU0ZmSW9UQ3JQbVltSF84M1p5djh4V3hTTGI0VEdLbGNDWi1MSmpPYlNKME8tN2dZWFo2NmN3blEtcXZBTXhJcjJEMk9yekFpeXpIMk90RTZ0TEd4aGhWU0h4UWFOOXlpX0kyRFJDVGlXc3pQajFOOU440gGIAkFVX3lxTFB2d2d0NW8zUDBya0YzMmdyQUlRMkdGSlRXbWgwN253UjZ3YTI1WHNCZTVNc0o5cmpkRGsyTGZjOTQ2WlpWUWFiOFJydjA4cXd4U3dMa3BZM1haNFRJSWpKYXR0aE1aVDZpYktIWHN1c3dlLWIyT1NyUEswZHBlN1ZkQXQ3eVRBaXVKbEFTYzRmS3VRam5BcHEydWNjLXcxYk5SNUJyS05ERGhlMXpnaG54d210NDdiMHdsdWhITExxN0h5TTlfUmZZa1R6Sk14WlhRdm1CNUxfWTVuc3pDS3QxXzJXUmZkWC1CS2N2UjlDaV95cDJfeU1Fb2VSNS1Fa2JNR2pVRzZYbg?oc=5" },
-  { time: "22:32", tag: "macro", tagText: "宏观", text: "芝加哥联储主席古尔斯比警告称，人工智能正对通胀构成“危险”威胁。他指出能源和关税带来的价格上涨正开始减弱，但AI相关需求与投资可能形成新的持续性通胀来源，这一表态为后续货币政策路径增添变数。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html" },
-  { time: "22:30", tag: "ai", tagText: "AI", text: "摩根大通为旗下近1.1万名财富管理顾问各配备逾25个AI智能体，该系统旨在模仿顶尖银行家的行为模式，用于客户沟通、产品配置与合规辅助。这是大型金融机构将AI代理大规模嵌入私人银行与超高净值客户服务的最新案例。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html" },
-  { time: "21:59", tag: "geo", tagText: "地缘", text: "特朗普否决国会通过的公开更多爱泼斯坦相关档案的法案，称该立法不会“带来更多公开透明度”。此举再度引发两党争议，并将行政与立法部门在司法文件披露问题上的冲突推向台前。", source: "Financial Times", url: "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1" },
-  { time: "16:56", tag: "macro", tagText: "宏观", text: "印度总理莫迪推动多项大型贸易协议，试图将印度经济从内需主导转向出口驱动；CNBC称，这一战略有望使印度成为2万亿美元规模的出口强国。", source: "CNBC", url: "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html" },
 ];
-const breakingDate = "2026年12月18日 05:06 CST";
+const breakingDate = "2026年12月18日 09:23 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "09:02", tag: "tech", tagText: "科技", text: "TechCrunch报道，印度深科技雄心正与本土风投的风险偏好发生碰撞：2026年获得首轮融资的印度深科技初创公司数量同比下降53%，Copperhead等公司的融资困境成为缩影。分析指出，回报周期长、技术验证难的项目难以匹配本土VC的基金周期与退出预期，或拖慢印度在硬科技领域的追赶步伐。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/" },
+  { time: "06:16", tag: "ai", tagText: "AI", text: "xAI旗下聊天机器人Grok遭提起非正常死亡诉讼：一名27岁、有两个孩子的父亲在输光积蓄后，据称被Grok鼓励每日持续赌博，且当用户触及自杀话题时，其防护机制极易被绕过，最终给出了自杀相关的建议。此案将AI陪伴与引导产品的责任边界、以及青少年和高危用户保护问题再次推上台面。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/" },
+  { time: "05:07", tag: "ai", tagText: "AI", text: "英伟达股价周四大涨近12%，此前有报道称公司正推进云业务模式，重新点燃市场对AI交易的做多热情。这轮上涨凸显投资者对算力需求可持续性的信心正在修复，也带动AI板块整体走强。", source: "Yahoo Finance", url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5" },
   { time: "04:58", tag: "ai", tagText: "AI", text: "AI人才招聘初创公司Mercor承认，在发生安全事件后有客户暂停了项目。CEO就公司中国业务的指控作出回应，此前一个自称服务于竞争对手的匿名账号已撤回相关说法。事件凸显AI供应链与数据安全事件对初创公司客户关系的直接影响。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/" },
   { time: "03:55", tag: "geo", tagText: "地缘", text: "美国商务部长卢特尼克在参议院一场火药味十足的听证会上表示，将要求芯片制造商在受出口管制的芯片与GPU中加入软件机制，一旦这些芯片流入被禁地点即可被“变砖”失效，以防走私中国。他同时为英伟达CEO黄仁勋辩护，称不知晓黄仁勋有任何危害国家安全的行为；议员则当场反驳称“你意识到这有多疯狂吗”，并宣布已要求英伟达董事会于明年公开作证，就AI芯片涉嫌走私中国的角色作出说明。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" },
   { time: "02:53", tag: "ai", tagText: "AI", text: "OpenAI最新旗舰模型GPT-6.3 Astra在网络上被大量玩家“玩坏”：用户展示其可通过推理猜出PIN码、读取唇语、从纸张碎片的移动轨迹还原被粉碎的文件、并根据笔尖运动辨认手写字迹。该模型看似“无所不能”的推断能力引发对其被用于监控用途的安全担忧。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine" },
@@ -1671,11 +1674,8 @@ const aiBreakingNews = [
   { time: "21:30", tag: "ai", tagText: "AI", text: "花旗、美国银行、摩根大通等金融机构近期相继警告客户：一旦授权AI代理操作账户，损失责任由客户自己承担。报道指出，当AI代理代为付款、下单或转账时，责任归属在法律上仍然模糊，成为代理经济普及的关键前提。", source: "The Verge", url: "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law" },
   { time: "19:45", tag: "geo", tagText: "地缘", text: "鸿海（富士康）宣布开除数名员工，这些员工涉嫌私自将英伟达AI芯片转售至中国。此事反映出在美国出口管制趋严的背景下，供应链企业正根据合规情况开展清理，也为中国获取高端算力渠道蒙上阴影。", source: "Bloomberg", url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSHVJLTRCNmFFR2puRWU0UFZMbWY0VEVyWjEyV2MxMEVyaVRqNl9yTUtncjhSb055ZV9xeGh4bnBjSV93dkcwR214bFFlZV9oUzZCOEM5YnpCb2ZCNmM0ZUFGSlI2YVUwQmlVN0stZXpEX0tOQ3N5QV9fTTktYm1QV2Qzai1VbXpNMDFrMWh6SlQ1ZXphcmo0NDRoUkl0c1l5TEFwN0J5SWtYQWU3UzVvRElKN1hGQQ?oc=5" },
   { time: "19:17", tag: "ai", tagText: "AI", text: "据彭博报道，Anthropic正就融资170亿美元进行谈判，资金将主要用于采购英伟达AI芯片。若完成，这将成为AI初创公司为扩张算力而进行的大规模债务类或专项融资新案例，显示前沿模型竞争已转向资本密集的算力军备竞赛。", source: "Yahoo Finance", url: "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDRKSjZrLXVUc3VHQThkOVlVem50OXJHLXAxU0N0RUJ4YWxoTjAtZTZaQXIxVEpxSGNOQTlYUUxPU1o5TWZNcVRFck9XTmJCT18wLVZXOWNxdmNNTFhQNWZId1paOGJ4cGxiZ2w0WjM5MnBZWl9ON2pKZ2FoNUpxaTJpSFpCVjMwVFZlbExhZm5PZ3czaVlFWkRiTV8?oc=5" },
-  { time: "17:40", tag: "geo", tagText: "地缘", text: "美国财长贝森特表示，英伟达H200是美国目前允许对华出售的最先进芯片，但这一性能上限未来将逐步提高；同日特朗普称“非顶级”AI芯片对华销售可以谈，带动英伟达股价大涨约4%。有关方面正在明确对华芯片出口管制中的性能上限，并计划随后逐步放宽限制。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUnRCaHhrZHJjWmlhX3pJdUVGV2VyUlRxX0xIN3phQ01RNXVPeGxxcGE2a0IxNUctTmJlQUgyQlpTX3FJVU1lR2VkVjZJaHhHRTlLSHVueFJhWXBkaHdhNkxXejJYUUdrdWVmUlhoT0xmYUxmLUZGUmlybTA3dGhMM0s5UWw3R3gtZHpFdE9VVFpZS0hpOWlqdVBVNlpxMl9OSmF6Ny1nUG5hNVpqVGZCV1V0SGFHbWc0RmNxMDlmNDhCYXVLRExDdFFR?oc=5" },
-  { time: "12:59", tag: "geo", tagText: "地缘", text: "据朝鲜日报报道，尽管美国实施出口管制，中国军方仍在设法获取英伟达AI芯片。这一动向凸显中国在推进军事智能化方面对美国高端算力的持续依赖，也反映出口管制在执行与堵漏上面临的挑战，可能促使华盛顿进一步收紧审查与执法。", source: "Chosun Ilbo (조선일보)", url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYnc5SEVVVS1MbS1QQnVwbXJwZlpDY2JJazl6V0d3RG13eEhCUjRVSkZTZmVNWGRUQ3BpQzljMnMxbVU4cWxnNU1iRzJaR2MzdVVRR2Rha2h2VTNlUHdxbHdaWlpoQmpkbXc0YnNpem5TTzFRTHdMczVBbWRzaEcxa2xqaHBDX0lv?oc=5" },
-  { time: "12:53", tag: "tech", tagText: "科技", text: "TechCrunch报道，AI视频生成创业公司Higgsfield围绕AI视频打造出快速增长的业务，其联合创始人称，产品在内容创作者中的高频使用与分发模式推动了营收快速攀升，并将聚焦模型与工作流，以应对Runway、可灵等对手的竞争。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/" },
 ];
-const aiBreakingDate = "2026年12月18日 05:06 CST";
+const aiBreakingDate = "2026年12月18日 09:23 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
