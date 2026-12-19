@@ -1623,12 +1623,18 @@ const fearGreedData = {
   previous1Week: 27.8,
   previous1Month: 29.89,
   previous1Year: 42.37,
-  date: "2026年12月19日 12:55 CST"
+  date: "2026年12月19日 18:38 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "17:35", tag: "macro", tagText: "宏观", text: "德国迪尔（Diehl）家族旗下工业集团加入对TK电梯（TK Elevator）的竞购，寻求借此实现业务多元化。该交易已吸引多家全球私募股权机构参与，是欧洲工业资产并购市场的又一大型争夺战，反映家族资本与私募基金在优质工业资产上的正面竞争。", source: "Financial Times", url: "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1" },
+  { time: "14:19", tag: "macro", tagText: "宏观", text: "韩国央行面临76年来首次罢工威胁。争议焦点是央行可能迁出首尔，员工反对该计划。若罢工成真，将影响韩国货币政策运作与金融市场信心。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html" },
+  { time: "14:01", tag: "crypto", tagText: "加密", text: "比特币反弹突破47,000美元，24小时内上涨约5.5%，以太坊同期涨超3%，加密市场在近期低迷后整体回暖。分析指出，本轮反弹伴随市场对托管风险的重新定价——交易平台与机构托管安排的安全性成为资金配置的核心考量，投资者正从单纯的价格博弈转向对资产实际控制权的审视。此前市场情绪一度偏防御，交易员普遍为新一轮下跌做准备，此次反弹能否延续仍取决于美股风险偏好的持续性。", source: "Investing.com", url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcU9jQXNEY3paNVRZcXhaNkl1b3U2RC0xWW84MUtjUGx1QUc5Z0p6clJuNVN2NXhQbkx3cEF6LVo1aXNiZDh4OWFiaFY5Z2I3TE42Q2gza0g2LW9FWHA3bUJaQ2xXZ0tsaFdqOV91RHBVaGg4LU45bWR3WHlYVExGd0R3bGRUN0t3VDdEdTF6bVVTSHFLQlRfc0Q1UUhRZlBsTHVkWGcxbVlzRVFVdDBaTnEycEJiOGZpZWlDUEpDUQ?oc=5" },
+  { time: "14:00", tag: "macro", tagText: "宏观", text: "核能重回政策主流，各国正竞相推进小型模块化反应堆（SMR）建设，认为其成本更低、建设周期更短。但在由谁买单的问题上分歧严重：政府、公用事业公司和制造商围绕成本分摊、电价机制与政府担保责任争执不下，涉及劳斯莱斯SMR、法国电力旗下SGE等多家项目的融资模式尚未定型。这一分歧可能拖慢被视为AI数据中心与工业脱碳关键电力来源的部署进度。", source: "CNBC", url: "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html" },
+  { time: "13:00", tag: "macro", tagText: "宏观", text: "澳大利亚麦格理集团在对英国宽带业务计提5亿英镑减值后，将KCom移交给贷款方，实质放弃对该资产的控制权。此举凸显英国宽带行业正面临激烈价格竞争与融资成本上升的双重挤压，高杠杆电信基础设施资产的估值压力正在显性化，也为私募信贷与杠杆收购在欧洲基建领域的风险敞口提供了新的警示信号。", source: "Financial Times", url: "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "法国前总理加布里埃尔·阿塔尔（Gabriel Attal）在总统竞选中将矛头指向养老金领取者，警告若不限制养老金支出，法国将面临沦为“老人统治”（gerontocracy）的风险。此番表态正值法国财政赤字与债务水平承压、评级机构持续关注之际，养老金改革预计将成为2027年大选的核心财政议题，并牵动欧元区主权债市场对法国财政纪律的评估。", source: "Financial Times", url: "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1" },
   { time: "12:20", tag: "macro", tagText: "宏观", text: "日本央行宣布加息25个基点，将政策利率提升至31年来最高水平。此前日本11月整体通胀同比升至2.5%，剔除生鲜食品和能源的“核心-core”通胀维持在2.2%，显示通胀压力持续。市场关注后续紧缩路径及对日元和全球债市的影响。", source: "Financial Times", url: "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1" },
   { time: "07:46", tag: "geo", tagText: "地缘", text: "美国总统特朗普召集商务部长卢特尼克与财政部长贝森特会面，试图调解两人的公开冲突。双方围绕英伟达芯片出口丑闻公开交恶，暴露了白宫内部在科技出口管制与对华政策上的裂痕，或影响后续产业与贸易决策。", source: "Financial Times", url: "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1" },
   { time: "07:30", tag: "crypto", tagText: "加密", text: "美国特种部队士兵甘农·肯·范戴克（Gannon Ken Van Dyke）因利用提前获知的委内瑞拉“马杜罗突袭”行动内幕信息在 Polymarket 上押注，被判电汇欺诈#。他共从预测市场交易中获利逾40万美元，其余四项指控获判无罪。此案被视为对预测市场“内幕交易”监管边界的一次标志性判决。", source: "Financial Times", url: "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1" },
@@ -1643,17 +1649,12 @@ const breakingNews = [
   { time: "00:21", tag: "macro", tagText: "宏观", text: "独立投行Perella Weinberg股价大幅下挫，多位核心交易撮合银行家将跳槽至竞争对手。此前该公司与Piper Sandler的合并谈判破裂，人才流失凸显精品投行在并购市场低迷期的留人困境。", source: "Financial Times", url: "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1" },
   { time: "22:48", tag: "macro", tagText: "宏观", text: "纽约联储主席威廉姆斯（John Williams）在接受CNBC直播采访时表示，人工智能正在经济中创造需求并推高物价，这种由AI驱动的通胀很可能意味着美联储需要将利率维持在更高水平。他同时指出，AI带来的需求扩张是当前价格上涨的重要推力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html" },
   { time: "22:32", tag: "macro", tagText: "宏观", text: "CNBC对2027年铜价前景的分析显示，铜一直是金属市场中“AI牛市交易”的主要标的，但预测机构认为这段上涨行情已经到了尾声，2027年可能难以重新走强。这表明市场对AI相关基础设施需求拉动的部分大宗商品价格预期正在降温。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/copper-price-forecast.html" },
-  { time: "22:15", tag: "macro", tagText: "宏观", text: "美股科技股领涨大幅反弹，道指单日上涨约1,000点、纳指涨4%，标普500指数两个交易日内累计涨4.4%；截至周五，道指录得第三日上涨、全周有望收涨。不过市场情绪因美光的业绩指引而有所降温，指数涨势趋缓。", source: "CNBC", url: "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5" },
-  { time: "22:03", tag: "geo", tagText: "地缘", text: "英国《金融时报》报道，2026年已成为数十年来全球航运最危险的一年。从波斯湾到黑海的多地冲突中，遭袭船只超过500艘，航运保险费率与运费因此被推高，全球关键贸易通道的安全风险显著上升。", source: "Financial Times", url: "https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9?syn-25a6b1a6=1" },
-  { time: "21:00", tag: "ai", tagText: "AI", text: "英国《金融时报》将Anthropic联合创始人达里奥·阿莫迪（Dario Amodei）与丹妮拉·阿莫迪（Daniela Amodei）兄妹评为2026年度人物。FT指出，在完成历史上规模最大的IPO后，这对创始人兄妹正主导并定义AI行业的发展走向。", source: "Financial Times", url: "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1" },
-  { time: "20:30", tag: "macro", tagText: "宏观", text: "英国《金融时报》报道，美国财长贝森特（Scott Bessent）通过财政部操作实施的“隐形量化宽松”正在全速推进，并且已经引发部分融资市场压力。报道指出，这一避开传统购债渠道的变相宽松手段规模正在扩大，其对货币市场流动性的扰动值得关注。", source: "Financial Times", url: "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7?syn-25a6b1a6=1" },
-  { time: "20:00", tag: "macro", tagText: "宏观", text: "美联航、达美航空等美国航司表示，高端舱位是未来多年稳定利润的关键，正将运力与投资以前所未有地力度向头等舱、商务舱及其他溢价产品倾斜，以摆脱对经济舱需求的依赖，并将利润增长更多地寄托于高收入旅客群体。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html" },
-  { time: "14:19", tag: "macro", tagText: "宏观", text: "韩国央行面临76年来首次罢工威胁。争议焦点是央行可能迁出首尔，员工反对该计划。若罢工成真，将影响韩国货币政策运作与金融市场信心。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html" },
 ];
-const breakingDate = "2026年12月19日 12:55 CST";
+const breakingDate = "2026年12月19日 18:38 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "13:02", tag: "tech", tagText: "科技", text: "福布斯中东报道，一家总部位于旧金山的机器人初创公司完成15亿美元融资，估值达到206亿美元，成为本轮人形机器人及具身智能热潮中规模最大的单笔融资之一。该交易凸显资本仍在大举押注机器人与AI在物理世界中的落地应用，尽管相关公司商业化收入尚处早期。", source: "Forbes Middle East", url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRkJISHV0c3U0SzcxUXhVYmh1NXRfS2RUS1ZheVN2TXBkQWRoOG8zVHcweWZ5VlprakhMNlVNWlNJYkxHMndZeEk2TWhQTm5WVW9ISkNNaE92SHZCRHYzN3RMemdFZC1peG5NZ05fUU12R3pLSlY4SU91ZFVNU1R4R2dUcGtfSy1HaXN1QmxnRWxUUkhZMEExb2xYemtWdnFKTHptT2dqUTBOd1NfYXluUW10ckVCVjh4aFYtaE5udWJ4NWJkcjNueQ?oc=5" },
   { time: "07:04", tag: "ai", tagText: "AI", text: "OpenAI宣布，面向电脑的Skydive语音控制模式本周早些时候在macOS上线后，现已登陆Windows版ChatGPT桌面应用。用户可通过语音直接操控电脑端ChatGPT交互，进一步扩展桌面端语音能力。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" },
   { time: "06:55", tag: "tech", tagText: "科技", text: "美国公共电视机构Nine PBS在云端服务商突然“失联”后，一度无法访问约50TB数据，事件暴露出机构对单一云服务商的高度依赖风险。该机构称已从中吸取“重要教训”，包括数据备份与供应商退出机制等问题，凸显云服务中断或供应商违约对媒体与公共机构数据资产的威胁。", source: "Ars Technica", url: "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/" },
   { time: "06:37", tag: "ai", tagText: "AI", text: "美国联邦贸易委员会（FTC）与司法部（DOJ）表示，所谓“反向收购式挖人”（reverse acquihire）——即一家公司同时获取另一家公司的人才与技术——同样必须接受反垄断审查。此类交易在AI时代已成为科技巨头吞并初创企业的常见手段，新表态意味着这类规避并购审查的操作将面临更严格约束。", source: "The Verge", url: "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" },
@@ -1673,9 +1674,8 @@ const aiBreakingNews = [
   { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
   { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
   { time: "22:25", tag: "tech", tagText: "科技", text: "Susquehanna称，博通未公开的AI芯片客户中，第五家可能是xAI；若大型AI公司加速采用定制芯片，将对英伟达GPU主导地位构成竞争警告。", source: "TIKR.com", url: "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeFVsaENJTi03QlJYWEdMUFprRTJlVk4ycEcyTWZyV3huZzdHMU9Xenp2MjRVTUNYYlhuUE45bG9YWU03bzY3Q1NYQmhOUVBYbkFDbU9PbFotQ0pwZDE5WTFSS0pIdDJHTUNHM3UzYXNnT3dmVWtiMHJmLUM1WmpCNjRMWXJxcERtMjRXRlNhN3l0bWdLbnhJTXZzWEYyNGpLbS1hcXVaZklTUjd5blBQcUdkeDZxMUdRY2Q5VlBqMVNDeWZzcTlORDJab0h6bGd2TDZVWFRoZVNKZThpRjRXNmNkVzhYOXpTeTRPek5mSDJRVWhOTkhlUFllSFo5dw?oc=5" },
-  { time: "21:44", tag: "ai", tagText: "AI", text: "《华尔街日报》报道，一名中国研究人员声称取得AI相关突破，引发外界对现有加密体系可能被攻破的担忧。该主张尚待同行验证，但已凸显AI在密码分析领域的潜在安全影响。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMGEtdlV2bkZ4ME1fRERHNmY1MkRyQ25lNmkzVnlIemRZTmRjU3NjbXBybVAzVkFQdk0talcwTVhybm5qT1BZNmNGeW1HTm5WVUJqQmhYTjF2YThKc1FDSHVhWHV3YUt3QXd4Zjhrb05JZ0cxTFJmb1lsM1U4VS1Gcy1KUjFhVHRTTmE5RlRhOFJpUjZ2bzNGTHFCOEx3UDNHU05VRklzREY0WnJM?oc=5" },
 ];
-const aiBreakingDate = "2026年12月19日 12:55 CST";
+const aiBreakingDate = "2026年12月19日 18:38 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
