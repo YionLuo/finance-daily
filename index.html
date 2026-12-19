@@ -1618,17 +1618,22 @@
 const fearGreedData = {
   score: 40.43,
   rating: "fear",
-  timestamp: "2026-12-18T23:16:39+00:00",
+  timestamp: "2026-12-18T23:59:51+00:00",
   previousClose: 32.03,
   previous1Week: 27.8,
   previous1Month: 29.89,
   previous1Year: 42.37,
-  date: "2026年12月19日 07:33 CST"
+  date: "2026年12月19日 12:55 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "12:20", tag: "macro", tagText: "宏观", text: "日本央行宣布加息25个基点，将政策利率提升至31年来最高水平。此前日本11月整体通胀同比升至2.5%，剔除生鲜食品和能源的“核心-core”通胀维持在2.2%，显示通胀压力持续。市场关注后续紧缩路径及对日元和全球债市的影响。", source: "Financial Times", url: "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1" },
+  { time: "07:46", tag: "geo", tagText: "地缘", text: "美国总统特朗普召集商务部长卢特尼克与财政部长贝森特会面，试图调解两人的公开冲突。双方围绕英伟达芯片出口丑闻公开交恶，暴露了白宫内部在科技出口管制与对华政策上的裂痕，或影响后续产业与贸易决策。", source: "Financial Times", url: "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1" },
+  { time: "07:30", tag: "crypto", tagText: "加密", text: "美国特种部队士兵甘农·肯·范戴克（Gannon Ken Van Dyke）因利用提前获知的委内瑞拉“马杜罗突袭”行动内幕信息在 Polymarket 上押注，被判电汇欺诈#。他共从预测市场交易中获利逾40万美元，其余四项指控获判无罪。此案被视为对预测市场“内幕交易”监管边界的一次标志性判决。", source: "Financial Times", url: "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1" },
+  { time: "07:12", tag: "ai", tagText: "AI", text: "AI公司 Anthropic 股价大涨推动其估值突破2万亿美元，成为历史上仅有的第八家迈过该市值门槛的美国公司。在AI热潮推动下，其估值规模已跻身苹果、微软等超大型科技股行列。", source: "MarketWatch", url: "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories" },
+  { time: "06:58", tag: "macro", tagText: "宏观", text: "枪杀联合健康（UnitedHealthcare）#CEO布莱恩·汤普森的被告路易吉·曼吉奥内被判处35年以上监禁。检方曾建议终身监禁，辩护方请求不超过25年。该案已成美国民众对医保体系不满情绪的集中爆发点，再度引发关于保险公司定价与拒赔行为的广泛争议。", source: "Financial Times", url: "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1" },
   { time: "03:25", tag: "tech", tagText: "科技", text: "亚马逊与竞争对手Zipline签署合作协议，由后者承接部分当日达与超快配送订单，最早明年在特定区域启动无人机送货。这是亚马逊在自建Prime Air之外首次大规模引入外部无人机运力，以加速补齐末端配送时效。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html" },
   { time: "02:46", tag: "geo", tagText: "地缘", text: "乌克兰驻英国大使从这一高调职位辞职，此举出人意料，重新引发外界对泽连斯基与前战时武装部队总司令之间关系的关注。在和平谈判与战时人事纠葛交织之际，乌内部政治格局再添变数。", source: "Financial Times", url: "https://www.ft.com/content/6b29389c-6b87-438e-8912-27717c443319?syn-25a6b1a6=1" },
   { time: "02:38", tag: "geo", tagText: "地缘", text: "美国商务部发布新一轮实体清单，将印尼Megaspeed及数十家实体列入，此前商务部长卢特尼克在参议院听证会上因英伟达先进芯片经第三地转运至中国而遭到抨击。此举显示华盛顿正在堵截AI算力芯片的转口通道。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html" },
@@ -1644,16 +1649,12 @@ const breakingNews = [
   { time: "20:30", tag: "macro", tagText: "宏观", text: "英国《金融时报》报道，美国财长贝森特（Scott Bessent）通过财政部操作实施的“隐形量化宽松”正在全速推进，并且已经引发部分融资市场压力。报道指出，这一避开传统购债渠道的变相宽松手段规模正在扩大，其对货币市场流动性的扰动值得关注。", source: "Financial Times", url: "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7?syn-25a6b1a6=1" },
   { time: "20:00", tag: "macro", tagText: "宏观", text: "美联航、达美航空等美国航司表示，高端舱位是未来多年稳定利润的关键，正将运力与投资以前所未有地力度向头等舱、商务舱及其他溢价产品倾斜，以摆脱对经济舱需求的依赖，并将利润增长更多地寄托于高收入旅客群体。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html" },
   { time: "14:19", tag: "macro", tagText: "宏观", text: "韩国央行面临76年来首次罢工威胁。争议焦点是央行可能迁出首尔，员工反对该计划。若罢工成真，将影响韩国货币政策运作与金融市场信心。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html" },
-  { time: "13:09", tag: "tech", tagText: "科技", text: "路透社独家报道，摩根大通CEO戴蒙已告知美国各大银行CEO，摩根大通目标是在明年7月前部署后量子加密技术，以防范未来量子计算对金融加密体系的威胁。此举可能推动银行业加快密码系统升级。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxPel9QUXA0TWhDMm5nb2NYR19iRHhIUGRTSUlqcjBnbmVrNXJFZnNzdk13QWFndEZUejFEUEFCbDlqRXlRemxTVVh5ckhNMWVscl9tNjhpdkVFSlNpTHd0LTZieEpXd2lKM2tvYWk3Rk5YWk44VjBlLXVGVldVNEozN2RzcmRWdzMxZVZEZEdpeG1RY2M5UkVDb0ZlcGdkM3JiWTRoUXloQkl3cC1yakl4MGs2QQ?oc=5" },
-  { time: "13:00", tag: "macro", tagText: "宏观", text: "法国总理勒科尔努提出更为慷慨的养老金方案，以推动预算案通过。其少数派政府预计将在国民议会信任投票中过关，从而避免政治僵局。该预算案是法国恢复财政纪律和稳定市场信心的关键考验。", source: "Financial Times", url: "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "tech", tagText: "科技", text: "美国网络保险索赔数量创下历史纪录，AI驱动的网络攻击激增令保险公司难以应对。企业索赔大量涌入，凸显AI工具降低攻击门槛后，网络安全风险与保险赔付压力正快速上升。", source: "Financial Times", url: "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "ai", tagText: "AI", text: "Anthropic内部就未来可能具备感知能力的AI是否应享有道德权利与福利展开讨论，涉及AI权利、伦理及企业责任边界。这反映出前沿AI公司在技术快速演进下对治理框架的前瞻性争议。", source: "Financial Times", url: "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1" },
-  { time: "12:20", tag: "macro", tagText: "宏观", text: "日本央行宣布加息25个基点，将政策利率提升至31年来最高水平。此前日本11月整体通胀同比升至2.5%，剔除生鲜食品和能源的“核心-core”通胀维持在2.2%，显示通胀压力持续。市场关注后续紧缩路径及对日元和全球债市的影响。", source: "Financial Times", url: "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月19日 07:33 CST";
+const breakingDate = "2026年12月19日 12:55 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "07:04", tag: "ai", tagText: "AI", text: "OpenAI宣布，面向电脑的Skydive语音控制模式本周早些时候在macOS上线后，现已登陆Windows版ChatGPT桌面应用。用户可通过语音直接操控电脑端ChatGPT交互，进一步扩展桌面端语音能力。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control" },
   { time: "06:55", tag: "tech", tagText: "科技", text: "美国公共电视机构Nine PBS在云端服务商突然“失联”后，一度无法访问约50TB数据，事件暴露出机构对单一云服务商的高度依赖风险。该机构称已从中吸取“重要教训”，包括数据备份与供应商退出机制等问题，凸显云服务中断或供应商违约对媒体与公共机构数据资产的威胁。", source: "Ars Technica", url: "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/" },
   { time: "06:37", tag: "ai", tagText: "AI", text: "美国联邦贸易委员会（FTC）与司法部（DOJ）表示，所谓“反向收购式挖人”（reverse acquihire）——即一家公司同时获取另一家公司的人才与技术——同样必须接受反垄断审查。此类交易在AI时代已成为科技巨头吞并初创企业的常见手段，新表态意味着这类规避并购审查的操作将面临更严格约束。", source: "The Verge", url: "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" },
   { time: "06:19", tag: "tech", tagText: "科技", text: "数字权利组织电子前哨基金会（EFF）呼吁谷歌允许所有用户一键关闭搜索中的AI功能，并同步推出一款免费浏览器扩展，可自动移除谷歌与必应搜索结果中的AI生成摘要。此举针对搜索入口被AI摘要大量占据、原始链接与内容创作者流量被侵蚀的问题，反映出用户对AI搜索默认开启的不满正在上升。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" },
@@ -1673,9 +1674,8 @@ const aiBreakingNews = [
   { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
   { time: "22:25", tag: "tech", tagText: "科技", text: "Susquehanna称，博通未公开的AI芯片客户中，第五家可能是xAI；若大型AI公司加速采用定制芯片，将对英伟达GPU主导地位构成竞争警告。", source: "TIKR.com", url: "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeFVsaENJTi03QlJYWEdMUFprRTJlVk4ycEcyTWZyV3huZzdHMU9Xenp2MjRVTUNYYlhuUE45bG9YWU03bzY3Q1NYQmhOUVBYbkFDbU9PbFotQ0pwZDE5WTFSS0pIdDJHTUNHM3UzYXNnT3dmVWtiMHJmLUM1WmpCNjRMWXJxcERtMjRXRlNhN3l0bWdLbnhJTXZzWEYyNGpLbS1hcXVaZklTUjd5blBQcUdkeDZxMUdRY2Q5VlBqMVNDeWZzcTlORDJab0h6bGd2TDZVWFRoZVNKZThpRjRXNmNkVzhYOXpTeTRPek5mSDJRVWhOTkhlUFllSFo5dw?oc=5" },
   { time: "21:44", tag: "ai", tagText: "AI", text: "《华尔街日报》报道，一名中国研究人员声称取得AI相关突破，引发外界对现有加密体系可能被攻破的担忧。该主张尚待同行验证，但已凸显AI在密码分析领域的潜在安全影响。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMGEtdlV2bkZ4ME1fRERHNmY1MkRyQ25lNmkzVnlIemRZTmRjU3NjbXBybVAzVkFQdk0talcwTVhybm5qT1BZNmNGeW1HTm5WVUJqQmhYTjF2YThKc1FDSHVhWHV3YUt3QXd4Zjhrb05JZ0cxTFJmb1lsM1U4VS1Gcy1KUjFhVHRTTmE5RlRhOFJpUjZ2bzNGTHFCOEx3UDNHU05VRklzREY0WnJM?oc=5" },
-  { time: "21:00", tag: "ai", tagText: "AI", text: "Anthropic表示，其Claude AI代理已在生物学领域生成“数万项”潜在发现或猜想，现呼吁人类科学家参与真实实验验证。此举显示AI正更深介入科研假设生成，但也带来验证成本与可靠性挑战。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses" },
 ];
-const aiBreakingDate = "2026年12月19日 07:33 CST";
+const aiBreakingDate = "2026年12月19日 12:55 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
