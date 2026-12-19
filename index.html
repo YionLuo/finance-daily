@@ -1623,12 +1623,14 @@ const fearGreedData = {
   previous1Week: 27.8,
   previous1Month: 29.89,
   previous1Year: 42.37,
-  date: "2026年12月19日 23:33 CST"
+  date: "2026年12月19日 23:48 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "23:13", tag: "tech", tagText: "科技", text: "有线耳机、数码相机等“复古科技”产品重回节日心愿单。调查显示，78%的Z世代消费者希望收到怀旧、无屏幕类礼物，显示“数字排毒”需求推动复古硬件与模拟设备的需求回升，这一趋势被认为才刚刚开始。", source: "MarketWatch", url: "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories" },
+  { time: "22:59", tag: "ai", tagText: "AI", text: "在《GTA 6》官方PC版尚未推出之际，粉丝借助AI技术让这款主机独占游戏在PC上运行，引发关注。分析师认为，此类非官方移植对《GTA 6》未来在PC平台的正式销量影响有限。", source: "CNBC", url: "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html" },
   { time: "22:48", tag: "macro", tagText: "宏观", text: "纽约联储主席威廉姆斯（John Williams）在接受CNBC直播采访时表示，人工智能正在经济中创造需求并推高物价，这种由AI驱动的通胀很可能意味着美联储需要将利率维持在更高水平。他同时指出，AI带来的需求扩张是当前价格上涨的重要推力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html" },
   { time: "22:32", tag: "macro", tagText: "宏观", text: "CNBC对2027年铜价前景的分析显示，铜一直是金属市场中“AI牛市交易”的主要标的，但预测机构认为这段上涨行情已经到了尾声，2027年可能难以重新走强。这表明市场对AI相关基础设施需求拉动的部分大宗商品价格预期正在降温。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/copper-price-forecast.html" },
   { time: "22:30", tag: "macro", tagText: "宏观", text: "美国国会下一会期可能重启退休储蓄改革，推出“Secure 3.0”，提案涉及扩大计划覆盖、自动IRA、账户转存和应急储蓄等。若推进将影响美国退休储蓄体系。", source: "CNBC", url: "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html" },
@@ -1636,6 +1638,8 @@ const breakingNews = [
   { time: "22:00", tag: "geo", tagText: "地缘", text: "随着2028年影子竞选升温，副总统万斯与国务卿鲁比奥开始与特朗普保持距离，在继续担任不受欢迎政府要职的同时为潜在总统竞选铺路。", source: "Financial Times", url: "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1" },
   { time: "22:00", tag: "macro", tagText: "宏观", text: "高通胀、利率上升与AI引发的抵触情绪构成增长障碍，市场关注新一年经济能否改善。美国经济正同时承受高通胀与对AI的反弹情绪。", source: "MarketWatch", url: "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories" },
   { time: "21:31", tag: "macro", tagText: "宏观", text: "债券市场指标显示美股抛售可能尚未结束：信用利差仍远未收紧至应有水平，对标普500构成坏消息。市场担忧信用风险定价不足。", source: "MarketWatch", url: "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories" },
+  { time: "21:20", tag: "macro", tagText: "宏观", text: "华尔街流行起“芯片美元”（chipdollar）新理论：认为AI与半导体相关贸易正取代石油，成为支撑美元新一轮强势的核心力量。但分析指出，该理论存在一个致命缺陷，即美国在芯片制造环节对外依赖和贸易结构并不支持这一逻辑。", source: "MarketWatch", url: "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories" },
+  { time: "20:00", tag: "tech", tagText: "科技", text: "《复仇者联盟：末日》（Avengers: Doomsday）上映在即，成为检验迪士尼CEO乔什·达马罗“一个迪士尼”（One Disney）战略的关键窗口。分析师认为，提升用户参与度与“迪士尼飞轮”效应将带动热门IP相关收入，但内容质量仍是核心引擎。", source: "CNBC", url: "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html" },
   { time: "19:39", tag: "geo", tagText: "地缘", text: "中国取消《沙丘：第三部》首批放映，原因与服装设计师受访称片中服装灵感来自达赖喇嘛僧袍有关。该事件凸显文化审查对好莱坞在华发行的影响。", source: "Financial Times", url: "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1" },
   { time: "19:00", tag: "geo", tagText: "地缘", text: "伊朗局势僵局威胁美国国防授权法案，为65年来首次。国会因民主党推动限制特朗普对伊朗伊斯兰共和国的军事行动而陷入僵局，可能使国防法案无法通过。", source: "Financial Times", url: "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1" },
   { time: "17:35", tag: "macro", tagText: "宏观", text: "德国迪尔（Diehl）家族旗下工业集团加入对TK电梯（TK Elevator）的竞购，寻求借此实现业务多元化。该交易已吸引多家全球私募股权机构参与，是欧洲工业资产并购市场的又一大型争夺战，反映家族资本与私募基金在优质工业资产上的正面竞争。", source: "Financial Times", url: "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1" },
@@ -1645,12 +1649,8 @@ const breakingNews = [
   { time: "13:00", tag: "macro", tagText: "宏观", text: "澳大利亚麦格理集团在对英国宽带业务计提5亿英镑减值后，将KCom移交给贷款方，实质放弃对该资产的控制权。此举凸显英国宽带行业正面临激烈价格竞争与融资成本上升的双重挤压，高杠杆电信基础设施资产的估值压力正在显性化，也为私募信贷与杠杆收购在欧洲基建领域的风险敞口提供了新的警示信号。", source: "Financial Times", url: "https://www.ft.com/content/7fa8c515-d920-45e4-8193-ab18a03a0abd" },
   { time: "13:00", tag: "geo", tagText: "地缘", text: "法国前总理加布里埃尔·阿塔尔（Gabriel Attal）在总统竞选中将矛头指向养老金领取者，警告若不限制养老金支出，法国将面临沦为“老人统治”（gerontocracy）的风险。此番表态正值法国财政赤字与债务水平承压、评级机构持续关注之际，养老金改革预计将成为2027年大选的核心财政议题，并牵动欧元区主权债市场对法国财政纪律的评估。", source: "Financial Times", url: "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1" },
   { time: "12:20", tag: "macro", tagText: "宏观", text: "日本央行宣布加息25个基点，将政策利率提升至31年来最高水平。此前日本11月整体通胀同比升至2.5%，剔除生鲜食品和能源的“核心-core”通胀维持在2.2%，显示通胀压力持续。市场关注后续紧缩路径及对日元和全球债市的影响。", source: "Financial Times", url: "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1" },
-  { time: "07:46", tag: "geo", tagText: "地缘", text: "美国总统特朗普召集商务部长卢特尼克与财政部长贝森特会面，试图调解两人的公开冲突。双方围绕英伟达芯片出口丑闻公开交恶，暴露了白宫内部在科技出口管制与对华政策上的裂痕，或影响后续产业与贸易决策。", source: "Financial Times", url: "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1" },
-  { time: "07:30", tag: "crypto", tagText: "加密", text: "美国特种部队士兵甘农·肯·范戴克（Gannon Ken Van Dyke）因利用提前获知的委内瑞拉“马杜罗突袭”行动内幕信息在 Polymarket 上押注，被判电汇欺诈#。他共从预测市场交易中获利逾40万美元，其余四项指控获判无罪。此案被视为对预测市场“内幕交易”监管边界的一次标志性判决。", source: "Financial Times", url: "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1" },
-  { time: "07:12", tag: "ai", tagText: "AI", text: "AI公司 Anthropic 股价大涨推动其估值突破2万亿美元，成为历史上仅有的第八家迈过该市值门槛的美国公司。在AI热潮推动下，其估值规模已跻身苹果、微软等超大型科技股行列。", source: "MarketWatch", url: "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories" },
-  { time: "06:58", tag: "macro", tagText: "宏观", text: "枪杀联合健康（UnitedHealthcare）#CEO布莱恩·汤普森的被告路易吉·曼吉奥内被判处35年以上监禁。检方曾建议终身监禁，辩护方请求不超过25年。该案已成美国民众对医保体系不满情绪的集中爆发点，再度引发关于保险公司定价与拒赔行为的广泛争议。", source: "Financial Times", url: "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月19日 23:33 CST";
+const breakingDate = "2026年12月19日 23:48 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
@@ -1675,7 +1675,7 @@ const aiBreakingNews = [
   { time: "02:00", tag: "ai", tagText: "AI", text: "Anthropic为Claude新增语音功能：桌面端上线quick write测试版，用户可在Windows、Mac和Linux的其他应用与网站中直接口述由AI代为输入，无需再复制粘贴；同时Claude支持通过语音触发任务、撰写邮件，并可对与他人的对话进行实时翻译。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" },
   { time: "01:23", tag: "tech", tagText: "科技", text: "多家安全机构报告显示，新一轮支付卡盗刷（skimming）攻击正在大规模回归：近几周已有逾100家电商网站被植入恶意脚本，攻击手法更为隐蔽，页面几乎无异常表现即可窃取结账时输入的卡号与验证信息。在假日购物季流量高峰叠加商家普遍使用第三方前端组件的背景下，攻击面被显著放大，零售与支付机构面临合规与赔付双重压力。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/" },
 ];
-const aiBreakingDate = "2026年12月19日 23:33 CST";
+const aiBreakingDate = "2026年12月19日 23:48 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
