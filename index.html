@@ -1623,12 +1623,16 @@ const fearGreedData = {
   previous1Week: 27.8,
   previous1Month: 29.89,
   previous1Year: 42.37,
-  date: "2026年12月20日 09:47 CST"
+  date: "2026年12月20日 15:54 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "13:09", tag: "geo", tagText: "地缘", text: "美国军方表示，在太平洋对一艘毒品走私船只实施打击，船上有3人生还。此次行动延续了美方在公海针对贩毒船只的军事打击行动，相关做法此前已在拉美地区引发法律争议与地区紧张。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "伊朗加大对阿联酋近海航运的袭击力度，船东正转向距离更远的印度港口，以完成中东货物的转运与装卸。这凸显海湾航道安全风险上升，可能导致航运成本、保险费用与航程周期进一步增加，并重塑区域物流路线。", source: "Financial Times", url: "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "《金融时报》分析指出，尽管美国与以色列的打击使德黑兰遭受严重破坏，但伊朗仍具备持续作战能力。报道梳理了其军事体系分散化、代理网络与国内政治韧性等原因，显示中东冲突短期内难以通过军事手段终结。", source: "Financial Times", url: "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "macro", tagText: "宏观", text: "挪威Norges Investment Bank、新加坡GIC等主权财富基金正重新审视在英国的房地产投资，评估即将实施的新税对未来项目的影响。若大型主权投资者放缓配置，可能进一步压制英国商业地产估值与新增开发融资。", source: "Financial Times", url: "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1" },
   { time: "06:39", tag: "crypto", tagText: "加密", text: "加密市场年末分化加剧：比特币与XRP过去一年累计下跌约50%，但另有一种加密资产同期上涨近两倍，显示资金在主流币之外寻找高弹性标的。与此同时，比特币在过去五年的年末最后一周均出现下跌，2026年能否打破这一季节性弱势成为市场关注焦点。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQnJqYzJ1U1dKeVhKM2RvTkF4TFFPU0U5ZzZicklqUVFxdGxTWDlYZXpHVmx0NkdOdzFrNlFEa3VmMWc3MTRVZFQtUF94NjEyTWRFNWlGR3NGOHFhLUQ0cjl6TktoNUJqa3VmbG9jN2xOUkhkYnU0TzhqQk81clJNNUdqa1QwUHBlZkxqb1M5N1NlZ2pacTJQaEZVN0J1R1hwMGotOGZjbFdPYi1VUlRSLU53Rzl1RGE1MElvZ1RRUkppSnA4OVU1MGpuclVPbVlzS3hSUUVJNFRGQmpLV016enh3?oc=5" },
   { time: "05:30", tag: "ai", tagText: "AI", text: "随着AI智能体（AI agent）开始接入支付与账户体系，投资者担忧“失控的AI代理”可能被用于攻击银行等金融机构、清空个人银行账户与毕生积蓄。相关讨论凸显金融机构在AI时代的网络安全与权限管控风险正成为个人财富管理的新隐患。", source: "MarketWatch.com - Top Stories", url: "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" },
   { time: "04:24", tag: "crypto", tagText: "加密", text: "随着华尔街推动股票等传统资产上链代币化，市场关注以太坊、Solana与XRP等公链能否承接股票代币发行与结算需求并从中受益。分析指出，受益程度取决于监管框架、机构对结算层和托管方案的选择，以及各链在合规性与流动性上的实际竞争力。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRk5rU05hSzJ6ai10RV9qQXU3aTl2dEhGNFRXUWNpdHhXeHRtazdTMzNzZXFObW5KYUxjUDd5azVjR3U1dkZlZW90Um9TbTNhd0xnUGxoXzdULWFtVHpQQVlwTmluSzYwdFc3UEVSbTFWQ0FXM0pkYmtWQWsxYVBON0Z5WUZtN1FSek01bWh5MzB2M3dvenFMMVZSRWRYRFNVZF9ZRnBfcE1BNVZlRDhwN3hyX0FrbDkzOTdCd29Va29JMEU?oc=5" },
@@ -1645,15 +1649,13 @@ const breakingNews = [
   { time: "22:00", tag: "macro", tagText: "宏观", text: "高通胀、利率上升与AI引发的抵触情绪构成增长障碍，市场关注新一年经济能否改善。美国经济正同时承受高通胀与对AI的反弹情绪。", source: "MarketWatch", url: "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories" },
   { time: "21:31", tag: "macro", tagText: "宏观", text: "债券市场指标显示美股抛售可能尚未结束：信用利差仍远未收紧至应有水平，对标普500构成坏消息。市场担忧信用风险定价不足。", source: "MarketWatch", url: "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories" },
   { time: "21:20", tag: "macro", tagText: "宏观", text: "华尔街流行起“芯片美元”（chipdollar）新理论：认为AI与半导体相关贸易正取代石油，成为支撑美元新一轮强势的核心力量。但分析指出，该理论存在一个致命缺陷，即美国在芯片制造环节对外依赖和贸易结构并不支持这一逻辑。", source: "MarketWatch", url: "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories" },
-  { time: "20:00", tag: "tech", tagText: "科技", text: "《复仇者联盟：末日》（Avengers: Doomsday）上映在即，成为检验迪士尼CEO乔什·达马罗“一个迪士尼”（One Disney）战略的关键窗口。分析师认为，提升用户参与度与“迪士尼飞轮”效应将带动热门IP相关收入，但内容质量仍是核心引擎。", source: "CNBC", url: "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html" },
-  { time: "19:39", tag: "geo", tagText: "地缘", text: "中国取消《沙丘：第三部》首批放映，原因与服装设计师受访称片中服装灵感来自达赖喇嘛僧袍有关。该事件凸显文化审查对好莱坞在华发行的影响。", source: "Financial Times", url: "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1" },
-  { time: "19:00", tag: "geo", tagText: "地缘", text: "伊朗局势僵局威胁美国国防授权法案，为65年来首次。国会因民主党推动限制特朗普对伊朗伊斯兰共和国的军事行动而陷入僵局，可能使国防法案无法通过。", source: "Financial Times", url: "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1" },
-  { time: "17:35", tag: "macro", tagText: "宏观", text: "德国迪尔（Diehl）家族旗下工业集团加入对TK电梯（TK Elevator）的竞购，寻求借此实现业务多元化。该交易已吸引多家全球私募股权机构参与，是欧洲工业资产并购市场的又一大型争夺战，反映家族资本与私募基金在优质工业资产上的正面竞争。", source: "Financial Times", url: "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月20日 09:47 CST";
+const breakingDate = "2026年12月20日 15:54 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "14:41", tag: "ai", tagText: "AI", text: "《科学》（Science）杂志公布2026年度科学突破，人工智能对数学研究的变革位列榜首。该评选结果意味着，AI在定理发现、猜想验证与证明辅助等基础科研环节的实质性贡献已获主流学界认可，被视为继实验、理论、计算之后的数学研究新范式。", source: "Chosun Ilbo", url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWWJ1bWFVVUhnMHJST0sxN1c3N2t5cWtMSlhUd2xoN1FmZl9TT3hoelVEYVo2R1g3RzQwd0RMM1FyRkRnU0lRUUdodEhhVXVObzJjeTVPTld2VGlaaVMtbEpOTkE0cE4zOERwUGhnY1VfdmVWRXZCT3ZDVjJNWFhWa28tMnFwOVJk?oc=5" },
+  { time: "12:38", tag: "geo", tagText: "地缘", text: "美国宣布对多家韩国半导体分销商实施制裁，指控其协助规避美国AI芯片出口管制，充当受限高端算力芯片流向受限市场的中转渠道。此举意味着华盛顿的出口管制执法正从芯片原厂向中间流通环节延伸，韩国分销与转口贸易商面临合规审查压力，相关供应链风险上升。", source: "Chosun Ilbo", url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcXkyZmJWWmRvN1lYQ04xYVFKZFBZRG1WLWNoc3NBNjF6RjVyMUJuQkFxc3lpZW5vWHZpYzRianJtbnFFM2JTMWxLdFQtUmVRWW1fcm9aT0QwOC12MjVGT3VOaGpKOW1HTzlldDg3cEJOUzFsMVBWQ1ZzejlmdFVWLWVSNjZURzB4?oc=5" },
   { time: "08:58", tag: "tech", tagText: "科技", text: "LG Innotek宣布将在CES 2027上展出机器人与自动驾驶相关产品，展示其在车载摄像头模组、传感与机器人零部件领域的最新布局，凸显这家韩国电子零部件厂商正加快向物理AI与汽车电子等高附加值业务转型。", source: "Chosunbiz", url: "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QSnUyT3Z2ZGw2RVhmSDhJa1paN2ZYVVlNb0FlQjN2OFF2Y0RESi1BOVFDdEVUeGhCOXlJX1FfTWo3VjBVY2JLaU82U1pURm5XWHpfV01pU21VdmJxaXBNMUZZempkT2Y1WTRZZjFDSFBxc3JWVkdIT2ln0gGOAUFVX3lxTFBOUEVtUmtnbE9XUUZNcUVpUFlwYnk2d1FZUTRvaW9WT2ZJUmFRSk1ndEZPV2JlbEFPZ3Vvemt2NWpMaGNUcmFFWTJYU2R0Uzk3aVExNm9DYWUtektMV3VTWE8xRUMzX0xWUG1wQ0tQYk9WN1NON2Vjb0psTThyTXpoZXFhRk5xUzZRcVNybGc?oc=5" },
   { time: "06:55", tag: "tech", tagText: "科技", text: "美国公共电视机构Nine PBS在云端服务商突然“失联”后，一度无法访问约50TB数据，事件暴露出机构对单一云服务商的高度依赖风险。该机构称已从中吸取“重要教训”，包括数据备份与供应商退出机制等问题，凸显云服务中断或供应商违约对媒体与公共机构数据资产的威胁。", source: "Ars Technica", url: "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/" },
   { time: "06:37", tag: "ai", tagText: "AI", text: "美国联邦贸易委员会（FTC）与司法部（DOJ）表示，所谓“反向收购式挖人”（reverse acquihire）——即一家公司同时获取另一家公司的人才与技术——同样必须接受反垄断审查。此类交易在AI时代已成为科技巨头吞并初创企业的常见手段，新表态意味着这类规避并购审查的操作将面临更严格约束。", source: "The Verge", url: "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" },
@@ -1672,10 +1674,8 @@ const aiBreakingNews = [
   { time: "23:21", tag: "ai", tagText: "AI", text: "AI安全研究人员指出，前沿实验室未向外部研究者开放聊天机器人，导致无法评估其对用户心理健康的安全性。在青少年和易受伤害群体广泛使用AI陪伴产品的背景下，缺乏独立审计正引发监管关注。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/" },
   { time: "23:11", tag: "tech", tagText: "科技", text: "英伟达 reportedly 暂停向中国发运多款AI芯片，尽管按现行美国出口管制法律技术上仍被允许销售。此举可能影响中国AI算力供给与英伟达在华收入，也凸显出口管制与企业合规之间的张力。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" },
   { time: "22:52", tag: "tech", tagText: "科技", text: "24/7 Wall St.报道，英伟达在中国市场的最大竞争对手计划将AI芯片出货量翻倍，显示国产算力替代正在提速。此前有报道称，英伟达已暂停向中国发运多款AI芯片。本土厂商趁机扩大份额，全球AI芯片格局与出口管制博弈持续升温。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5" },
-  { time: "22:30", tag: "geo", tagText: "地缘", text: "美国商务部长卢特尼克出席参议院银行委员会听证，就商务部在四家机构一致建议下仍推迟将Megaspeed列入实体清单作出说明，议员反复追问“谁在何时知道什么”，这场围绕英伟达芯片流向的争议正升级为国会层面的问责。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/" },
-  { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
 ];
-const aiBreakingDate = "2026年12月20日 09:47 CST";
+const aiBreakingDate = "2026年12月20日 15:54 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
