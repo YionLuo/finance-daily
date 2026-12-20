@@ -1623,12 +1623,14 @@ const fearGreedData = {
   previous1Week: 27.8,
   previous1Month: 29.89,
   previous1Year: 42.37,
-  date: "2026年12月20日 06:56 CST"
+  date: "2026年12月20日 09:47 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "06:39", tag: "crypto", tagText: "加密", text: "加密市场年末分化加剧：比特币与XRP过去一年累计下跌约50%，但另有一种加密资产同期上涨近两倍，显示资金在主流币之外寻找高弹性标的。与此同时，比特币在过去五年的年末最后一周均出现下跌，2026年能否打破这一季节性弱势成为市场关注焦点。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPQnJqYzJ1U1dKeVhKM2RvTkF4TFFPU0U5ZzZicklqUVFxdGxTWDlYZXpHVmx0NkdOdzFrNlFEa3VmMWc3MTRVZFQtUF94NjEyTWRFNWlGR3NGOHFhLUQ0cjl6TktoNUJqa3VmbG9jN2xOUkhkYnU0TzhqQk81clJNNUdqa1QwUHBlZkxqb1M5N1NlZ2pacTJQaEZVN0J1R1hwMGotOGZjbFdPYi1VUlRSLU53Rzl1RGE1MElvZ1RRUkppSnA4OVU1MGpuclVPbVlzS3hSUUVJNFRGQmpLV016enh3?oc=5" },
+  { time: "05:30", tag: "ai", tagText: "AI", text: "随着AI智能体（AI agent）开始接入支付与账户体系，投资者担忧“失控的AI代理”可能被用于攻击银行等金融机构、清空个人银行账户与毕生积蓄。相关讨论凸显金融机构在AI时代的网络安全与权限管控风险正成为个人财富管理的新隐患。", source: "MarketWatch.com - Top Stories", url: "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" },
   { time: "04:24", tag: "crypto", tagText: "加密", text: "随着华尔街推动股票等传统资产上链代币化，市场关注以太坊、Solana与XRP等公链能否承接股票代币发行与结算需求并从中受益。分析指出，受益程度取决于监管框架、机构对结算层和托管方案的选择，以及各链在合规性与流动性上的实际竞争力。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRk5rU05hSzJ6ai10RV9qQXU3aTl2dEhGNFRXUWNpdHhXeHRtazdTMzNzZXFObW5KYUxjUDd5azVjR3U1dkZlZW90Um9TbTNhd0xnUGxoXzdULWFtVHpQQVlwTmluSzYwdFc3UEVSbTFWQ0FXM0pkYmtWQWsxYVBON0Z5WUZtN1FSek01bWh5MzB2M3dvenFMMVZSRWRYRFNVZF9ZRnBfcE1BNVZlRDhwN3hyX0FrbDkzOTdCd29Va29JMEU?oc=5" },
   { time: "03:31", tag: "ai", tagText: "AI", text: "美银（BofA）指出，网络安全股正成为罕见的“反向AI交易”（contra-AI trade）：无论AI资本开支加速、走平还是放缓，防护需求都持续存在，因为能力强大的模型最终会落入攻击者手中。分析师认为该板块在几乎所有宏观与AI情景下都能取胜，是当前AI叙事波动中的防御性配置。与此同时，市场上对“流氓AI代理”入侵银行账户、清空储蓄的担忧升温，进一步强化了对身份验证、实时反欺诈与机构级网络防护的结构性需求。", source: "MarketWatch", url: "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories" },
   { time: "23:33", tag: "crypto", tagText: "加密", text: "StoneX发布加密市场展望，核心问题是“信心缺失是否仍在压制市场”。分析认为，在经历一轮杠杆出清与空头挤压后，市场情绪虽有修复，但资金对托管风险、监管不确定性与宏观流动性的担忧尚未消散，反弹的持续性取决于增量资金是否愿意在风险重定价完成后重新入场，而非单纯依赖空头回补推动的技术性反弹。", source: "StoneX", url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdzNxYzdHaTVCdUVxcTk2UGZIbThjSk1EYkV5alJ6M0hhMGdValFUOEFEQlhDUERVMFY5QUxvaTFfM1pnUjV1ejUtY2hPTEdLcURxVmZrQ2RUZHlnQlQ3OXotM3ptd25jRXRtY2JhUHJySU1BSE9sTlhpSjAyek41Y2pfcFREZzV6bXBXZ3BYREZpaWZFT1ltVG9EWFozdmo0Y1V6NVJCa1l0V2xwUGs2d0VpWmtjdw?oc=5" },
@@ -1647,13 +1649,12 @@ const breakingNews = [
   { time: "19:39", tag: "geo", tagText: "地缘", text: "中国取消《沙丘：第三部》首批放映，原因与服装设计师受访称片中服装灵感来自达赖喇嘛僧袍有关。该事件凸显文化审查对好莱坞在华发行的影响。", source: "Financial Times", url: "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1" },
   { time: "19:00", tag: "geo", tagText: "地缘", text: "伊朗局势僵局威胁美国国防授权法案，为65年来首次。国会因民主党推动限制特朗普对伊朗伊斯兰共和国的军事行动而陷入僵局，可能使国防法案无法通过。", source: "Financial Times", url: "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1" },
   { time: "17:35", tag: "macro", tagText: "宏观", text: "德国迪尔（Diehl）家族旗下工业集团加入对TK电梯（TK Elevator）的竞购，寻求借此实现业务多元化。该交易已吸引多家全球私募股权机构参与，是欧洲工业资产并购市场的又一大型争夺战，反映家族资本与私募基金在优质工业资产上的正面竞争。", source: "Financial Times", url: "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1" },
-  { time: "14:19", tag: "macro", tagText: "宏观", text: "韩国央行面临76年来首次罢工威胁。争议焦点是央行可能迁出首尔，员工反对该计划。若罢工成真，将影响韩国货币政策运作与金融市场信心。", source: "CNBC", url: "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html" },
-  { time: "14:01", tag: "crypto", tagText: "加密", text: "比特币反弹突破47,000美元，24小时内上涨约5.5%，以太坊同期涨超3%，加密市场在近期低迷后整体回暖。分析指出，本轮反弹伴随市场对托管风险的重新定价——交易平台与机构托管安排的安全性成为资金配置的核心考量，投资者正从单纯的价格博弈转向对资产实际控制权的审视。此前市场情绪一度偏防御，交易员普遍为新一轮下跌做准备，此次反弹能否延续仍取决于美股风险偏好的持续性。", source: "Investing.com", url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcU9jQXNEY3paNVRZcXhaNkl1b3U2RC0xWW84MUtjUGx1QUc5Z0p6clJuNVN2NXhQbkx3cEF6LVo1aXNiZDh4OWFiaFY5Z2I3TE42Q2gza0g2LW9FWHA3bUJaQ2xXZ0tsaFdqOV91RHBVaGg4LU45bWR3WHlYVExGd0R3bGRUN0t3VDdEdTF6bVVTSHFLQlRfc0Q1UUhRZlBsTHVkWGcxbVlzRVFVdDBaTnEycEJiOGZpZWlDUEpDUQ?oc=5" },
 ];
-const breakingDate = "2026年12月20日 06:56 CST";
+const breakingDate = "2026年12月20日 09:47 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "08:58", tag: "tech", tagText: "科技", text: "LG Innotek宣布将在CES 2027上展出机器人与自动驾驶相关产品，展示其在车载摄像头模组、传感与机器人零部件领域的最新布局，凸显这家韩国电子零部件厂商正加快向物理AI与汽车电子等高附加值业务转型。", source: "Chosunbiz", url: "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QSnUyT3Z2ZGw2RVhmSDhJa1paN2ZYVVlNb0FlQjN2OFF2Y0RESi1BOVFDdEVUeGhCOXlJX1FfTWo3VjBVY2JLaU82U1pURm5XWHpfV01pU21VdmJxaXBNMUZZempkT2Y1WTRZZjFDSFBxc3JWVkdIT2ln0gGOAUFVX3lxTFBOUEVtUmtnbE9XUUZNcUVpUFlwYnk2d1FZUTRvaW9WT2ZJUmFRSk1ndEZPV2JlbEFPZ3Vvemt2NWpMaGNUcmFFWTJYU2R0Uzk3aVExNm9DYWUtektMV3VTWE8xRUMzX0xWUG1wQ0tQYk9WN1NON2Vjb0psTThyTXpoZXFhRk5xUzZRcVNybGc?oc=5" },
   { time: "06:55", tag: "tech", tagText: "科技", text: "美国公共电视机构Nine PBS在云端服务商突然“失联”后，一度无法访问约50TB数据，事件暴露出机构对单一云服务商的高度依赖风险。该机构称已从中吸取“重要教训”，包括数据备份与供应商退出机制等问题，凸显云服务中断或供应商违约对媒体与公共机构数据资产的威胁。", source: "Ars Technica", url: "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/" },
   { time: "06:37", tag: "ai", tagText: "AI", text: "美国联邦贸易委员会（FTC）与司法部（DOJ）表示，所谓“反向收购式挖人”（reverse acquihire）——即一家公司同时获取另一家公司的人才与技术——同样必须接受反垄断审查。此类交易在AI时代已成为科技巨头吞并初创企业的常见手段，新表态意味着这类规避并购审查的操作将面临更严格约束。", source: "The Verge", url: "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" },
   { time: "06:19", tag: "tech", tagText: "科技", text: "数字权利组织电子前哨基金会（EFF）呼吁谷歌允许所有用户一键关闭搜索中的AI功能，并同步推出一款免费浏览器扩展，可自动移除谷歌与必应搜索结果中的AI生成摘要。此举针对搜索入口被AI摘要大量占据、原始链接与内容创作者流量被侵蚀的问题，反映出用户对AI搜索默认开启的不满正在上升。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" },
@@ -1673,9 +1674,8 @@ const aiBreakingNews = [
   { time: "22:52", tag: "tech", tagText: "科技", text: "24/7 Wall St.报道，英伟达在中国市场的最大竞争对手计划将AI芯片出货量翻倍，显示国产算力替代正在提速。此前有报道称，英伟达已暂停向中国发运多款AI芯片。本土厂商趁机扩大份额，全球AI芯片格局与出口管制博弈持续升温。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5" },
   { time: "22:30", tag: "geo", tagText: "地缘", text: "美国商务部长卢特尼克出席参议院银行委员会听证，就商务部在四家机构一致建议下仍推迟将Megaspeed列入实体清单作出说明，议员反复追问“谁在何时知道什么”，这场围绕英伟达芯片流向的争议正升级为国会层面的问责。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/" },
   { time: "22:30", tag: "ai", tagText: "AI", text: "谷歌宣布全球推出面向工作的Gemini AI代理，可在Google Workspace及Slack等连接服务中执行任务；同时发布Gemini minis系列小型助手Dots与Muse，定位办公辅助。", source: "The Verge", url: "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis" },
-  { time: "22:27", tag: "ai", tagText: "AI", text: "数学家Levent Alpöge声称借助Anthropic的Claude在数论领域取得新突破；若获同行验证，将显示大模型正从辅助工具转向数学研究前沿。", source: "The Rundown AI", url: "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUhIUzJrcG0tQ2JCNk5OdmxpcjMyaFFia3ZyUEVYTloyRVBqQWhPMlVwLW03T1pfd1BmdEZBdUw4RHBFTl8wRnNrMU5Xa2FUdWZDa09CSFFDaFc1SjYwTXBadkFNcEdKTk5rZ1lCN3V5S3U4ZmVScUVYMUFGZUlxWkdjZ2o?oc=5" },
 ];
-const aiBreakingDate = "2026年12月20日 06:56 CST";
+const aiBreakingDate = "2026年12月20日 09:47 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
