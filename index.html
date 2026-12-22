@@ -1616,19 +1616,23 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 41.8,
+  score: 43.86,
   rating: "fear",
-  timestamp: "2026-12-22T11:03:16+00:00",
+  timestamp: "2026-12-22T15:27:21+00:00",
   previousClose: 40.14,
   previous1Week: 24.03,
   previous1Month: 18.59,
   previous1Year: 54.89,
-  date: "2026年12月22日 19:20 CST"
+  date: "2026年12月22日 23:32 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "23:21", tag: "tech", tagText: "科技", text: "康卡斯特联席CEO布莱恩·罗伯茨将把旗下Versant媒体公司的股份出售给投资者莱恩·布拉瓦特尼克旗下的AI Media Investments；交易完成后，后者将持有Versant 33.3%的投票权。此举凸显传统媒体资产在AI资本入局下的所有权重组。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html" },
+  { time: "22:45", tag: "ai", tagText: "AI", text: "美国国家安全局警告，AI自我改进能力可能压垮现有安全防御体系。市场关注“失控AI代理”是否可能入侵银行账户、清空毕生储蓄，凸显AI金融安全与身份验证风险上升。", source: "MarketWatch", url: "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" },
+  { time: "22:00", tag: "tech", tagText: "科技", text: "戴尔股价今年成为标普500表现最亮眼的赢家之一：尽管内存芯片成本高企、PC市场低迷，强劲的AI服务器需求仍推动其大幅跑赢大盘，回应了此前质疑。", source: "MarketWatch", url: "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories" },
+  { time: "20:54", tag: "ai", tagText: "AI", text: "OpenAI与Anthropic年末密集发布多款新模型。此前一系列网络安全惊吓促使两家公司加快发布节奏，市场预计2027年AI模型竞争将更加激烈且混乱。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html" },
   { time: "19:14", tag: "tech", tagText: "科技", text: "美国众议院通过MATCH法案收紧AI芯片出口管制后，芯片股周二盘前普遍下挫，纳斯达克期货一度跌约1%，年终涨势被打断。ASML警告，新规可能限制其为中国客户维护芯片制造设备的能力，从而加剧全球芯片短缺，并加速中国转向本土替代方案。分析师认为，鉴于设备库存与自身产能需求，北京方面或暂缓立即反制。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html" },
   { time: "18:29", tag: "ai", tagText: "AI", text: "Anthropic预计“自我改进型AI”将在明年夏季之前出现。该公司相信，未来六个月内相关系统将能无需人类输入，自行完成构建与升级。若这一时间表成真，将显著提前业界对递归自我改进能力的预期。", source: "Financial Times", url: "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1" },
   { time: "18:21", tag: "geo", tagText: "地缘", text: "意大利中左翼政党已就共同纲领达成一致，决定在明年大选中组成统一阵线对抗总理梅洛尼，这被视为长期分裂的反对派取得的一项突破。该进展可能改变意大利大选格局与后续财政、欧盟政策走向。", source: "Financial Times", url: "https://www.ft.com/content/281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef?syn-25a6b1a6=1" },
@@ -1645,15 +1649,15 @@ const breakingNews = [
   { time: "06:25", tag: "tech", tagText: "科技", text: "SpaceX发射巨型“星舰”，力争首次实现火箭完全回收，即让助推器与飞船两级均返回发射场。若成功，将是可重复使用重型运载技术的重大突破，进一步巩固其发射成本优势。", source: "CNBC", url: "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html" },
   { time: "06:02", tag: "geo", tagText: "地缘", text: "美国众议院通过一揽子AI芯片出口管制法案，获两党广泛支持，参议院已在周末放行，法案将送交特朗普签署。此举正值英伟达CEO黄仁勋相关丑闻余波未平，被视为国会两党对白宫处理该事件方式的不满与对华科技限制的进一步收紧，可能冲击英伟达对华销售以及美中此前的贸易休战安排。", source: "Financial Times", url: "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1" },
   { time: "05:59", tag: "macro", tagText: "宏观", text: "SpaceX股票周一提前启动大规模发放至“Trump Accounts”账户持有人的程序。据《金融时报》报道，马斯克与SpaceX向该账户体系的捐赠规模可能超过200亿美元，若最终落地将成为有记录以来第二大慈善捐赠。该机制的资金来源、估值与政治关联正受到市场密切关注。", source: "Financial Times", url: "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1" },
-  { time: "05:47", tag: "ai", tagText: "AI", text: "Anthropic股价在上市后首次被纳入纳斯达克100指数的第一个交易日收跌，市值跌破2万亿美元关口，仅相隔一个交易日便回落至里程碑下方，显示指数纳入并未带来提振，市场对高估值AI资产的承接力存疑。", source: "MarketWatch", url: "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories" },
-  { time: "05:30", tag: "ai", tagText: "AI", text: "谷歌母公司Alphabet股价获得久违提振，主因密集发布Gemini Agent及多款新AI模型。这一轮产品攻势帮助公司扭转2026年以来相对平淡的市场叙事，并重新点燃投资者对AI变现前景的预期。", source: "MarketWatch", url: "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories" },
-  { time: "05:07", tag: "macro", tagText: "宏观", text: "美国10年期国债收益率重新站上5%，为假日缩短交易周开局。投资者正等待关键通胀数据与美联储会议纪要，对利率长期维持高位的担忧升温，成为科技股涨势之外的一大风险变量。", source: "CNBC", url: "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html" },
-  { time: "04:11", tag: "crypto", tagText: "加密", text: "比特币价格走低，现货ETF资金持续外流；另有技术分析指出，BTC周线形态与2022年高度相似，引发对后续走势的警惕。", source: "Eurasia Business News", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMFJiTE1odXVCLVdRbHR3UHlKRy1hekFJeVROaE5GczNtRC1fTGVpZGRqUTJPNkhrOTdrSEVtR1RvV0pqTUV2OW13ZEthaDBsQlducE1LRmpUaTFESkl2dWtnOUNuLTVyWW1OMDlhenNyMDM1clVheEIxSkZrWnMxeXlNMkVHUklRS0tOcllQZUoyN1Vmc2tQemJPZGlNWjR3Wk1ZZnA0MlRPTHFXbFZsSFl0d28?oc=5" },
 ];
-const breakingDate = "2026年12月22日 19:20 CST";
+const breakingDate = "2026年12月22日 23:32 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "23:00", tag: "crypto", tagText: "加密", text: "TechCrunch报道，多家主要AI实验室近期对密码分析（cryptanalysis）研究施加限制，引发美国密码学界强烈不满。许多学者认为，这是围绕“谁掌控加密技术”的长期博弈的最新一轮，担忧前沿模型能力被用于破解现有加密体系，同时批评限制措施缺乏透明度、可能阻碍正当的安全研究。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/" },
+  { time: "22:52", tag: "ai", tagText: "AI", text: "AI助手Instinct与亚马逊达成合作，成为首个获准接入亚马逊商品库的第三方个人AI代理，可在用户购物建议中直接列出亚马逊商品。但交易闭环仍由亚马逊掌控：用户需通过Alexa完成结账。业内视其为“代理式电商”（agentic commerce）落地的一次试验，也显示平台巨头在开放AI代理与守住流量入口之间的权衡。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/" },
+  { time: "21:33", tag: "ai", tagText: "AI", text: "Meta的AI助手Muse在WhatsApp上线数日后即遭印度反垄断挑战。印度一家非营利组织已向印度竞争委员会（CCI）提出申诉，要求阻止Muse在WhatsApp上的推广，除非Meta允许竞争对手的AI助手获得同等接入条件，认为该做法涉嫌滥用平台支配地位、排挤第三方AI服务。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" },
+  { time: "21:27", tag: "ai", tagText: "AI", text: "谷歌在一篇已删除的谷歌云博客中承认，搜索中的AI功能正导致“到访网站的人数大幅减少”，等于官方确认AI摘要正在侵蚀其引用来源的出版商流量。该表态被媒体保存后迅速撤回，引发出版业与内容创作者关注，或为后续的版权与流量分成谈判增添压力。", source: "The Verge", url: "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites" },
   { time: "18:41", tag: "ai", tagText: "AI", text: "Meta宣布为其Muse智能体开放“Muse Network”，使个人Muse能够与其他用户（家人、朋友等）的Muse直接通信并在共同目标上协作。这是Meta首次将AI代理从单人助手扩展为跨用户的社交化协作网络，被视为其在“代理互联网”方向的关键落子。", source: "The Verge", url: "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" },
   { time: "14:42", tag: "ai", tagText: "AI", text: "韩国AI智能体初创公司Pickle完成约7300万美元（约合5亿元人民币）融资。公司主打可执行任务的AI Agent产品，本轮资金将用于产品研发与海外扩张，反映资本对亚洲AI应用层智能体赛道关注度上升。", source: "Emergent", url: "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTU5DUXM4bUxMR2ZRYUt3cXJjdXQ2bFNaY3U3QUxwdHJQTnVUWmhyS2w0TmMyUmFsRzJXMXFNN1JILWZ1YmdKUVZHNGJkSThOOVoyWm1nRFpaMmI5RlZtVHNlM21FREd5R01NeDdkTVpCTHhX?oc=5" },
   { time: "11:30", tag: "ai", tagText: "AI", text: "印度AI初创企业2026年全年融资约16亿美元，融资规模与估值同步走高，投资者正加速布局这一新兴市场。多家机构预计，2027年资金将进一步向头部基础模型与应用层公司集中，但估值泡沫与泡沫后的整合风险也被反复提及。", source: "Livemint", url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSEc4a1FCTUJfcmpvQlhkeDhUTmRxMHRXdS1DeVUzYWRhRmIyTkdXNVM3ZnF5eXB0LW10SC03NU5xSnJOZm5VX283SElLa0x3Qy1YQzNtRHpSVnYtUEIzYkg5Rm91bnJNT3dXaWVPRy03VFlicVMtaVNFV0tMeFJ0aHdreWlVRTNkeENfZUJ3R3RQck9ncVIzMTM0NjBPTmVFeHY1cjZ1dVF3RnJWZl9QQzFJSlNLY2Jwb01yX3BWZ1NHMUZHVUt3N3VIY9IB0AFBVV95cUxPVmRKSTBNd1JCUWtRNDMtTWFxWVVaSFdsUW1teTZvcG85M0l1R1hVdEs2WXdnSUg2bVV1OHNybU41a3BZREt3akMybVloRzlEc2t6d1RLT2dZR3NuZEpYUGQ0eDYydThFS2FIV0U5c1pfNFBYMVdpZzc4akdxMDd6TVJwZWxYZTBOaUVsdnBrUFpFdTkyejhQSk9kekdmeGZfX3FRNFRvTzVXRzJQdHhRUng0ZmtjQW5Rd1RNUkFqMEpWOElGbmhheE5UZzhOcGRw?oc=5" },
@@ -1670,12 +1674,8 @@ const aiBreakingNews = [
   { time: "04:43", tag: "ai", tagText: "AI", text: "美国联邦航空管理局（FAA）一名空管人员举报称，FAA引入AI工具SMART系统的过程“仓促”，导致空管员“困惑且沮丧”。举报者指出，该AI工具与现有工作流程整合不足，增加了操作复杂度和人为出错风险。在AI加速进入航空管制等关键基础设施的背景下，此事凸显监管机构在技术部署与人员培训、安全验证之间的落差，也引发业界对高风险领域AI“抢跑”的担忧。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" },
   { time: "04:25", tag: "tech", tagText: "科技", text: "英伟达向联发科投资约35亿美元，布局“物理AI”（Physical AI）与边缘计算市场。《BigGo Finance》称，此举让英伟达得以间接影响边缘设备生态，为机器人与终端侧AI算力铺路。联发科近年积极切入汽车、IoT与AI芯片设计，英伟达资金与技术加持有望加速其在边缘AI芯片市场的份额扩张。该投资被解读为英伟达在数据中心GPU之外，为机器人、智能终端等下一阶段增长曲线提前落子。", source: "BigGo Finance", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE84ODZvdmh2T01nOHBxNEZRUkJ3Sl84ejRibl80aXhJS05YUWIzcnowcGpIZG0xNzlIRzIzbWxOTWlUdG1jdW9QUEZmb3c5UzFFdHBNbHpOeDBUcEU5dVUwM3VWbHltZmhnQ3hyZ3hpT05LWG9RaHc?oc=5" },
   { time: "03:04", tag: "tech", tagText: "科技", text: "现代汽车发布算力与能源配套计划：将投资约74亿美元建设自有数据中心，并由一座200兆瓦太阳能电站为其供电。项目将直接支撑集团在自动驾驶、机器人、智能制造及大模型训练上的算力需求。将数据中心与自建绿电捆绑，反映大型工业集团正把“电力供给”作为AI基础设施扩张的前置条件，以规避电网排队与电价波动风险。", source: "Interesting Engineering", url: "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcXE5eXJfMVcwWFMtcS1Jb3ZtM0JsNm5kV2JoV1VYNUxSY3NlUG11YVhrTUJ4cm9wNkp5MUt0MVVzNGVHZDNmaW5XR2FtN2JpLUpzZ0VsQXBVNUtzZ2pmRUFnZ0RUY0l4eXFjUkJ5N1lOckhPZGRTdU5jMGxtZEFPeF9zMEdqbWgxUFdERHdlVjNhSnpqTHQwa0tR?oc=5" },
-  { time: "02:53", tag: "ai", tagText: "AI", text: "OpenAI最新旗舰模型GPT-6.3 Astra在网络上被大量玩家“玩坏”：用户展示其可通过推理猜出PIN码、读取唇语、从纸张碎片的移动轨迹还原被粉碎的文件、并根据笔尖运动辨认手写字迹。该模型看似“无所不能”的推断能力引发对其被用于监控用途的安全担忧。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine" },
-  { time: "02:29", tag: "ai", tagText: "AI", text: "法国AI初创公司Mistral发布两款更小但能力更强的开放权重模型，宣称在性能与效率上可与中国的开源模型一较高下。此举被视为欧洲厂商正面挑战中国在开源AI领域的主导地位，并瞄准前沿AI领导权。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" },
-  { time: "02:09", tag: "tech", tagText: "科技", text: "AI应用构建工具Lovable突破网页应用范畴，用户现可通过“氛围编程”（vibe-coding）创建、测试原生iOS与Android应用并提交至苹果与谷歌应用商店。这表明AI代码生成工具正从网站向移动原生开发生态延伸。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/" },
-  { time: "22:52", tag: "ai", tagText: "AI", text: "AI助手Instinct与亚马逊达成合作，成为首个获准接入亚马逊商品库的第三方个人AI代理，可在用户购物建议中直接列出亚马逊商品。但交易闭环仍由亚马逊掌控：用户需通过Alexa完成结账。业内视其为“代理式电商”（agentic commerce）落地的一次试验，也显示平台巨头在开放AI代理与守住流量入口之间的权衡。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/" },
 ];
-const aiBreakingDate = "2026年12月22日 19:20 CST";
+const aiBreakingDate = "2026年12月22日 23:32 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
