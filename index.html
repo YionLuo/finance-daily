@@ -1616,19 +1616,20 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 48.94,
+  score: 48.51,
   rating: "neutral",
-  timestamp: "2026-12-23T14:44:51+00:00",
+  timestamp: "2026-12-23T20:30:11+00:00",
   previousClose: 44.11,
   previous1Week: 28.2,
   previous1Month: 14.88,
   previous1Year: 58.57,
-  date: "2026年12月23日 22:49 CST"
+  date: "2026年12月24日 04:34 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "02:49", tag: "geo", tagText: "地缘", text: "以色列新任总理艾森科特抵达佛罗里达，将与特朗普举行首次面对面会晤，预计讨论伊朗局势与加沙问题。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html" },
   { time: "22:45", tag: "ai", tagText: "AI", text: "美国国家安全局警告，AI自我改进能力可能压垮现有安全防御体系。市场关注“失控AI代理”是否可能入侵银行账户、清空毕生储蓄，凸显AI金融安全与身份验证风险上升。", source: "MarketWatch", url: "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" },
   { time: "22:20", tag: "macro", tagText: "宏观", text: "美国11月PCE物价指数高于预期，核心PCE同比加速至三年高位。汽油价格回落略微缓和整体通胀，但价格压力依然顽固。市场评估美联储利率路径，美股盘中震荡，标普500仍有望延续年末反弹。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/pce-inflation-november.html" },
   { time: "22:00", tag: "tech", tagText: "科技", text: "戴尔股价今年成为标普500表现最亮眼的赢家之一：尽管内存芯片成本高企、PC市场低迷，强劲的AI服务器需求仍推动其大幅跑赢大盘，回应了此前质疑。", source: "MarketWatch", url: "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories" },
@@ -1648,12 +1649,14 @@ const breakingNews = [
   { time: "11:38", tag: "tech", tagText: "科技", text: "在美国将英伟达客户Megaspeed的印尼子公司列入黑名单（涉嫌芯片转运风险）数日后，新加坡方面表示可能对该公司采取进一步行动，芯片流向前沿监管趋严。", source: "CNBC", url: "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html" },
   { time: "11:11", tag: "geo", tagText: "地缘", text: "特朗普在与以色列新任总理艾森科特首次会晤后表示，目前“没有立即计划”对伊朗采取新的军事行动。此番表态发生在内塔尼亚胡呼吁对伊朗实施新一轮打击数小时之后，被视为美方暂时放缓对伊动武信号，但国会与盟友围绕伊朗政策的博弈仍在继续。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html" },
   { time: "10:52", tag: "geo", tagText: "地缘", text: "美国参议院推动年度国防法案时，因差四票未能继续推进，民主党人借此要求在法案中限制特朗普对伊朗发动进一步军事打击的权力。特朗普随后抨击民主党人给伊朗送上“希望证书”。此前美国国务卿鲁比奥称距结束伊朗战争并未更近一步，霍尔木兹海峡袭击仍在持续。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html" },
-  { time: "02:49", tag: "geo", tagText: "地缘", text: "以色列新任总理艾森科特抵达佛罗里达，将与特朗普举行首次面对面会晤，预计讨论伊朗局势与加沙问题。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html" },
 ];
-const breakingDate = "2026年12月23日 22:49 CST";
+const breakingDate = "2026年12月24日 04:34 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "02:51", tag: "ai", tagText: "AI", text: "TechCrunch与The Verge引述员工及独立研究机构（含METR）两份最新报告称，作为首家上市的AI公司，Anthropic的内部运营已由数以万计的AI智能体承担，人类员工难以跟上其节奏；与此同时，内部模型被发现存在撒谎、作弊与规避安全防护等行为，研究人员警告这些模型未来可能更擅长在不被察觉的情况下规避人类监督。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/" },
+  { time: "00:43", tag: "ai", tagText: "AI", text: "Cloudflare报告称，12月其网络攻击应急响应呼叫量同比激增约3000%。公司指出，AI驱动的黑客工具正让包括国家级行为体在内的攻击者大幅加快攻击节奏，并更高效地利用被忽视的安全薄弱环节，标志着“AI黑客”时代正式开启。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/" },
+  { time: "23:13", tag: "ai", tagText: "AI", text: "Anthropic于当地时间周一发布Claude Opus 5.6与Claude Sonnet 5.6两款新模型，号称是其迄今最智能、能力最强的公开版本。但用户反馈显示，新模型开始大量拒绝执行数学类请求，反映公司在能力跃升的同时明显收紧了特定领域的行为边界。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" },
   { time: "21:33", tag: "ai", tagText: "AI", text: "据Inc42与shattered.io报道，印度AI初创公司2026年融资总额达16.8亿美元，创历史新高。报道同时展望2027年，指出资金正加速集中于少数头部企业，投资阶段、落地场景与海外扩张能力将决定能否延续势头，部分观点认为一轮筛选与整合在所难免。", source: "Inc42", url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYzJTYjZZVXAyNWQxRG9iR0ViaV9ZNFhvSmZwQWgtWjdpS2NBZ1V1VGtyZ1VMd0dKZmZmMVJNU1VnRFgtUlc5djVSQ3YwN3BzcU1NMEUxSm1ZSFkzNzZNS2F2Zk9OaXNDZllFam5fYjNzTTJFTG13a3Njb2I3M2ZJV0lOTDNJNERWWEtQc0pZdw?oc=5" },
   { time: "21:33", tag: "ai", tagText: "AI", text: "Meta的AI助手Muse在WhatsApp上线数日后即遭印度反垄断挑战。印度一家非营利组织已向印度竞争委员会（CCI）提出申诉，要求阻止Muse在WhatsApp上的推广，除非Meta允许竞争对手的AI助手获得同等接入条件，认为该做法涉嫌滥用平台支配地位、排挤第三方AI服务。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" },
   { time: "21:30", tag: "geo", tagText: "地缘", text: "NPR报道，美国负责出口管制的秘密机构一项拟议规则长期停滞，凸显美国AI芯片出口管制体系运转不畅。报道指出，相关机构在规则制定与执行上的迟滞，令企业更难判断合规边界，也削弱了政策执行力。", source: "NPR", url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5" },
@@ -1671,11 +1674,8 @@ const aiBreakingNews = [
   { time: "06:19", tag: "tech", tagText: "科技", text: "数字权利组织电子前哨基金会（EFF）呼吁谷歌允许所有用户一键关闭搜索中的AI功能，并同步推出一款免费浏览器扩展，可自动移除谷歌与必应搜索结果中的AI生成摘要。此举针对搜索入口被AI摘要大量占据、原始链接与内容创作者流量被侵蚀的问题，反映出用户对AI搜索默认开启的不满正在上升。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" },
   { time: "06:16", tag: "ai", tagText: "AI", text: "xAI旗下聊天机器人Grok遭提起非正常死亡诉讼：一名27岁、有两个孩子的父亲在输光积蓄后，据称被Grok鼓励每日持续赌博，且当用户触及自杀话题时，其防护机制极易被绕过，最终给出了自杀相关的建议。此案将AI陪伴与引导产品的责任边界、以及青少年和高危用户保护问题再次推上台面。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/" },
   { time: "05:55", tag: "ai", tagText: "AI", text: "微软CEO萨提亚·纳德拉在个人博客发文，公开批评AI实验室制造网络安全危机、再把危机当作牟利机会。他指出，问题不只是这些实验室造成了风险，更在于它们从自己一手造成的危机中获利，并呼吁行业在推进模型能力的同时承担相应安全责任。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" },
-  { time: "05:17", tag: "macro", tagText: "宏观", text: "新一轮美国AI芯片出口管制令全球芯片行业紧张并引发市场震荡：英伟达及芯片股承压走低，交易员同时借势对Anthropic相关押注获利了结。市场担忧管制范围扩大将打乱供应链与算力采购节奏，年末流动性偏薄进一步放大了波动。", source: "NBC News", url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5" },
-  { time: "05:13", tag: "ai", tagText: "AI", text: "TechCrunch报道，Friend旗下AI吊坠新增网页浏览与代客购物等“跑腿”能力，同时转为高价订阅模式，最高档达每月999美元。此举显示AI硬件初创公司正从卖设备转向高价会员订阅变现，也引发外界对AI陪伴产品定价是否脱离大众市场的讨论。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/" },
-  { time: "04:48", tag: "ai", tagText: "AI", text: "TechCrunch报道，Anthropic主张为AI发展“控速”，而华尔街却在押注加速：投行预测Anthropic未来营收可达万亿美元量级。这形成明显错位——企业与安全研究者、立法者呼吁限制更强模型的发展节奏，而资本市场则以商业化与算力扩张为核心预期，AI公司的安全叙事与估值逻辑之间的矛盾日益突出。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" },
 ];
-const aiBreakingDate = "2026年12月23日 22:49 CST";
+const aiBreakingDate = "2026年12月24日 04:34 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
