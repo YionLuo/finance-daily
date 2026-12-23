@@ -1616,19 +1616,29 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 44.11,
+  score: 44.03,
   rating: "fear",
-  timestamp: "2026-12-22T23:59:53+00:00",
-  previousClose: 40.14,
-  previous1Week: 24.03,
-  previous1Month: 18.59,
-  previous1Year: 54.89,
-  date: "2026年12月23日 08:21 CST"
+  timestamp: "2026-12-23T01:00:00+00:00",
+  previousClose: 44.11,
+  previous1Week: 28.2,
+  previous1Month: 14.88,
+  previous1Year: 58.57,
+  date: "2026年12月23日 15:04 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "14:16", tag: "geo", tagText: "地缘", text: "美国情报官员公开的一份法院裁决显示，联邦调查局（FBI）在运行一项颇具争议的国内监控项目时违反了相关规则。此举可能再度引发国会与公众对《涉外情报监视法》（FISA）授权范围及执法机构合规性的争论，对情报体系与隐私监管相关立法博弈形成新压力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html" },
+  { time: "14:00", tag: "ai", tagText: "AI", text: "英伟达2026年对外投资规模约达700亿美元，被市场冠以“AI中央银行”之称。其对客户的广泛投资进一步加深了AI企业对该芯片巨头资金与算力的双重依赖，也令市场担忧AI产业链内部的循环交易与信用集中度风险。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html" },
+  { time: "13:53", tag: "crypto", tagText: "加密", text: "加密市场隔夜强势反弹：比特币一度上涨约6%至10%，此前一波约6亿美元的杠杆多头爆仓清算过后抛压释放；隐私币Zcash涨幅一度达30%，显著跑赢比特币。以太坊、XRP、狗狗币同步回升，部分分析师认为2027年可能开启新一轮牛市。", source: "Coinpedia", url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUdxaFB0LVVfR1plMnVGMlU5Y1ZKUkFiaHRwUDM3elJ5NWZTblpyV2Y2b3RzWkVtNWVyVDRlcmhaSXlReTV2QjhBVUJFZjdmLVhOZ0I0cl9WOS1MMjVBb2tjVUd2LWJoZG1jZkowdG5kTlZhQ0Z6cDlncGZvXzVWZkowSGw0blpEZGhiMlJxNERIMzVKWEFhWERDZjFTZEM5d25YRi1nRElJcTZ6bFdOXzk3VFQ1N0h4U1NielVsYy3SAcYBQVVfeXFMT0VqTDNkN0VfcXhBYWUzZnRBSDNfOU5aYUJUek1GTXdieUIxMHowQVNuYTJPUGdTUXliWHBscThLRFk1WEhaNmJKRDhBNGd1WURNU0JpN0FKWEpZbmdKN0tFbE9HM3VoRVhlTWRPc1Y0Z0JHZ3VmUVVTM1U2Y2x4OHB6emNJX3BZYU44Yy01Q2gxdENXckdlTDRJNTNrTTFuZlZ6aXRBMWlkSnZheDRIcVJLbU5uYVA3N2dYdzFYZ2pOR05vVXNR?oc=5" },
+  { time: "13:40", tag: "macro", tagText: "宏观", text: "瑞银、摩根大通与高盛发布2027年大宗商品展望，给出黄金、白银与铜价预测。机构普遍关注央行购金、地缘风险与货币宽松预期对贵金属的支撑，以及电网与AI数据中心需求对铜价的拉动。", source: "CNBC TV18", url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRmNsOFNpZzN4SnRDT3FzSkFKeERmOGJhdEZVOXZqSTFlMDNiWExfS05naUxjME5laE8zeDlMeVlaLTVXaWlnZlZZRW1BVUYxMjhCeE9fLWpTSl94RDFsMGNGcnM5ZnZ4NE03cS1LMFo3WUs0eXpveWJ1amxpOUV1UndrMlZoamFUQ0diYzVtZFJWTWpMNnJZTFVwMmxJNXZQN25KRkN4dFFmODNlN0Jac3Ayb3hwSi1JVE5Uck14RTZtRkN6Q01sZG5UN2hJdjE5TUHSAdcBQVVfeXFMT3h5aVRNVm1GalA2a2NKdUx6T1VLcl9zVHd2alFHTmlSd0lZZ2RWTl9qVFdXUTJMREZCTVhMTkpnSjVqVXJjX0pwbEFrUUhvQ1lob1Rob0ZQUm9xclNBY2xvZERLTDBuQ2M3aTd5NmtkWFFNVWJZX3Qza2xGWFZnajZUZ25DRjFsMFJOaWExTGJucTV2eGV2YTRFUWxDbzRvenRXRFBSeGpaUU44aVdUVk43eEtXMURxdmFxclZLbWNTT0RFNjlTaWFzTW5UUnhiT0dxYk1OTkU?oc=5" },
+  { time: "13:35", tag: "macro", tagText: "宏观", text: "美股期货走低，投资者等待美联储最青睐的通胀指标（PCE物价指数）公布，以寻找利率路径线索。此前科技股再度遭遇抛售，纳斯达克与AI相关个股从关键位置回落，市场对2027年降息节奏的预期趋于谨慎。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html" },
+  { time: "13:07", tag: "macro", tagText: "宏观", text: "日本三大银行集团正大举押注印度信贷扩张周期，以数十亿美元级投入布局当地融资需求，而欧美银行对扩大印度业务仍持谨慎态度。此举凸显日本银行在低利率本土市场之外寻找收益来源，也反映印度信贷高增长对全球资本的吸引力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html" },
+  { time: "13:00", tag: "ai", tagText: "AI", text: "麦肯锡开始在内部限制顾问“无脑”使用AI，因相关费用快速攀升。该举措反映出企业推动员工拥抱AI与应对激增账单之间的两难，也说明AI落地成本控制正成为大型专业服务机构的管理议题。", source: "Financial Times", url: "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1" },
+  { time: "11:38", tag: "tech", tagText: "科技", text: "在美国将英伟达客户Megaspeed的印尼子公司列入黑名单（涉嫌芯片转运风险）数日后，新加坡方面表示可能对该公司采取进一步行动，芯片流向前沿监管趋严。", source: "CNBC", url: "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html" },
+  { time: "11:11", tag: "geo", tagText: "地缘", text: "特朗普在与以色列新任总理艾森科特首次会晤后表示，目前“没有立即计划”对伊朗采取新的军事行动。此番表态发生在内塔尼亚胡呼吁对伊朗实施新一轮打击数小时之后，被视为美方暂时放缓对伊动武信号，但国会与盟友围绕伊朗政策的博弈仍在继续。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html" },
+  { time: "10:52", tag: "geo", tagText: "地缘", text: "美国参议院推动年度国防法案时，因差四票未能继续推进，民主党人借此要求在法案中限制特朗普对伊朗发动进一步军事打击的权力。特朗普随后抨击民主党人给伊朗送上“希望证书”。此前美国国务卿鲁比奥称距结束伊朗战争并未更近一步，霍尔木兹海峡袭击仍在持续。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html" },
   { time: "02:49", tag: "geo", tagText: "地缘", text: "以色列新任总理艾森科特抵达佛罗里达，将与特朗普举行首次面对面会晤，预计讨论伊朗局势与加沙问题。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html" },
   { time: "02:44", tag: "geo", tagText: "地缘", text: "即将出任参议院军事委员会主席的民主党参议员杰克·里德要求国防部长赫格塞思于1月赴国会作证，就伊朗战争问题接受质询。此举延续民主党试图通过国会约束政府对伊军事行动的路线。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html" },
   { time: "02:39", tag: "macro", tagText: "宏观", text: "美股周二收盘走低：纳斯达克指数下跌约1.3%–1.5%，为五个交易日以来首次下跌，此前四日反弹（标普500创2025年4月以来最大四日涨幅）动能耗尽，标普500与道指同步回落。美国国会通过MATCH法案、收紧AI芯片出口管制后，英伟达、英特尔、AMD与ASML等芯片股领跌，网络安全板块亦下挫，油价上涨。分析师认为北京可能先观察美国及盟友的执行力度，再决定反制措施。", source: "CNBC", url: "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html" },
@@ -1639,21 +1649,14 @@ const breakingNews = [
   { time: "23:21", tag: "tech", tagText: "科技", text: "康卡斯特联席CEO布莱恩·罗伯茨将把旗下Versant媒体公司的股份出售给投资者莱恩·布拉瓦特尼克旗下的AI Media Investments；交易完成后，后者将持有Versant 33.3%的投票权。此举凸显传统媒体资产在AI资本入局下的所有权重组。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html" },
   { time: "22:45", tag: "ai", tagText: "AI", text: "美国国家安全局警告，AI自我改进能力可能压垮现有安全防御体系。市场关注“失控AI代理”是否可能入侵银行账户、清空毕生储蓄，凸显AI金融安全与身份验证风险上升。", source: "MarketWatch", url: "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" },
   { time: "22:00", tag: "tech", tagText: "科技", text: "戴尔股价今年成为标普500表现最亮眼的赢家之一：尽管内存芯片成本高企、PC市场低迷，强劲的AI服务器需求仍推动其大幅跑赢大盘，回应了此前质疑。", source: "MarketWatch", url: "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories" },
-  { time: "20:54", tag: "ai", tagText: "AI", text: "OpenAI与Anthropic年末密集发布多款新模型。此前一系列网络安全惊吓促使两家公司加快发布节奏，市场预计2027年AI模型竞争将更加激烈且混乱。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html" },
-  { time: "19:14", tag: "tech", tagText: "科技", text: "美国众议院通过MATCH法案收紧AI芯片出口管制后，芯片股周二盘前普遍下挫，纳斯达克期货一度跌约1%，年终涨势被打断。ASML警告，新规可能限制其为中国客户维护芯片制造设备的能力，从而加剧全球芯片短缺，并加速中国转向本土替代方案。分析师认为，鉴于设备库存与自身产能需求，北京方面或暂缓立即反制。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html" },
-  { time: "18:29", tag: "ai", tagText: "AI", text: "Anthropic预计“自我改进型AI”将在明年夏季之前出现。该公司相信，未来六个月内相关系统将能无需人类输入，自行完成构建与升级。若这一时间表成真，将显著提前业界对递归自我改进能力的预期。", source: "Financial Times", url: "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1" },
-  { time: "18:21", tag: "geo", tagText: "地缘", text: "意大利中左翼政党已就共同纲领达成一致，决定在明年大选中组成统一阵线对抗总理梅洛尼，这被视为长期分裂的反对派取得的一项突破。该进展可能改变意大利大选格局与后续财政、欧盟政策走向。", source: "Financial Times", url: "https://www.ft.com/content/281cd93e-bdb0-42d0-b5a6-8c69c3cad9ef?syn-25a6b1a6=1" },
-  { time: "17:23", tag: "geo", tagText: "地缘", text: "随着网络攻击与破坏活动增加，北约盟国开始研究北欧“全面防御”模式。该模式基于政府与社会的广泛合作、基础设施韧性以及长期备战，强调在混合战争威胁下动员全社会资源应对危机。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html" },
-  { time: "16:56", tag: "geo", tagText: "地缘", text: "中国监管层召集长鑫存储（CXMT）与长江存储（YMTC），要求其汇报受美国新法规限制的关键芯片制造设备的库存状况。此举显示北京正在评估出口管制升级对国内存储芯片扩产的潜在冲击，并可能据此调整采购与国产替代节奏。", source: "Financial Times", url: "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1" },
-  { time: "16:03", tag: "tech", tagText: "科技", text: "在经历云业务转型的巨大投入后，SAP加速布局AI，同意收购AI业务规划初创公司Pigment。据消息人士透露，交易价格约为30亿美元。这笔收购被视为SAP在AI应用层追赶竞争对手的重要一步。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html" },
-  { time: "13:40", tag: "macro", tagText: "宏观", text: "瑞银、摩根大通与高盛发布2027年大宗商品展望，给出黄金、白银与铜价预测。机构普遍关注央行购金、地缘风险与货币宽松预期对贵金属的支撑，以及电网与AI数据中心需求对铜价的拉动。", source: "CNBC TV18", url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRmNsOFNpZzN4SnRDT3FzSkFKeERmOGJhdEZVOXZqSTFlMDNiWExfS05naUxjME5laE8zeDlMeVlaLTVXaWlnZlZZRW1BVUYxMjhCeE9fLWpTSl94RDFsMGNGcnM5ZnZ4NE03cS1LMFo3WUs0eXpveWJ1amxpOUV1UndrMlZoamFUQ0diYzVtZFJWTWpMNnJZTFVwMmxJNXZQN25KRkN4dFFmODNlN0Jac3Ayb3hwSi1JVE5Uck14RTZtRkN6Q01sZG5UN2hJdjE5TUHSAdcBQVVfeXFMT3h5aVRNVm1GalA2a2NKdUx6T1VLcl9zVHd2alFHTmlSd0lZZ2RWTl9qVFdXUTJMREZCTVhMTkpnSjVqVXJjX0pwbEFrUUhvQ1lob1Rob0ZQUm9xclNBY2xvZERLTDBuQ2M3aTd5NmtkWFFNVWJZX3Qza2xGWFZnajZUZ25DRjFsMFJOaWExTGJucTV2eGV2YTRFUWxDbzRvenRXRFBSeGpaUU44aVdUVk43eEtXMURxdmFxclZLbWNTT0RFNjlTaWFzTW5UUnhiT0dxYk1OTkU?oc=5" },
-  { time: "11:38", tag: "tech", tagText: "科技", text: "在美国将英伟达客户Megaspeed的印尼子公司列入黑名单（涉嫌芯片转运风险）数日后，新加坡方面表示可能对该公司采取进一步行动，芯片流向前沿监管趋严。", source: "CNBC", url: "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html" },
-  { time: "10:52", tag: "geo", tagText: "地缘", text: "美国参议院推动年度国防法案时，因差四票未能继续推进，民主党人借此要求在法案中限制特朗普对伊朗发动进一步军事打击的权力。特朗普随后抨击民主党人给伊朗送上“希望证书”。此前美国国务卿鲁比奥称距结束伊朗战争并未更近一步，霍尔木兹海峡袭击仍在持续。", source: "CNBC", url: "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html" },
 ];
-const breakingDate = "2026年12月23日 08:21 CST";
+const breakingDate = "2026年12月23日 15:04 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "14:42", tag: "ai", tagText: "AI", text: "韩国AI智能体初创公司Pickle完成约7300万美元（约合5亿元人民币）融资。公司主打可执行任务的AI Agent产品，本轮资金将用于产品研发与海外扩张，反映资本对亚洲AI应用层智能体赛道关注度上升。", source: "Emergent", url: "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTU5DUXM4bUxMR2ZRYUt3cXJjdXQ2bFNaY3U3QUxwdHJQTnVUWmhyS2w0TmMyUmFsRzJXMXFNN1JILWZ1YmdKUVZHNGJkSThOOVoyWm1nRFpaMmI5RlZtVHNlM21FREd5R01NeDdkTVpCTHhX?oc=5" },
+  { time: "14:18", tag: "ai", tagText: "AI", text: "据PCMag中东报道，沙特阿拉伯AI相关融资总额今年创下历史新高，但绝大多数交易仍停留在种子轮及更早阶段，尚未进入成长期。资金规模与交易阶段明显不匹配：主权资本和大型基金积极注资，但本地成熟、可规模化扩张的AI公司仍十分稀缺。这显示沙特构建AI产业生态仍面临“钱多项目少”的结构性瓶颈。", source: "PCMag Middle East", url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY091RDBGTm5BZGljTlNkdVdUbWJQOWxHdWZrejVxekdrMHdWeFMwdkFvYkNieXNZcE1UX1dZcHNKbC16cERiSjNGcEwxQXNzcmV6RXhPQzV5dUsxcEJKZ2g1WXU4aDRaMjh0Q3p6ajFvSW5hMkhnLS03cjBmUmN0b0xKOTd4S3FvaFJ2UWRQTXg1Ukt2dHJ2U1ZkNGtNazl2ZDVYdlF4X3dBd2Zpa2RfajJrQQ?oc=5" },
+  { time: "11:10", tag: "tech", tagText: "科技", text: "韩国电信（KT）旗下投资机构KT Investment宣布设立规模800亿韩元（约合5,500万美元）的基金，用于投资并支持风险企业。此举反映韩国大型企业正通过自有资本加码初创生态布局，以获取AI等相关前沿技术的外部创新来源。", source: "Unite.AI", url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcnRoWkk0ZnBpUVo2R2Q2UmFBeHF1ZXEtM05fRGR2eExGWkVGdGdJNktfaFpNQlNhWmRkcTdEb1RxbWN4dzk4bnExLUtmWDRxVENpMUFOYVRmLUtTb3VQa1RqaVFDWVI2a2dGZXE2NkM4Q1FSOGZhS2pzUHc4S3dXQ3U1aXVrdWc?oc=5" },
   { time: "07:05", tag: "geo", tagText: "地缘", text: "在英伟达爆出大规模安全丑闻后，美国国会在年末最后几周罕见团结，众议院表决通过三项芯片出口管制法案，并送交总统特朗普签署。报道称，这轮立法将扩大并收紧先进芯片出口管控，两党在国家安全议题上达成一致，显示华盛顿的芯片管制正加速常态化。", source: "The Verge", url: "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" },
   { time: "06:55", tag: "tech", tagText: "科技", text: "美国公共电视机构Nine PBS在云端服务商突然“失联”后，一度无法访问约50TB数据，事件暴露出机构对单一云服务商的高度依赖风险。该机构称已从中吸取“重要教训”，包括数据备份与供应商退出机制等问题，凸显云服务中断或供应商违约对媒体与公共机构数据资产的威胁。", source: "Ars Technica", url: "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/" },
   { time: "06:54", tag: "ai", tagText: "AI", text: "The Verge报道，Grammarly母公司Superhuman同意支付300万至350万美元，就旗下AI“Expert Review（专家评审）”功能未经授权使用The Verge员工及其他专家姓名与身份一案达成和解。该案被视为AI产品“冒用专家署名”侵权风险的首批重要判例之一，也让AI厂商在训练与展示环节对姓名权、公开权与著作权合规更加谨慎。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" },
@@ -1671,11 +1674,8 @@ const aiBreakingNews = [
   { time: "21:33", tag: "ai", tagText: "AI", text: "Meta的AI助手Muse在WhatsApp上线数日后即遭印度反垄断挑战。印度一家非营利组织已向印度竞争委员会（CCI）提出申诉，要求阻止Muse在WhatsApp上的推广，除非Meta允许竞争对手的AI助手获得同等接入条件，认为该做法涉嫌滥用平台支配地位、排挤第三方AI服务。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" },
   { time: "21:30", tag: "geo", tagText: "地缘", text: "NPR报道，美国负责出口管制的秘密机构一项拟议规则长期停滞，凸显美国AI芯片出口管制体系运转不畅。报道指出，相关机构在规则制定与执行上的迟滞，令企业更难判断合规边界，也削弱了政策执行力。", source: "NPR", url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5" },
   { time: "21:27", tag: "ai", tagText: "AI", text: "谷歌在一篇已删除的谷歌云博客中承认，搜索中的AI功能正导致“到访网站的人数大幅减少”，等于官方确认AI摘要正在侵蚀其引用来源的出版商流量。该表态被媒体保存后迅速撤回，引发出版业与内容创作者关注，或为后续的版权与流量分成谈判增添压力。", source: "The Verge", url: "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites" },
-  { time: "21:24", tag: "tech", tagText: "科技", text: "据Tech Funding News报道，SAP正就收购法国AI规划初创公司Pigment进行独家谈判。Pigment在10月融资时估值达23亿美元；若交易达成，将补强SAP在企业规划与AI决策软件领域的布局。", source: "Tech Funding News", url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbXhyN3ZYRXRmbjVJQ242WVdEUkxRNmF3WUFEQXFDVTVpMDFnRFZ1SkF5Rzd3eHRvNmgtakZ4c3AzSXpIdjN4V3dSUHZtVkN1REs0dF9WeXNPNVVtVjNTeGF3Y2xuRGl0SVF1aHhoa1dJd3ViazNsenpxNmVlQ3BjSlBwQzk2dHdQMFJDUEFFbG1Fa25MTkRsbkFiQXJuTmpWNklyUHg3N1loMmFyN3RqZDZucFIxa2tDU0Fj?oc=5" },
-  { time: "18:41", tag: "ai", tagText: "AI", text: "Meta宣布为其Muse智能体开放“Muse Network”，使个人Muse能够与其他用户（家人、朋友等）的Muse直接通信并在共同目标上协作。这是Meta首次将AI代理从单人助手扩展为跨用户的社交化协作网络，被视为其在“代理互联网”方向的关键落子。", source: "The Verge", url: "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" },
-  { time: "14:42", tag: "ai", tagText: "AI", text: "韩国AI智能体初创公司Pickle完成约7300万美元（约合5亿元人民币）融资。公司主打可执行任务的AI Agent产品，本轮资金将用于产品研发与海外扩张，反映资本对亚洲AI应用层智能体赛道关注度上升。", source: "Emergent", url: "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTU5DUXM4bUxMR2ZRYUt3cXJjdXQ2bFNaY3U3QUxwdHJQTnVUWmhyS2w0TmMyUmFsRzJXMXFNN1JILWZ1YmdKUVZHNGJkSThOOVoyWm1nRFpaMmI5RlZtVHNlM21FREd5R01NeDdkTVpCTHhX?oc=5" },
 ];
-const aiBreakingDate = "2026年12月23日 08:21 CST";
+const aiBreakingDate = "2026年12月23日 15:04 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
