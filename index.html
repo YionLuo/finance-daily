@@ -1616,19 +1616,27 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 48.74,
+  score: 48.69,
   rating: "neutral",
-  timestamp: "2026-12-23T23:59:41+00:00",
-  previousClose: 44.11,
-  previous1Week: 28.2,
-  previous1Month: 14.88,
-  previous1Year: 58.57,
-  date: "2026年12月24日 09:20 CST"
+  timestamp: "2026-12-24T08:23:46+00:00",
+  previousClose: 48.74,
+  previous1Week: 37.4,
+  previous1Month: 10.96,
+  previous1Year: 58.0,
+  date: "2026年12月24日 16:41 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "14:16", tag: "geo", tagText: "地缘", text: "美国情报官员公开的一份法院裁决显示，联邦调查局（FBI）在运行一项颇具争议的国内监控项目时违反了相关规则。此举可能再度引发国会与公众对《涉外情报监视法》（FISA）授权范围及执法机构合规性的争论，对情报体系与隐私监管相关立法博弈形成新压力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html" },
+  { time: "14:00", tag: "ai", tagText: "AI", text: "网络安全专家警告，AI正加速网络攻击，2026年攻击者的行动速度已明显提升，2027年可能造成更大破坏。随着AI被用于攻击与防御两端，企业安全体系面临更严峻考验。", source: "CNBC", url: "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html" },
+  { time: "14:00", tag: "ai", tagText: "AI", text: "英伟达2026年对外投资规模约达700亿美元，被市场冠以“AI中央银行”之称。其对客户的广泛投资进一步加深了AI企业对该芯片巨头资金与算力的双重依赖，也令市场担忧AI产业链内部的循环交易与信用集中度风险。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html" },
+  { time: "13:53", tag: "crypto", tagText: "加密", text: "加密市场隔夜强势反弹：比特币一度上涨约6%至10%，此前一波约6亿美元的杠杆多头爆仓清算过后抛压释放；隐私币Zcash涨幅一度达30%，显著跑赢比特币。以太坊、XRP、狗狗币同步回升，部分分析师认为2027年可能开启新一轮牛市。", source: "Coinpedia", url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUdxaFB0LVVfR1plMnVGMlU5Y1ZKUkFiaHRwUDM3elJ5NWZTblpyV2Y2b3RzWkVtNWVyVDRlcmhaSXlReTV2QjhBVUJFZjdmLVhOZ0I0cl9WOS1MMjVBb2tjVUd2LWJoZG1jZkowdG5kTlZhQ0Z6cDlncGZvXzVWZkowSGw0blpEZGhiMlJxNERIMzVKWEFhWERDZjFTZEM5d25YRi1nRElJcTZ6bFdOXzk3VFQ1N0h4U1NielVsYy3SAcYBQVVfeXFMT0VqTDNkN0VfcXhBYWUzZnRBSDNfOU5aYUJUek1GTXdieUIxMHowQVNuYTJPUGdTUXliWHBscThLRFk1WEhaNmJKRDhBNGd1WURNU0JpN0FKWEpZbmdKN0tFbE9HM3VoRVhlTWRPc1Y0Z0JHZ3VmUVVTM1U2Y2x4OHB6emNJX3BZYU44Yy01Q2gxdENXckdlTDRJNTNrTTFuZlZ6aXRBMWlkSnZheDRIcVJLbU5uYVA3N2dYdzFYZ2pOR05vVXNR?oc=5" },
+  { time: "13:00", tag: "geo", tagText: "地缘", text: "美国驻比利时大使比尔·怀特向英国《金融时报》表示，欧盟禁止进口俄罗斯液化天然气后，美国将填补这一“巨大缺口”，预计可获得约450亿美元收入。此举凸显欧洲能源供应重组及美欧能源贸易深化。", source: "Financial Times", url: "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "macro", tagText: "宏观", text: "华尔街股票回购规模创纪录达到1.2万亿美元。尽管AI资本开支热潮持续，芯片制造商和硬件公司已取代大型科技“超大规模云厂商”，成为回购增长的主要推动力。", source: "Financial Times", url: "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5" },
+  { time: "13:00", tag: "crypto", tagText: "加密", text: "特朗普家族加密业务在数字资产市场下跌中遭受重创。美国总统或其家族持有股份的相关项目市值已蒸发约85亿美元。", source: "Financial Times", url: "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1" },
+  { time: "10:52", tag: "ai", tagText: "AI", text: "OpenAI首席执行官山姆·阿尔特曼警告称，AI正变得比人类更聪明，并呼吁新一届国会建立联邦监管框架。他表示，相关监管机构“必须限制AI相对于人类的智能水平”。", source: "MarketWatch", url: "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories" },
   { time: "09:00", tag: "ai", tagText: "AI", text: "英国《金融时报》指出，2026年是“机器人之年”：北京在机器人与具身智能技术上大举押注，政策与资本持续涌入。但在大规模产能扩张和大额投资下，市场对相关领域形成泡沫的担忧正在浮现。", source: "Financial Times", url: "https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?syn-25a6b1a6=1" },
   { time: "07:58", tag: "tech", tagText: "科技", text: "印度作为全球最大数字市场之一，推出新规，限制儿童使用社交媒体与AI服务。专家警告，拟议指南中的儿童数据条款，可能与《数字个人数据保护法》的处罚机制相挂钩，Meta与OpenAI等平台将面临更严格的合规要求。", source: "CNBC", url: "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html" },
   { time: "07:40", tag: "geo", tagText: "地缘", text: "SpaceX首次承认，曾限制乌克兰使用其Starshield卫星通信系统：马斯克旗下公司确认，已调低该系统在乌克兰的通信能力。此事再次引发外界对外国私营卫星网络在战争中角色的争议。", source: "Financial Times", url: "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1" },
@@ -1641,19 +1649,14 @@ const breakingNews = [
   { time: "22:20", tag: "macro", tagText: "宏观", text: "美国11月PCE物价指数高于预期，核心PCE同比加速至三年高位。汽油价格回落略微缓和整体通胀，但价格压力依然顽固。市场评估美联储利率路径，美股盘中震荡，标普500仍有望延续年末反弹。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/pce-inflation-november.html" },
   { time: "22:00", tag: "tech", tagText: "科技", text: "戴尔股价今年成为标普500表现最亮眼的赢家之一：尽管内存芯片成本高企、PC市场低迷，强劲的AI服务器需求仍推动其大幅跑赢大盘，回应了此前质疑。", source: "MarketWatch", url: "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories" },
   { time: "21:37", tag: "macro", tagText: "宏观", text: "奥驰亚与日本烟草提出每股40英镑的最终收购要约，拟收购伦敦上市的帝国品牌。此前四次收购提议均遭拒绝。", source: "Financial Times", url: "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49" },
-  { time: "21:33", tag: "macro", tagText: "宏观", text: "世界大型企业联合会调查显示，12月美国共和党消费者信心显著下降；CNBC民调亦显示中期选举前经济疑虑上升，反映特朗普治下经济支持出现松动。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html" },
-  { time: "21:18", tag: "geo", tagText: "地缘", text: "欧盟委员会表示，已同意一份“路线图”以恢复与以色列的关系。此前以色列政府更迭，双方关系一度紧张，布鲁塞尔寻求“重置”双边关系。", source: "Financial Times", url: "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1" },
-  { time: "20:16", tag: "geo", tagText: "地缘", text: "塔利班称，巴基斯坦对阿富汗发动空袭造成12人死亡。事件发生之际，双方因矿场袭击事件关系紧张，边境安全局势升级。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMEVVYkN2UHZCOTkzTVhHZDBUOElUTXlqaElKWTBxcnN2VVJ5X1VRNy1HQW5zcUxnYlZ4NGpsTDlQYjBmLXlJM1B2QzhiZnUwVVVaclBGcUM0bUlxNm9uOUhWMjhpckEtLVFxSURfMF9lUTBCNGxCakZzTnFjdzJxV1FpN1lWbFZtN3VzTmpEcWxCWXNaQ1d4aFBDN1FQVXJpRWIwdTl5WHlJTzFwTGpzSGN6eWt2OF9VeUg4?oc=5" },
-  { time: "20:00", tag: "macro", tagText: "宏观", text: "华尔街多家银行预测，2027年油价将下跌，因中东出口恢复带来更多原油供应；但炼油产能持续短缺可能继续支撑成品油市场。", source: "Financial Times", url: "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1" },
-  { time: "20:00", tag: "ai", tagText: "AI", text: "OpenAI、Anthropic与Meta竞相加码语音AI，押注新的语音能力能够说服用户和企业付费。AI竞争正从文本对话进入“语音时代”。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html" },
-  { time: "14:16", tag: "geo", tagText: "地缘", text: "美国情报官员公开的一份法院裁决显示，联邦调查局（FBI）在运行一项颇具争议的国内监控项目时违反了相关规则。此举可能再度引发国会与公众对《涉外情报监视法》（FISA）授权范围及执法机构合规性的争论，对情报体系与隐私监管相关立法博弈形成新压力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html" },
-  { time: "14:00", tag: "ai", tagText: "AI", text: "英伟达2026年对外投资规模约达700亿美元，被市场冠以“AI中央银行”之称。其对客户的广泛投资进一步加深了AI企业对该芯片巨头资金与算力的双重依赖，也令市场担忧AI产业链内部的循环交易与信用集中度风险。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html" },
-  { time: "13:53", tag: "crypto", tagText: "加密", text: "加密市场隔夜强势反弹：比特币一度上涨约6%至10%，此前一波约6亿美元的杠杆多头爆仓清算过后抛压释放；隐私币Zcash涨幅一度达30%，显著跑赢比特币。以太坊、XRP、狗狗币同步回升，部分分析师认为2027年可能开启新一轮牛市。", source: "Coinpedia", url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUdxaFB0LVVfR1plMnVGMlU5Y1ZKUkFiaHRwUDM3elJ5NWZTblpyV2Y2b3RzWkVtNWVyVDRlcmhaSXlReTV2QjhBVUJFZjdmLVhOZ0I0cl9WOS1MMjVBb2tjVUd2LWJoZG1jZkowdG5kTlZhQ0Z6cDlncGZvXzVWZkowSGw0blpEZGhiMlJxNERIMzVKWEFhWERDZjFTZEM5d25YRi1nRElJcTZ6bFdOXzk3VFQ1N0h4U1NielVsYy3SAcYBQVVfeXFMT0VqTDNkN0VfcXhBYWUzZnRBSDNfOU5aYUJUek1GTXdieUIxMHowQVNuYTJPUGdTUXliWHBscThLRFk1WEhaNmJKRDhBNGd1WURNU0JpN0FKWEpZbmdKN0tFbE9HM3VoRVhlTWRPc1Y0Z0JHZ3VmUVVTM1U2Y2x4OHB6emNJX3BZYU44Yy01Q2gxdENXckdlTDRJNTNrTTFuZlZ6aXRBMWlkSnZheDRIcVJLbU5uYVA3N2dYdzFYZ2pOR05vVXNR?oc=5" },
 ];
-const breakingDate = "2026年12月24日 09:20 CST";
+const breakingDate = "2026年12月24日 16:41 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "16:24", tag: "geo", tagText: "地缘", text: "韩国《朝鲜日报》报道，中国正加速推进AI全链条自主化，力推在芯片设计与制造设备环节彻底摆脱对英伟达的依赖。报道称，相关布局覆盖国产AI加速器、光刻与刻蚀设备、材料及软件栈，政策与资金正同步向本土供应链倾斜，以对冲美国出口管制持续收紧的风险。此举被视为在众议院通过新一轮芯片出口管制法案后，中方为算力供应安全性作出的战略回应。", source: "조선일보 (Chosun Ilbo)", url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1ppWDlMWnlsdWQ1VzlBT1pKWmp6RW9PaHJlOWF5MTlsNmJsTzJWVUYwTDZCRDlqR0l1QnBGQUVrU3p5d3lhZ2laX1NpbHlxOXZOR1JiTmRfRURua0J3ZjRGMDdKRFF6bHloQjZfNS1ZVVZJM3c5S2VzMlJzRzdJRVZEV2FSNVVF?oc=5" },
+  { time: "14:42", tag: "ai", tagText: "AI", text: "韩国AI智能体初创公司Pickle完成约7300万美元（约合5亿元人民币）融资。公司主打可执行任务的AI Agent产品，本轮资金将用于产品研发与海外扩张，反映资本对亚洲AI应用层智能体赛道关注度上升。", source: "Emergent", url: "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTU5DUXM4bUxMR2ZRYUt3cXJjdXQ2bFNaY3U3QUxwdHJQTnVUWmhyS2w0TmMyUmFsRzJXMXFNN1JILWZ1YmdKUVZHNGJkSThOOVoyWm1nRFpaMmI5RlZtVHNlM21FREd5R01NeDdkTVpCTHhX?oc=5" },
+  { time: "13:17", tag: "ai", tagText: "AI", text: "韩国电子产业媒体THE ELEC报道，英伟达CEO黄仁勋正将目光投向太空，考虑把AI基础设施部署延伸至轨道环境，包括面向数据中心的太空算力与散热方案。报道指出，随着地面电力与散热瓶颈日益突出，将AI数据中心部分环节移出地球的设想正从概念走向可行性讨论，但成本、发射与运维仍是主要障碍。", source: "THE ELEC", url: "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kOVdFVnRQV2N6elJrejZYWUs4NHd4d1lPel9yM1hDVWtmdlpqQU0yaldoS2VkZFU4dFBjdkt6V0xDUnN0ZzYzY2x1UGNhM2txU2s4OXZjak1nR1EwdjRXTHNkeW1Ea3M?oc=5" },
   { time: "07:05", tag: "geo", tagText: "地缘", text: "在英伟达爆出大规模安全丑闻后，美国国会在年末最后几周罕见团结，众议院表决通过三项芯片出口管制法案，并送交总统特朗普签署。报道称，这轮立法将扩大并收紧先进芯片出口管控，两党在国家安全议题上达成一致，显示华盛顿的芯片管制正加速常态化。", source: "The Verge", url: "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" },
   { time: "06:55", tag: "tech", tagText: "科技", text: "美国公共电视机构Nine PBS在云端服务商突然“失联”后，一度无法访问约50TB数据，事件暴露出机构对单一云服务商的高度依赖风险。该机构称已从中吸取“重要教训”，包括数据备份与供应商退出机制等问题，凸显云服务中断或供应商违约对媒体与公共机构数据资产的威胁。", source: "Ars Technica", url: "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/" },
   { time: "06:54", tag: "tech", tagText: "科技", text: "有报道称SpaceX向英伟达下达规模约2500亿美元的芯片订单，英伟达股价12月23日应声上涨。若消息属实，这将是迄今规模最大的单笔AI算力硬件订单之一，也意味着SpaceX（及旗下xAI相关算力布局）正把大规模AI基础设施投入推向新高度，市场关注订单的执行节奏与交付周期。", source: "The Motley Fool", url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5" },
@@ -1671,11 +1674,8 @@ const aiBreakingNews = [
   { time: "21:30", tag: "geo", tagText: "地缘", text: "NPR报道，美国负责出口管制的秘密机构一项拟议规则长期停滞，凸显美国AI芯片出口管制体系运转不畅。报道指出，相关机构在规则制定与执行上的迟滞，令企业更难判断合规边界，也削弱了政策执行力。", source: "NPR", url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5" },
   { time: "21:27", tag: "ai", tagText: "AI", text: "谷歌在一篇已删除的谷歌云博客中承认，搜索中的AI功能正导致“到访网站的人数大幅减少”，等于官方确认AI摘要正在侵蚀其引用来源的出版商流量。该表态被媒体保存后迅速撤回，引发出版业与内容创作者关注，或为后续的版权与流量分成谈判增添压力。", source: "The Verge", url: "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites" },
   { time: "20:30", tag: "tech", tagText: "科技", text: "一位The Verge记者披露，Meta公关人员主动联系他，声称公司多年来已在智能眼镜上内置一项独有的隐私保护功能（可对旁观者的面部与音频进行模糊处理）；记者调查后质疑这一说法与实际产品能力不符，称此类“纸面隐私承诺”正削弱公众对智能眼镜内置摄像、录音功能的信任。", source: "The Verge", url: "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses" },
-  { time: "20:29", tag: "ai", tagText: "AI", text: "Crunchbase最新统计显示，AI已主导2026年风险投资的资金流向与退出通道：仅11家AI公司就获得11月全月创业融资的一半以上；全年多组数据图表显示，AI项目拿走了绝大部分新增资金与并购、上市退出名额，非AI赛道的融资空间被明显挤压。", source: "Crunchbase News", url: "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Gcmw3djFzWTR3NjJaR0tqNFh4dEk5OXdtMkg5bzMtR1FSUHhGeXlPUlUyVk9TOU83V1VHRVBCMDA2WWFzTjZ1R3BJS2NKV2R3UmF5MGtaLVNMY29VZ2c1MlNJQzRrZUdUUmlZQlUtdmEyOHR4MWk2SElQWDU1QQ?oc=5" },
-  { time: "18:10", tag: "ai", tagText: "AI", text: "据Unite.AI统计，英伟达2026年至少参与148轮融资，累计投入不低于700亿美元。这笔投入既包括对AI基础设施、模型层公司的战略押注，也涵盖其供应链与生态版图，反映这家芯片巨头正通过资本手段把自己的算力标准深度嵌入整个AI产业。", source: "Unite.AI", url: "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUjBIMjNFaC1kYVRvbDBsVUtBcHRuWXFDZVFLTERrWUhtOUZBcGU5enI1ZEIzMHZ3QWw4cm9NM3R1NG96WElKNjlpQVFQaHdPeGw0Mmh3UmFRekZFQm4zLVFJOW9WU0FySmdRTkpBMkZpOUlKRzVoSTVpUmQ4OXk4eFZNVWw0Y3FSVUYw?oc=5" },
-  { time: "14:42", tag: "ai", tagText: "AI", text: "韩国AI智能体初创公司Pickle完成约7300万美元（约合5亿元人民币）融资。公司主打可执行任务的AI Agent产品，本轮资金将用于产品研发与海外扩张，反映资本对亚洲AI应用层智能体赛道关注度上升。", source: "Emergent", url: "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTU5DUXM4bUxMR2ZRYUt3cXJjdXQ2bFNaY3U3QUxwdHJQTnVUWmhyS2w0TmMyUmFsRzJXMXFNN1JILWZ1YmdKUVZHNGJkSThOOVoyWm1nRFpaMmI5RlZtVHNlM21FREd5R01NeDdkTVpCTHhX?oc=5" },
 ];
-const aiBreakingDate = "2026年12月24日 09:20 CST";
+const aiBreakingDate = "2026年12月24日 16:41 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
