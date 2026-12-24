@@ -1616,19 +1616,24 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 54.2,
+  score: 54.29,
   rating: "neutral",
-  timestamp: "2026-12-24T16:18:16+00:00",
+  timestamp: "2026-12-24T21:39:57+00:00",
   previousClose: 48.74,
   previous1Week: 37.4,
   previous1Month: 10.96,
   previous1Year: 58.0,
-  date: "2026年12月25日 00:21 CST"
+  date: "2026年12月25日 05:56 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "05:23", tag: "geo", tagText: "地缘", text: "据消息人士透露，被外界戏称为“间谍谢赫”的阿联酋商人在特朗普家族拟设的加密银行项目中放弃49%股权。此次撤资正值民主党准备就阿联酋投资特朗普家族加密项目World Liberty Financial及随后的美国政策决定展开调查之际，该交易的政治与合规风险显著上升。", source: "CNBC", url: "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html" },
+  { time: "03:08", tag: "ai", tagText: "AI", text: "杰富瑞分析师指出，SpaceX的大规模支出将成为AI基础设施建设中最大的单一贡献者之一，并有望再次带动电力及能源设备股走强。该机构认为，AI算力扩张正从数据中心向发射、卫星与供电环节扩散，相关供应链公司或成为下一阶段受益者。", source: "MarketWatch", url: "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories" },
+  { time: "02:13", tag: "macro", tagText: "宏观", text: "毕马威（KPMG）全球管理层批准对丑闻缠身的澳大利亚业务进行救助注资，资金旨在遏制合伙人离职潮。此前有信息披露指其违规滥用机密审计信息，事件重创该所声誉，并引发外界对四大审计机构治理与信息隔离机制的质疑。", source: "Financial Times", url: "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1" },
+  { time: "00:33", tag: "geo", tagText: "地缘", text: "美国民主党表示将反对任何针对古巴的军事行动。此前特朗普政府加大对这一共产党执政岛国的言辞施压，并曾权衡发动打击，美古紧张关系在年末明显升温，市场关注后续是否出现新的制裁或地区风险。", source: "Financial Times", url: "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1" },
+  { time: "00:27", tag: "macro", tagText: "宏观", text: "消息人士称，前英国石油（BP）首席执行官默里·奥金克洛斯被列为大宗商品交易商摩科瑞（Mercuria）董事长人选。奥金克洛斯于2025年12月被BP撤换，此次若成行，标志着大型油企高管向独立交易商流动的趋势延续。", source: "Financial Times", url: "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1" },
   { time: "23:34", tag: "geo", tagText: "地缘", text: "美国与中国延长贸易休战协议，提振年末市场风险偏好。美股在缩短的圣诞前夜交易时段走高，道指上涨约350点，标普500与纳指高开，投资者同时押注“圣诞行情”延续。分析人士指出，关税暂停期延长缓解了对2027年新一轮加征关税及供应链再度割裂的担忧，但并未解决出口管制、稀土与产业补贴等结构性分歧。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5" },
   { time: "23:19", tag: "tech", tagText: "科技", text: "AI代理正在改变软件工程岗位的日常：越来越多工程师的主要工作从编写代码转为“看护”与调度AI代理、审查其产出并重新定义产品设计，部分人称之为职业身份危机，也有人认为这是向更高价值环节的升级。这一劳动力结构变化与科技行业招聘放缓、企业要求提升AI工具使用效率同步发生，市场关注其对初级开发岗位需求的长期挤压。", source: "MarketWatch", url: "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories" },
   { time: "23:03", tag: "macro", tagText: "宏观", text: "美股周四在缩短交易时段中上涨，投资者押注年末“圣诞行情”将延续。此前部分经济数据好坏参半，市场对美联储后续降息路径仍存分歧。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" },
@@ -1644,16 +1649,12 @@ const breakingNews = [
   { time: "20:55", tag: "tech", tagText: "科技", text: "英伟达已从全球市值最高公司的位置跌落。投资者对AI资本开支回报周期的疑虑上升，资金开始向其他AI受益股轮动；迈克尔·伯里称博通是“英伟达主导地位退潮时的自然赢家”，该股近一月上涨28%。", source: "MarketWatch", url: "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories" },
   { time: "14:16", tag: "geo", tagText: "地缘", text: "美国情报官员公开的一份法院裁决显示，联邦调查局（FBI）在运行一项颇具争议的国内监控项目时违反了相关规则。此举可能再度引发国会与公众对《涉外情报监视法》（FISA）授权范围及执法机构合规性的争论，对情报体系与隐私监管相关立法博弈形成新压力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html" },
   { time: "14:00", tag: "ai", tagText: "AI", text: "网络安全专家警告，AI正加速网络攻击，2026年攻击者的行动速度已明显提升，2027年可能造成更大破坏。随着AI被用于攻击与防御两端，企业安全体系面临更严峻考验。", source: "CNBC", url: "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html" },
-  { time: "14:00", tag: "ai", tagText: "AI", text: "英伟达2026年对外投资规模约达700亿美元，被市场冠以“AI中央银行”之称。其对客户的广泛投资进一步加深了AI企业对该芯片巨头资金与算力的双重依赖，也令市场担忧AI产业链内部的循环交易与信用集中度风险。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html" },
-  { time: "13:53", tag: "crypto", tagText: "加密", text: "加密市场隔夜强势反弹：比特币一度上涨约6%至10%，此前一波约6亿美元的杠杆多头爆仓清算过后抛压释放；隐私币Zcash涨幅一度达30%，显著跑赢比特币。以太坊、XRP、狗狗币同步回升，部分分析师认为2027年可能开启新一轮牛市。", source: "Coinpedia", url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUdxaFB0LVVfR1plMnVGMlU5Y1ZKUkFiaHRwUDM3elJ5NWZTblpyV2Y2b3RzWkVtNWVyVDRlcmhaSXlReTV2QjhBVUJFZjdmLVhOZ0I0cl9WOS1MMjVBb2tjVUd2LWJoZG1jZkowdG5kTlZhQ0Z6cDlncGZvXzVWZkowSGw0blpEZGhiMlJxNERIMzVKWEFhWERDZjFTZEM5d25YRi1nRElJcTZ6bFdOXzk3VFQ1N0h4U1NielVsYy3SAcYBQVVfeXFMT0VqTDNkN0VfcXhBYWUzZnRBSDNfOU5aYUJUek1GTXdieUIxMHowQVNuYTJPUGdTUXliWHBscThLRFk1WEhaNmJKRDhBNGd1WURNU0JpN0FKWEpZbmdKN0tFbE9HM3VoRVhlTWRPc1Y0Z0JHZ3VmUVVTM1U2Y2x4OHB6emNJX3BZYU44Yy01Q2gxdENXckdlTDRJNTNrTTFuZlZ6aXRBMWlkSnZheDRIcVJLbU5uYVA3N2dYdzFYZ2pOR05vVXNR?oc=5" },
-  { time: "13:00", tag: "geo", tagText: "地缘", text: "美国驻比利时大使比尔·怀特向英国《金融时报》表示，欧盟禁止进口俄罗斯液化天然气后，美国将填补这一“巨大缺口”，预计可获得约450亿美元收入。此举凸显欧洲能源供应重组及美欧能源贸易深化。", source: "Financial Times", url: "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "macro", tagText: "宏观", text: "华尔街股票回购规模创纪录达到1.2万亿美元。尽管AI资本开支热潮持续，芯片制造商和硬件公司已取代大型科技“超大规模云厂商”，成为回购增长的主要推动力。", source: "Financial Times", url: "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5" },
-  { time: "13:00", tag: "crypto", tagText: "加密", text: "特朗普家族加密业务在数字资产市场下跌中遭受重创。美国总统或其家族持有股份的相关项目市值已蒸发约85亿美元。", source: "Financial Times", url: "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月25日 00:21 CST";
+const breakingDate = "2026年12月25日 05:56 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "02:00", tag: "tech", tagText: "科技", text: "AI硬件厂商Rabbit为旗下第一代产品R1推送OS3系统更新，公司称之为R1的“重生”。新系统主打“智能体操作系统”（agentic OS）理念，将设备从早期的语音问答工具转向可自主执行多步骤任务的AI智能体终端。R1是最早上市的专用AI硬件之一，因性能与实用性不足而口碑欠佳，此次软件重构被视为其挽回市场信任的关键尝试。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" },
   { time: "23:13", tag: "ai", tagText: "AI", text: "Anthropic于当地时间周一发布Claude Opus 5.6与Claude Sonnet 5.6两款新模型，号称是其迄今最智能、能力最强的公开版本。但用户反馈显示，新模型开始大量拒绝执行数学类请求，反映公司在能力跃升的同时明显收紧了特定领域的行为边界。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" },
   { time: "23:00", tag: "ai", tagText: "AI", text: "待办事项应用Things正式接入ChatGPT与Claude，用户可直接通过AI助手创建待办、整理项目并管理日程。这显示AI助手正从单纯对话转向直接操作第三方生产力工具，成为智能体化落地的又一入口。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" },
   { time: "21:33", tag: "ai", tagText: "AI", text: "据Inc42与shattered.io报道，印度AI初创公司2026年融资总额达16.8亿美元，创历史新高。报道同时展望2027年，指出资金正加速集中于少数头部企业，投资阶段、落地场景与海外扩张能力将决定能否延续势头，部分观点认为一轮筛选与整合在所难免。", source: "Inc42", url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYzJTYjZZVXAyNWQxRG9iR0ViaV9ZNFhvSmZwQWgtWjdpS2NBZ1V1VGtyZ1VMd0dKZmZmMVJNU1VnRFgtUlc5djVSQ3YwN3BzcU1NMEUxSm1ZSFkzNzZNS2F2Zk9OaXNDZllFam5fYjNzTTJFTG13a3Njb2I3M2ZJV0lOTDNJNERWWEtQc0pZdw?oc=5" },
@@ -1673,9 +1674,8 @@ const aiBreakingNews = [
   { time: "06:54", tag: "tech", tagText: "科技", text: "有报道称SpaceX向英伟达下达规模约2500亿美元的芯片订单，英伟达股价12月23日应声上涨。若消息属实，这将是迄今规模最大的单笔AI算力硬件订单之一，也意味着SpaceX（及旗下xAI相关算力布局）正把大规模AI基础设施投入推向新高度，市场关注订单的执行节奏与交付周期。", source: "The Motley Fool", url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5" },
   { time: "06:54", tag: "ai", tagText: "AI", text: "The Verge报道，Grammarly母公司Superhuman同意支付300万至350万美元，就旗下AI“Expert Review（专家评审）”功能未经授权使用The Verge员工及其他专家姓名与身份一案达成和解。该案被视为AI产品“冒用专家署名”侵权风险的首批重要判例之一，也让AI厂商在训练与展示环节对姓名权、公开权与著作权合规更加谨慎。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" },
   { time: "06:37", tag: "ai", tagText: "AI", text: "美国联邦贸易委员会（FTC）与司法部（DOJ）表示，所谓“反向收购式挖人”（reverse acquihire）——即一家公司同时获取另一家公司的人才与技术——同样必须接受反垄断审查。此类交易在AI时代已成为科技巨头吞并初创企业的常见手段，新表态意味着这类规避并购审查的操作将面临更严格约束。", source: "The Verge", url: "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" },
-  { time: "06:19", tag: "ai", tagText: "AI", text: "OpenAI CEO山姆·奥特曼在X发文提议设立一个新的联邦机构，称AI安全“需要联邦政府的关注”，并直言当前模型在某些重要方面已比人类更聪明。该提议在硅谷呼吁“自我监管”的背景下显得转向——即由波音、FDA式的联邦监管取代行业自律，可能影响美国后续AI立法方向。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/" },
 ];
-const aiBreakingDate = "2026年12月25日 00:21 CST";
+const aiBreakingDate = "2026年12月25日 05:56 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
