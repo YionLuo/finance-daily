@@ -1618,17 +1618,18 @@
 const fearGreedData = {
   score: 54.29,
   rating: "neutral",
-  timestamp: "2026-12-24T21:39:57+00:00",
+  timestamp: "2026-12-24T23:59:55+00:00",
   previousClose: 48.74,
   previous1Week: 37.4,
   previous1Month: 10.96,
   previous1Year: 58.0,
-  date: "2026年12月25日 05:56 CST"
+  date: "2026年12月25日 10:24 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "06:09", tag: "geo", tagText: "地缘", text: "特朗普表示将对中国实施AI芯片出口管制，并称不会否决相关立法，尽管此举可能给脆弱的贸易休战“带来很多问题”。这意味着美方在延长对华贸易休战的同时，仍继续收紧先进AI算力对华输出。", source: "Financial Times", url: "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1" },
   { time: "05:23", tag: "geo", tagText: "地缘", text: "据消息人士透露，被外界戏称为“间谍谢赫”的阿联酋商人在特朗普家族拟设的加密银行项目中放弃49%股权。此次撤资正值民主党准备就阿联酋投资特朗普家族加密项目World Liberty Financial及随后的美国政策决定展开调查之际，该交易的政治与合规风险显著上升。", source: "CNBC", url: "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html" },
   { time: "03:08", tag: "ai", tagText: "AI", text: "杰富瑞分析师指出，SpaceX的大规模支出将成为AI基础设施建设中最大的单一贡献者之一，并有望再次带动电力及能源设备股走强。该机构认为，AI算力扩张正从数据中心向发射、卫星与供电环节扩散，相关供应链公司或成为下一阶段受益者。", source: "MarketWatch", url: "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories" },
   { time: "02:13", tag: "macro", tagText: "宏观", text: "毕马威（KPMG）全球管理层批准对丑闻缠身的澳大利亚业务进行救助注资，资金旨在遏制合伙人离职潮。此前有信息披露指其违规滥用机密审计信息，事件重创该所声誉，并引发外界对四大审计机构治理与信息隔离机制的质疑。", source: "Financial Times", url: "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1" },
@@ -1648,12 +1649,16 @@ const breakingNews = [
   { time: "21:00", tag: "macro", tagText: "宏观", text: "资管行业并购交易额创历史新高。面对利润空间受挤压，资管集团通过整合与业务多元化寻求规模效应，行业集中度进一步提高。", source: "Financial Times", url: "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1" },
   { time: "20:55", tag: "tech", tagText: "科技", text: "英伟达已从全球市值最高公司的位置跌落。投资者对AI资本开支回报周期的疑虑上升，资金开始向其他AI受益股轮动；迈克尔·伯里称博通是“英伟达主导地位退潮时的自然赢家”，该股近一月上涨28%。", source: "MarketWatch", url: "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories" },
   { time: "14:16", tag: "geo", tagText: "地缘", text: "美国情报官员公开的一份法院裁决显示，联邦调查局（FBI）在运行一项颇具争议的国内监控项目时违反了相关规则。此举可能再度引发国会与公众对《涉外情报监视法》（FISA）授权范围及执法机构合规性的争论，对情报体系与隐私监管相关立法博弈形成新压力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html" },
-  { time: "14:00", tag: "ai", tagText: "AI", text: "网络安全专家警告，AI正加速网络攻击，2026年攻击者的行动速度已明显提升，2027年可能造成更大破坏。随着AI被用于攻击与防御两端，企业安全体系面临更严峻考验。", source: "CNBC", url: "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html" },
 ];
-const breakingDate = "2026年12月25日 05:56 CST";
+const breakingDate = "2026年12月25日 10:24 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "07:05", tag: "geo", tagText: "地缘", text: "在英伟达爆出大规模安全丑闻后，美国国会在年末最后几周罕见团结，众议院表决通过三项芯片出口管制法案，并送交总统特朗普签署。报道称，这轮立法将扩大并收紧先进芯片出口管控，两党在国家安全议题上达成一致，显示华盛顿的芯片管制正加速常态化。", source: "The Verge", url: "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" },
+  { time: "06:55", tag: "tech", tagText: "科技", text: "美国公共电视机构Nine PBS在云端服务商突然“失联”后，一度无法访问约50TB数据，事件暴露出机构对单一云服务商的高度依赖风险。该机构称已从中吸取“重要教训”，包括数据备份与供应商退出机制等问题，凸显云服务中断或供应商违约对媒体与公共机构数据资产的威胁。", source: "Ars Technica", url: "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/" },
+  { time: "06:54", tag: "tech", tagText: "科技", text: "有报道称SpaceX向英伟达下达规模约2500亿美元的芯片订单，英伟达股价12月23日应声上涨。若消息属实，这将是迄今规模最大的单笔AI算力硬件订单之一，也意味着SpaceX（及旗下xAI相关算力布局）正把大规模AI基础设施投入推向新高度，市场关注订单的执行节奏与交付周期。", source: "The Motley Fool", url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5" },
+  { time: "06:54", tag: "ai", tagText: "AI", text: "The Verge报道，Grammarly母公司Superhuman同意支付300万至350万美元，就旗下AI“Expert Review（专家评审）”功能未经授权使用The Verge员工及其他专家姓名与身份一案达成和解。该案被视为AI产品“冒用专家署名”侵权风险的首批重要判例之一，也让AI厂商在训练与展示环节对姓名权、公开权与著作权合规更加谨慎。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" },
+  { time: "06:37", tag: "ai", tagText: "AI", text: "美国联邦贸易委员会（FTC）与司法部（DOJ）表示，所谓“反向收购式挖人”（reverse acquihire）——即一家公司同时获取另一家公司的人才与技术——同样必须接受反垄断审查。此类交易在AI时代已成为科技巨头吞并初创企业的常见手段，新表态意味着这类规避并购审查的操作将面临更严格约束。", source: "The Verge", url: "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" },
   { time: "02:00", tag: "tech", tagText: "科技", text: "AI硬件厂商Rabbit为旗下第一代产品R1推送OS3系统更新，公司称之为R1的“重生”。新系统主打“智能体操作系统”（agentic OS）理念，将设备从早期的语音问答工具转向可自主执行多步骤任务的AI智能体终端。R1是最早上市的专用AI硬件之一，因性能与实用性不足而口碑欠佳，此次软件重构被视为其挽回市场信任的关键尝试。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update" },
   { time: "23:13", tag: "ai", tagText: "AI", text: "Anthropic于当地时间周一发布Claude Opus 5.6与Claude Sonnet 5.6两款新模型，号称是其迄今最智能、能力最强的公开版本。但用户反馈显示，新模型开始大量拒绝执行数学类请求，反映公司在能力跃升的同时明显收紧了特定领域的行为边界。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" },
   { time: "23:00", tag: "ai", tagText: "AI", text: "待办事项应用Things正式接入ChatGPT与Claude，用户可直接通过AI助手创建待办、整理项目并管理日程。这显示AI助手正从单纯对话转向直接操作第三方生产力工具，成为智能体化落地的又一入口。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" },
@@ -1669,13 +1674,8 @@ const aiBreakingNews = [
   { time: "16:24", tag: "geo", tagText: "地缘", text: "韩国《朝鲜日报》报道，中国正加速推进AI全链条自主化，力推在芯片设计与制造设备环节彻底摆脱对英伟达的依赖。报道称，相关布局覆盖国产AI加速器、光刻与刻蚀设备、材料及软件栈，政策与资金正同步向本土供应链倾斜，以对冲美国出口管制持续收紧的风险。此举被视为在众议院通过新一轮芯片出口管制法案后，中方为算力供应安全性作出的战略回应。", source: "조선일보 (Chosun Ilbo)", url: "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU1ppWDlMWnlsdWQ1VzlBT1pKWmp6RW9PaHJlOWF5MTlsNmJsTzJWVUYwTDZCRDlqR0l1QnBGQUVrU3p5d3lhZ2laX1NpbHlxOXZOR1JiTmRfRURua0J3ZjRGMDdKRFF6bHloQjZfNS1ZVVZJM3c5S2VzMlJzRzdJRVZEV2FSNVVF?oc=5" },
   { time: "14:42", tag: "ai", tagText: "AI", text: "韩国AI智能体初创公司Pickle完成约7300万美元（约合5亿元人民币）融资。公司主打可执行任务的AI Agent产品，本轮资金将用于产品研发与海外扩张，反映资本对亚洲AI应用层智能体赛道关注度上升。", source: "Emergent", url: "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PTU5DUXM4bUxMR2ZRYUt3cXJjdXQ2bFNaY3U3QUxwdHJQTnVUWmhyS2w0TmMyUmFsRzJXMXFNN1JILWZ1YmdKUVZHNGJkSThOOVoyWm1nRFpaMmI5RlZtVHNlM21FREd5R01NeDdkTVpCTHhX?oc=5" },
   { time: "13:17", tag: "ai", tagText: "AI", text: "韩国电子产业媒体THE ELEC报道，英伟达CEO黄仁勋正将目光投向太空，考虑把AI基础设施部署延伸至轨道环境，包括面向数据中心的太空算力与散热方案。报道指出，随着地面电力与散热瓶颈日益突出，将AI数据中心部分环节移出地球的设想正从概念走向可行性讨论，但成本、发射与运维仍是主要障碍。", source: "THE ELEC", url: "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1kOVdFVnRQV2N6elJrejZYWUs4NHd4d1lPel9yM1hDVWtmdlpqQU0yaldoS2VkZFU4dFBjdkt6V0xDUnN0ZzYzY2x1UGNhM2txU2s4OXZjak1nR1EwdjRXTHNkeW1Ea3M?oc=5" },
-  { time: "07:05", tag: "geo", tagText: "地缘", text: "在英伟达爆出大规模安全丑闻后，美国国会在年末最后几周罕见团结，众议院表决通过三项芯片出口管制法案，并送交总统特朗普签署。报道称，这轮立法将扩大并收紧先进芯片出口管控，两党在国家安全议题上达成一致，显示华盛顿的芯片管制正加速常态化。", source: "The Verge", url: "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" },
-  { time: "06:55", tag: "tech", tagText: "科技", text: "美国公共电视机构Nine PBS在云端服务商突然“失联”后，一度无法访问约50TB数据，事件暴露出机构对单一云服务商的高度依赖风险。该机构称已从中吸取“重要教训”，包括数据备份与供应商退出机制等问题，凸显云服务中断或供应商违约对媒体与公共机构数据资产的威胁。", source: "Ars Technica", url: "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/" },
-  { time: "06:54", tag: "tech", tagText: "科技", text: "有报道称SpaceX向英伟达下达规模约2500亿美元的芯片订单，英伟达股价12月23日应声上涨。若消息属实，这将是迄今规模最大的单笔AI算力硬件订单之一，也意味着SpaceX（及旗下xAI相关算力布局）正把大规模AI基础设施投入推向新高度，市场关注订单的执行节奏与交付周期。", source: "The Motley Fool", url: "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5" },
-  { time: "06:54", tag: "ai", tagText: "AI", text: "The Verge报道，Grammarly母公司Superhuman同意支付300万至350万美元，就旗下AI“Expert Review（专家评审）”功能未经授权使用The Verge员工及其他专家姓名与身份一案达成和解。该案被视为AI产品“冒用专家署名”侵权风险的首批重要判例之一，也让AI厂商在训练与展示环节对姓名权、公开权与著作权合规更加谨慎。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" },
-  { time: "06:37", tag: "ai", tagText: "AI", text: "美国联邦贸易委员会（FTC）与司法部（DOJ）表示，所谓“反向收购式挖人”（reverse acquihire）——即一家公司同时获取另一家公司的人才与技术——同样必须接受反垄断审查。此类交易在AI时代已成为科技巨头吞并初创企业的常见手段，新表态意味着这类规避并购审查的操作将面临更严格约束。", source: "The Verge", url: "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" },
 ];
-const aiBreakingDate = "2026年12月25日 05:56 CST";
+const aiBreakingDate = "2026年12月25日 10:24 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
