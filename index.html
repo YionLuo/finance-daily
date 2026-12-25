@@ -1623,12 +1623,15 @@ const fearGreedData = {
   previous1Week: 37.4,
   previous1Month: 10.96,
   previous1Year: 58.0,
-  date: "2026年12月25日 23:32 CST"
+  date: "2026年12月26日 01:38 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "01:10", tag: "tech", tagText: "科技", text: "小鹏汽车公开启动Robotaxi（自动驾驶出租车）运营，被视为其由辅助驾驶向出行服务商业化的关键一步，市场关注其自研算法、车队规模与单车运营成本。同时多家机构看好小鹏海外电动车销售增长与软件服务（SaaS）变现空间，认为其技术面已现筑底迹象。", source: "Simply Wall St / Seeking Alpha", url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRWMwdVBkeV9oeWc5Q28yN0FYYV9JcG5acWFYUi1EaGxlb0NTNlNmMlFpX0l3Z2Q5UXFPeXA1bmVkdm02WGZYdk9PaEgtNkhtUVFMZFJveHBvN2k2YnNrYW9jME1tSXlBZFd6dHNzYmFTbkppT2pFZ0pNWVNydkJBaDJaZGg3c3h6Z0V0czJQSGt1QXZKUFJpVUFOZzJXSkFkeGI0Mk9NSDV4QlIxdklGSlZrSms0OW9SV3ZaT19oU2JOOEE?oc=5" },
+  { time: "00:38", tag: "geo", tagText: "地缘", text: "芬兰表示，本周三在其领空击落的飞行物极有可能是俄罗斯巡航导弹。此事发生之际，俄乌在特朗普斡旋的节日停火安排下大体保持克制，但零星违反停火的事件仍有报告。北欧领空安全与俄方军事活动外溢风险再度成为欧洲关注焦点。", source: "CNBC", url: "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html" },
+  { time: "23:43", tag: "crypto", tagText: "加密", text: "以太坊验证者近期出现加速解质押（unstaking）现象，市场关注其潜在抛压与质押收益率变化。分析指出，解质押既可能来自机构调整仓位与再平衡，也可能反映对后续生态收益预期的降温，短期内或对ETH价格构成情绪扰动。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdEkxOG1VOEtHb1RXcXpzMXJkU2psTkZGQlZXR0ZmaExhVHQxZGpjb29tYS1xZUozak12UklkTWpBTThQeHJuclBJNmdKUWJCMXlWekxkYmZMT1FkM1B2Q1lxR016c1dnWTFiMjl1WTFkZC1JcTlacUNwVjlGRkNuNFljd3N2MXNtQkEwNFU5UlQwVWZfY1BHelBLTlF1NVdpQU5fZ3RCWUNUZF9xemF3R09rNEFPUVB0b3I3MUNYZmtpMDI0TExKaTVWV1VmUQ?oc=5" },
   { time: "23:19", tag: "tech", tagText: "科技", text: "AI代理正在改变软件工程岗位的日常：越来越多工程师的主要工作从编写代码转为“看护”与调度AI代理、审查其产出并重新定义产品设计，部分人称之为职业身份危机，也有人认为这是向更高价值环节的升级。这一劳动力结构变化与科技行业招聘放缓、企业要求提升AI工具使用效率同步发生，市场关注其对初级开发岗位需求的长期挤压。", source: "MarketWatch", url: "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories" },
   { time: "23:03", tag: "macro", tagText: "宏观", text: "美股周四在缩短交易时段中上涨，投资者押注年末“圣诞行情”将延续。此前部分经济数据好坏参半，市场对美联储后续降息路径仍存分歧。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" },
   { time: "22:45", tag: "ai", tagText: "AI", text: "美国国家安全局警告，AI自我改进能力可能压垮现有安全防御体系。市场关注“失控AI代理”是否可能入侵银行账户、清空毕生储蓄，凸显AI金融安全与身份验证风险上升。", source: "MarketWatch", url: "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" },
@@ -1637,6 +1640,8 @@ const breakingNews = [
   { time: "22:20", tag: "macro", tagText: "宏观", text: "美国11月PCE物价指数高于预期，核心PCE同比加速至三年高位。汽油价格回落略微缓和整体通胀，但价格压力依然顽固。市场评估美联储利率路径，美股盘中震荡，标普500仍有望延续年末反弹。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/pce-inflation-november.html" },
   { time: "22:02", tag: "geo", tagText: "地缘", text: "俄乌双方在特朗普斡旋的节日停火安排下大致保持克制，冲突强度明显下降，但两国均报告了对方违反停火协议的零星事件，停火脆弱性仍受质疑。", source: "Financial Times", url: "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1" },
   { time: "22:00", tag: "macro", tagText: "宏观", text: "华尔街多家大行认为，金价在经历年末剧烈抛售后将于2027年重回上行。推动因素包括美联储货币政策趋于宽松、各国央行持续增持以及黄金ETF需求延续，机构预计回调属阶段性而非趋势逆转。", source: "Financial Times", url: "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1" },
+  { time: "21:34", tag: "crypto", tagText: "加密", text: "乌克兰正推动加密资产“走出阴影”：新规将明确交易平台与投资者的合规义务，把此前大量场外与自托管活动纳入监管框架。分析认为，战时环境下加密被广泛用于捐赠与跨境资金流转，立法旨在兼顾合规、税收与资金追踪需求。", source: "УНН", url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQzZXQUtGWlhjU3IxbkptQjRJNGMtZnRJOHJ4LUI3eTBUTVgtZldualhRRi1NZWlXUWpSY1ZuSElsNjJYZU8zVXYyZFd2VV9HN09MWTF2Y2NDUUxMODNHTl9tV21TZ001T0x1OU5jWHpISDlTZWNqUVZsRHlzMEx4bkhiUEswVHJNZ1BSU3JXZjR2aEJlUktGNURTUFpUX3JidGkybUJTTlBXeTlaV1N1QTA3amJ1WjRlWEJhTlpDRURwVmhSOHJleUlnZUZMNW_SAc4BQVVfeXFMTURBNkhaOHEtSkw1Tkg5RWhGUVRNUkZrV2stOUhBa2djVjN6dVpHNUVCRm9tRWhpVWZkMWpaeUt5Rm9SNXpTcFB4c2ozSGVIWThkNnp0NVN2eGVCSHRabkRLcEhfblB3Ri14d211bGpCaTRmSjlFcjRPWmhlQTE2NVZqS1Y0WVViVXZIZlJoVWlOMU9DSkYtaFRWakl1dGxNbEQzZnZ5anpSNzBfM1Y0X1l0YUdRczZCUDFxb004UTJxbkE2U3FKbHpjRE8xS2c?oc=5" },
+  { time: "20:30", tag: "crypto", tagText: "加密", text: "俄罗斯最大银行已向全部客户开放比特币与以太坊交易，此前该业务仅面向合格投资者。这意味着受制裁背景下俄大型国有金融机构正进一步将加密资产纳入零售服务，也反映其在跨境支付与资产配置上的现实需求。", source: "CoinDesk", url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1RENE9rVktaX1IxZHV4ZVk1VnRoSnI0Y2s1aF9KRGd5RTE5OUNyOU9rVU54dlpNdENhb2hUNjREbEV4TkQ1eHNfQUQtbmxkbTRiLWl2NXlGY2o2Z3JzQjlqZ2Q5OUhoZ25pSWxtengyWk0zMFBfaDNYQm9TNFhidU5xdzB5bmxDS3hmb3J4OUFNVm01dGRBNnotVW5PcGNDaTNNTlRnUGZTR1oyUm1VV0Y0OXFYMFR4ZEs0Rkpwb0tPSVNk?oc=5" },
   { time: "20:12", tag: "tech", tagText: "科技", text: "分析指出，特斯拉在交付量预计创纪录的背景下，股价估值可能已偏高。市场关注其汽车业务增长与自动驾驶、机器人等长期叙事之间的估值落差，年末资金对高估值科技股的分歧仍在扩大。", source: "Simply Wall St", url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRFlqenZTTFpGeUR0VUxYa2hwMHdtOXdZWk9GYWhPWmFrdmIwcmtsZXRORm5lNXRXc1IzX2lZS1ZFdmhpWXJCYUZOMF9zN2FvWng5c1pkV3BuUGlzWlBPTWd0c055eDIzbFRwSURZZjBEZ2NWZEYtWUY4WFFvSDZscWl4YzU0UU82alNZTjNqYWE5eXphd3Q4ekNCUWY4RjVRRkFYLW5rNTBzRWhjaEdNZHNmb1BxckdULWF1dzQ2bExTOHFZb1HSAcsBQVVfeXFMTXVaeWNNdGRNNGZWNGtHMExtZkQzLU1OR2xiWnlsUTBHb2RkdXB1T0c1Ykc3alYwTWk5cHd2aVNZQnNLOEFiUEZRRGhIY09DeXhnUXh6NHNxU2tpSmc1aERSYllZMHk4V3laVGpYT3ZHbHhFMzZnVTNHa094UDRZNUJRS3poeTRFeTgxcm1BUXRkNk56M3RJd3ZYUmxTYi1kSTJTamNTY2NVUGZDMVFMTGRRTjFWUTJYRkdEV29qRHpwM0x3NEdyQ29Wa1E?oc=5" },
   { time: "20:00", tag: "tech", tagText: "科技", text: "CNBC报道称，AI正显著加快网络攻击的规模与速度，但攻击者的核心手法仍是老一套：窃取凭证、钓鱼邮件与冒充身份。安全专家指出，AI降低了攻击门槛并提升了定制化程度，企业防御需在身份验证与凭证管理上优先补强，而非只追逐新式攻击。", source: "CNBC", url: "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html" },
   { time: "19:00", tag: "ai", tagText: "AI", text: "亚马逊与AI代理初创公司Instinct达成合作，由其负责推荐亚马逊商品，同时正与Meta、OpenAI洽谈接入事宜。此举被视为亚马逊主动拥抱AI购物助手入口，但也可能削弱其高利润的站内广告业务——若AI代理直接替消费者下单，付费搜索广告的价值将被稀释。", source: "Financial Times", url: "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1" },
@@ -1644,13 +1649,8 @@ const breakingNews = [
   { time: "14:16", tag: "geo", tagText: "地缘", text: "美国情报官员公开的一份法院裁决显示，联邦调查局（FBI）在运行一项颇具争议的国内监控项目时违反了相关规则。此举可能再度引发国会与公众对《涉外情报监视法》（FISA）授权范围及执法机构合规性的争论，对情报体系与隐私监管相关立法博弈形成新压力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/us-court-finds-fbi-violated-domestic-surveillance-rules.html" },
   { time: "13:49", tag: "geo", tagText: "地缘", text: "以色列新任总理加迪·艾森科特（Gadi Eisenkot）与美国总统层面的民主党最高领袖通话，分别与众议院民主党领袖哈基姆·杰弗里斯及参议院民主党领袖查克·舒默沟通，意在重置以色列与美民主党之间的关系。此举被视为以色列新政府修复与华盛顿政治光谱两端的纽带、为后续安全与地区外交议程铺路的信号，市场关注美以关系走向对中东局势的影响。", source: "CNBC", url: "https://www.cnbc.com/2026/12/25/israeli-pm-eisenkot-speaks-with-top-democrats-jeffries-schumer-to-reset-ties.html" },
   { time: "13:23", tag: "macro", tagText: "宏观", text: "中国蓝筹股周五下挫，本周累计跌幅或将达2%，创两个月以来最差单周表现。市场情绪受美方可能进一步收紧对华芯片限制的前景压制，风险偏好明显回落。分析认为，在美中贸易休战延续的背景下，科技与半导体出口管制升级预期正成为压制A股与港股估值的新变量，资金对国产替代与供应链冲击进行重新定价。", source: "CNBC", url: "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html" },
-  { time: "13:00", tag: "macro", tagText: "宏观", text: "英国《金融时报》测算显示，2026年能源进口国为燃料额外支付约6800亿美元。伊朗冲突推高油价，乌克兰对俄罗斯石油基础设施的持续袭击进一步扰乱供应与运输，共同抬升全球能源成本。分析指出，这一量级的额外支出相当于对能源消费国的一次性“隐性税收”，对欧洲、南亚及部分新兴经济体的经常账户与通胀构成压力。", source: "Financial Times", url: "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "geo", tagText: "地缘", text: "海湾冲突正重塑全球航空版图。空域关闭迫使航空公司大规模改道绕飞，导致承运人累计增加数百万英里航程、成本上升数十亿美元。分析指出，绕飞已成为长期结构性负担，推高票价与货运成本，并改变中东枢纽的竞争格局，同时加剧航空业的运力与机组调配压力。", source: "Financial Times", url: "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1" },
-  { time: "06:09", tag: "geo", tagText: "地缘", text: "特朗普表示将对中国实施AI芯片出口管制，并称不会否决相关立法，尽管此举可能给脆弱的贸易休战“带来很多问题”。这意味着美方在延长对华贸易休战的同时，仍继续收紧先进AI算力对华输出。", source: "Financial Times", url: "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1" },
-  { time: "05:23", tag: "geo", tagText: "地缘", text: "据消息人士透露，被外界戏称为“间谍谢赫”的阿联酋商人在特朗普家族拟设的加密银行项目中放弃49%股权。此次撤资正值民主党准备就阿联酋投资特朗普家族加密项目World Liberty Financial及随后的美国政策决定展开调查之际，该交易的政治与合规风险显著上升。", source: "CNBC", url: "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html" },
-  { time: "03:08", tag: "ai", tagText: "AI", text: "杰富瑞分析师指出，SpaceX的大规模支出将成为AI基础设施建设中最大的单一贡献者之一，并有望再次带动电力及能源设备股走强。该机构认为，AI算力扩张正从数据中心向发射、卫星与供电环节扩散，相关供应链公司或成为下一阶段受益者。", source: "MarketWatch", url: "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories" },
 ];
-const breakingDate = "2026年12月25日 23:32 CST";
+const breakingDate = "2026年12月26日 01:38 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
@@ -1675,7 +1675,7 @@ const aiBreakingNews = [
   { time: "06:54", tag: "ai", tagText: "AI", text: "The Verge报道，Grammarly母公司Superhuman同意支付300万至350万美元，就旗下AI“Expert Review（专家评审）”功能未经授权使用The Verge员工及其他专家姓名与身份一案达成和解。该案被视为AI产品“冒用专家署名”侵权风险的首批重要判例之一，也让AI厂商在训练与展示环节对姓名权、公开权与著作权合规更加谨慎。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement" },
   { time: "06:37", tag: "ai", tagText: "AI", text: "美国联邦贸易委员会（FTC）与司法部（DOJ）表示，所谓“反向收购式挖人”（reverse acquihire）——即一家公司同时获取另一家公司的人才与技术——同样必须接受反垄断审查。此类交易在AI时代已成为科技巨头吞并初创企业的常见手段，新表态意味着这类规避并购审查的操作将面临更严格约束。", source: "The Verge", url: "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" },
 ];
-const aiBreakingDate = "2026年12月25日 23:32 CST";
+const aiBreakingDate = "2026年12月26日 01:38 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
