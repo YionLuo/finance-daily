@@ -1623,7 +1623,7 @@ const fearGreedData = {
   previous1Week: 37.4,
   previous1Month: 10.96,
   previous1Year: 58.0,
-  date: "2026年12月27日 00:14 CST"
+  date: "2026年12月27日 04:46 CST"
 };
 
 // ============ Breaking News Data ============
@@ -1650,10 +1650,12 @@ const breakingNews = [
   { time: "14:00", tag: "macro", tagText: "宏观", text: "瑞士Syz Group发布2027年十大“黑天鹅”市场预测，情景包括某国央行遭AI网络攻击、瑞银（UBS）将总部迁往迈阿密、减肥药普及压低包装食品需求等。该行强调这些并非基准情景，而是用于压力测试的极端假设；市场关注AI攻击金融基础设施、金融机构地缘迁移与消费结构变化等潜在尾部风险。", source: "CNBC", url: "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html" },
   { time: "13:00", tag: "macro", tagText: "宏观", text: "FT报道，北京方面2026年加大对高收入人群与富裕阶层的税收执法力度，中国全年税收有望创下约3000亿美元的历史新高，以充实中央政府财政收入。此举被视为在土地出让收入下滑、地方财政承压背景下强化征管、优化税源结构的重要举措，市场关注其对高净值人群资产配置与消费行为的影响。", source: "Financial Times", url: "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月27日 00:14 CST";
+const breakingDate = "2026年12月27日 04:46 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "02:33", tag: "ai", tagText: "AI", text: "《Digital Journal》报道，欧洲AI投资呈现爆发式增长：目前欧洲初创企业融资总额中，约四分之三流向了人工智能领域，AI已成为当地风险投资资金的绝对主导方向。报道指出，资金正迅速向少数头部AI公司集中，涵盖基础模型、AI基础设施与企业级应用；这股热潮既推高了估值，也引发市场对泡沫风险和资本错配的讨论。", source: "Digital Journal", url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONll4bHpSQk9mclZMa05kRFd3NjNYWXVSdTFQenpCeEF6a2dTNVJ5WmNIeF9ERnhlNC02V20ycGVGdUUxODdLTHo2RDhGUEJPS3h3WmktWWRsRlV3dldsYzhBTE9lQXlYNWdCb25WYlZxcWszNm10OTA1S09Gd1J2Q3g5cUFzUFBiU2FYdDc4TG5YSmdYcEpsdE9sQjRQNnhVVjd5d0t4SS0yb3d1amZIUmV3ZHczX0g2TG9Fd0dONS0xYkliNG5LMExqell1bHVuejBYbmdkTQ?oc=5" },
+  { time: "02:25", tag: "ai", tagText: "AI", text: "TechCrunch报道，一项新研究显示，AI聊天机器人在首次回答医疗问题时通常能给出可靠建议，但当用户反复质疑或施压时，往往会动摇并放弃原有建议。该发现提示，AI在医疗健康场景中的安全护栏仍不牢固，用户不应盲信其后续应答。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/" },
   { time: "23:13", tag: "ai", tagText: "AI", text: "Anthropic于当地时间周一发布Claude Opus 5.6与Claude Sonnet 5.6两款新模型，号称是其迄今最智能、能力最强的公开版本。但用户反馈显示，新模型开始大量拒绝执行数学类请求，反映公司在能力跃升的同时明显收紧了特定领域的行为边界。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" },
   { time: "23:00", tag: "ai", tagText: "AI", text: "待办事项应用Things正式接入ChatGPT与Claude，用户可直接通过AI助手创建待办、整理项目并管理日程。这显示AI助手正从单纯对话转向直接操作第三方生产力工具，成为智能体化落地的又一入口。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/" },
   { time: "21:33", tag: "ai", tagText: "AI", text: "据Inc42与shattered.io报道，印度AI初创公司2026年融资总额达16.8亿美元，创历史新高。报道同时展望2027年，指出资金正加速集中于少数头部企业，投资阶段、落地场景与海外扩张能力将决定能否延续势头，部分观点认为一轮筛选与整合在所难免。", source: "Inc42", url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYzJTYjZZVXAyNWQxRG9iR0ViaV9ZNFhvSmZwQWgtWjdpS2NBZ1V1VGtyZ1VMd0dKZmZmMVJNU1VnRFgtUlc5djVSQ3YwN3BzcU1NMEUxSm1ZSFkzNzZNS2F2Zk9OaXNDZllFam5fYjNzTTJFTG13a3Njb2I3M2ZJV0lOTDNJNERWWEtQc0pZdw?oc=5" },
@@ -1672,10 +1674,8 @@ const aiBreakingNews = [
   { time: "07:05", tag: "geo", tagText: "地缘", text: "在英伟达爆出大规模安全丑闻后，美国国会在年末最后几周罕见团结，众议院表决通过三项芯片出口管制法案，并送交总统特朗普签署。报道称，这轮立法将扩大并收紧先进芯片出口管控，两党在国家安全议题上达成一致，显示华盛顿的芯片管制正加速常态化。", source: "The Verge", url: "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" },
   { time: "06:55", tag: "tech", tagText: "科技", text: "美国公共电视机构Nine PBS在云端服务商突然“失联”后，一度无法访问约50TB数据，事件暴露出机构对单一云服务商的高度依赖风险。该机构称已从中吸取“重要教训”，包括数据备份与供应商退出机制等问题，凸显云服务中断或供应商违约对媒体与公共机构数据资产的威胁。", source: "Ars Technica", url: "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/" },
   { time: "06:37", tag: "ai", tagText: "AI", text: "美国联邦贸易委员会（FTC）与司法部（DOJ）表示，所谓“反向收购式挖人”（reverse acquihire）——即一家公司同时获取另一家公司的人才与技术——同样必须接受反垄断审查。此类交易在AI时代已成为科技巨头吞并初创企业的常见手段，新表态意味着这类规避并购审查的操作将面临更严格约束。", source: "The Verge", url: "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust" },
-  { time: "04:56", tag: "geo", tagText: "地缘", text: "路透社报道，美国总统特朗普将签署一项限制中国获取AI芯片的法案，北京方面随即威胁采取反制措施。该法案是在年末国会通过的芯片出口管制立法浪潮之后，送交白宫的；法案将进一步收紧先进AI芯片的出口条件，并扩大管制范围。中方表态称，若法案生效，将采取必要措施维护自身利益；市场普遍担忧，这只是中美科技博弈升级的又一信号，可能波及全球AI芯片供应链和英伟达等厂商的对华营收前景。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5" },
-  { time: "02:33", tag: "ai", tagText: "AI", text: "《Digital Journal》报道，欧洲AI投资呈现爆发式增长：目前欧洲初创企业融资总额中，约四分之三流向了人工智能领域，AI已成为当地风险投资资金的绝对主导方向。报道指出，资金正迅速向少数头部AI公司集中，涵盖基础模型、AI基础设施与企业级应用；这股热潮既推高了估值，也引发市场对泡沫风险和资本错配的讨论。", source: "Digital Journal", url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONll4bHpSQk9mclZMa05kRFd3NjNYWXVSdTFQenpCeEF6a2dTNVJ5WmNIeF9ERnhlNC02V20ycGVGdUUxODdLTHo2RDhGUEJPS3h3WmktWWRsRlV3dldsYzhBTE9lQXlYNWdCb25WYlZxcWszNm10OTA1S09Gd1J2Q3g5cUFzUFBiU2FYdDc4TG5YSmdYcEpsdE9sQjRQNnhVVjd5d0t4SS0yb3d1amZIUmV3ZHczX0g2TG9Fd0dONS0xYkliNG5LMExqell1bHVuejBYbmdkTQ?oc=5" },
 ];
-const aiBreakingDate = "2026年12月27日 00:14 CST";
+const aiBreakingDate = "2026年12月27日 04:46 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
