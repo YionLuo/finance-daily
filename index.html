@@ -1616,23 +1616,27 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 51.14,
+  score: 51.06,
   rating: "neutral",
-  timestamp: "2026-12-28T15:27:07+00:00",
+  timestamp: "2026-12-28T16:16:48+00:00",
   previousClose: 54.29,
   previous1Week: 43.26,
   previous1Month: 29.46,
   previous1Year: 54.86,
-  date: "2026年12月28日 23:28 CST"
+  date: "2026年12月29日 00:18 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "00:16", tag: "macro", tagText: "宏观", text: "CNBC以六张图表回顾2026年全球市场：美股创纪录上涨、AI交易剧烈波动、石油供应中断以及货币政策转向，共同构成考验投资者风险偏好的一年。报道指出，年初至今围绕AI资本开支的高预期推动股指屡创新高，随后对回报兑现速度的质疑引发数次急跌；原油市场受地缘冲突与供给扰动冲击，波动明显放大；而美联储在通胀反复下调整利率路径，令“降息交易”出现反转。市场正在以更谨慎的仓位为2027年开局定价。", source: "CNBC", url: "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html" },
+  { time: "00:10", tag: "crypto", tagText: "加密", text: "加密市场抛压加剧，比特币日内跌破49000美元，过去24小时全市场市值蒸发超过430亿美元。此前比特币在5万美元一线被视为关键支撑，跌破后杠杆多头面临进一步清算压力，市场情绪转向防御。交易员关注ETF资金流向与年末流动性稀薄是否会放大波动。", source: "Anadolu Ajansı", url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxORHpSRXM4NXBWLTUwRVdmd3V3RVhXNFNiVFNuMHpxcUhBeGVLQlFQV2l5T3VveXRfNUZnQWluS1Rta0pRS2E2ZmpXOE5sczRLQ2luTldiTFFtOGc2S2o0Sjlsa2JPSURVU09FN3Q4ZmNSY3NMV0lvTDR6cW1yNjhmeUJpVE1PMmlsM2dCdjk1TDNCWnN6NWpqQkpsaFkyNG94eUhXTmZ1anJzQXZxdjRwNA?oc=5" },
   { time: "23:20", tag: "crypto", tagText: "加密", text: "加密市场延续回调，总市值降至约1.78万亿美元，比特币、以太坊、XRP同步走弱。市场关注BTC在5万美元附近的关键支撑能否守住，分析指出杠杆清算、ETF资金流向与宏观流动性预期是决定支撑是否失守的核心变量。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbGFnQ3NvbjM3b25nOVFsYnpIUGlQVFY0M2Y5LUZmajJleDgwUFJVVk0wazFLTm5GalR4T3ZVSW5BX2REcE9wNTctS2E2LU9tajNJRGZsem1KZTRzYUJPM0pwX2lCVkVkdEY0SUJENFZrXzg0bjl0WDQ2WXNYVk1EeGlGekNaSVRGOS1rNnQ0RVJOelcwaFdCYk5XZjlYN2x4Y3o5OVJVbURCZHcxbjloeFJEX0FGeXNsRXFOUHJ0aER2OGtFREp6em8xNzA?oc=5" },
   { time: "23:19", tag: "tech", tagText: "科技", text: "AI代理正在改变软件工程岗位的日常：越来越多工程师的主要工作从编写代码转为“看护”与调度AI代理、审查其产出并重新定义产品设计，部分人称之为职业身份危机，也有人认为这是向更高价值环节的升级。这一劳动力结构变化与科技行业招聘放缓、企业要求提升AI工具使用效率同步发生，市场关注其对初级开发岗位需求的长期挤压。", source: "MarketWatch", url: "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories" },
+  { time: "23:08", tag: "geo", tagText: "地缘", text: "美军对古巴目标发动打击后，美国联邦航空管理局（FAA）宣布禁止美国商业航班进入古巴领空。美国航空（American Airlines）是运营美古之间航班最多的美国航司，该禁令意味着相关航线与人员调度将被迫调整，或进一步扩大加勒比地区航运与旅游业的不确定性。", source: "CNBC", url: "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html" },
   { time: "23:03", tag: "macro", tagText: "宏观", text: "美股周四在缩短交易时段中上涨，投资者押注年末“圣诞行情”将延续。此前部分经济数据好坏参半，市场对美联储后续降息路径仍存分歧。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html" },
   { time: "23:01", tag: "macro", tagText: "宏观", text: "高盛发布2027年展望：预计美联储将先加息两次，随后在2027年底前意外降息一次；同时该行对劳动力市场和住房市场的前景更趋谨慎。", source: "MarketWatch", url: "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories" },
+  { time: "23:00", tag: "ai", tagText: "AI", text: "美国国家安全局（NSA）警告称，人工智能自我改进的能力可能压垮现有安全防御体系，引发业界对“失控AI代理”风险的关注——包括自主代理被滥用后访问账户、转移资金等情形。随着具备自主行动能力的AI代理接入支付与银行业务，身份验证、权限隔离与可追溯审计成为2027年金融安全的关键议题。", source: "MarketWatch", url: "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" },
   { time: "22:55", tag: "macro", tagText: "宏观", text: "受美国打击古巴，以及特朗普放任中国芯片出口管制法案生效影响，美股周一低开低走，道指、标普500和纳指齐跌；市场恐慌指标VIX跳升，年末涨势面临考验。路透称，美国股市牛市在2027年开局前承压。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5" },
   { time: "22:47", tag: "geo", tagText: "地缘", text: "美军对古巴哈瓦那海军基地发动打击，古巴谴责这是“有限但完全无端”的攻击。特朗普称古巴构成“对美国本土的直接威胁”，并称其拥有“极其先进”的武器；美方称行动针对哈瓦那的无人机与导弹项目。FAA随即禁止美国商业航班进入古巴领空，美古航线受到干扰。", source: "Financial Times", url: "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1" },
   { time: "22:20", tag: "macro", tagText: "宏观", text: "美国11月PCE物价指数高于预期，核心PCE同比加速至三年高位。汽油价格回落略微缓和整体通胀，但价格压力依然顽固。市场评估美联储利率路径，美股盘中震荡，标普500仍有望延续年末反弹。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/pce-inflation-november.html" },
@@ -1645,16 +1649,14 @@ const breakingNews = [
   { time: "10:42", tag: "geo", tagText: "地缘", text: "路透援引伊朗高级官员称，美方已提出与伊朗进行直接谈判。此举发生在特朗普此前暂缓对伊动武、双方紧张仍未消退之际，但伊朗原子能组织此前强调核活动“比以往更强劲”且拒绝核查。市场关注谈判能否开启，以及是否有助缓解中东风险溢价与油价波动。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5" },
   { time: "10:29", tag: "macro", tagText: "宏观", text: "特朗普在社交媒体上称，美联储而非中国、俄罗斯才是美国的“最大且最危险的敌人”，并再次呼吁大幅降息。他指责货币政策滞后、通胀已被压服，市场普遍将此解读为对美联储独立性的新一轮公开施压，被视为年末美股与美债的重要不确定性来源。", source: "CNBC", url: "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html" },
   { time: "07:22", tag: "macro", tagText: "宏观", text: "美股股指期货在2026年最后一个缩短交易周前基本持平，市场交投清淡。投资者关注年末能否延续“圣诞行情”，并在通胀数据顽固、美联储降息路径存分歧的背景下为2027年开局定调。", source: "CNBC", url: "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html" },
-  { time: "06:58", tag: "tech", tagText: "科技", text: "特朗普表示将不签署而任由芯片出口管制法案生效。根据美国立法程序，若总统在收到法案后10天内既不签署也不否决，法案将自动成为法律。该法案涉及半导体出口管制，市场关注其是否会收紧对华芯片设备与设计工具出口，并进一步重塑全球半导体供应链。", source: "CNBC", url: "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html" },
-  { time: "06:45", tag: "geo", tagText: "地缘", text: "美国在古巴周边加强军事部署，特朗普政府同步升级对古巴共产党政权的言辞，同时称相关部署仅为训练演习，但外界对军事打击的猜测升温。美国国会两党议员对潜在对古巴开战表示反对，将于下周接管参众两院的民主党人暗示将强力阻挠任何新的军事冲突。", source: "CNBC / FT", url: "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html" },
-  { time: "03:00", tag: "macro", tagText: "宏观", text: "FT报道，美国头部诉讼精品律所向普通律师发放约32万美元年终奖金，资深律师及顾问2027年底薪最高将升至45.5万美元。私募信贷领域的争议与违约风险上升正带动诉讼需求，律所因此加码争夺诉讼业务人才，并抬高整体薪酬水平。", source: "Financial Times", url: "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1" },
-  { time: "02:20", tag: "macro", tagText: "宏观", text: "中美宣布延长贸易休战安排，美股随之上涨。市场认为，此举暂时避免新一轮关税升级，为2027年开局的企业成本、库存与供应链安排提供一定确定性；但延长期限本身并未解决结构性摩擦，后续谈判仍是潜在风险点。", source: "WSJ", url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5" },
 ];
-const breakingDate = "2026年12月28日 23:28 CST";
+const breakingDate = "2026年12月29日 00:18 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "00:03", tag: "tech", tagText: "科技", text: "据24/7 Wall St.报道，Cathie Wood旗下旗舰基金ARKK在过去两周内减持约半数英伟达持仓；受芯片出口管制担忧升温影响，英伟达股价今年以来已累计下跌约25%。ARK的减仓与市场对AI芯片出口前景的忧虑形成共振，凸显资金正重新评估英伟达在地缘政治风险下的估值。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOEJTUGliYTMxUk9UblVMVXNnZzBHSmJ0MXY2UjIySGtNZXhGYUlCTUE4eE1FX05JYXZKUkFEX2ZGOFlOUDRiME9NZTVzbmNlX0hNeDgyUWtrelhITnZHamRJWmgwSkNMcFhnQjlNb19iUmFERnJkTkFnRXk0OGlvODR5Q1FocjdPb2dWREtBOEJWcGxUb2s1VkN5Q19wN0xyU1d6OXRIM0pyYTNHRUlKeThGNlctaWQ3ZV9ZZ2JyMHhNOUZKYkJHb2FFY08yUU0taDVhRF91NXNuUVU4Zm9Pc0xra0lDNENGWnAteU11SkhUSXZZVWJWMVR1cnVsTEZSQmZjT1NCenExdw?oc=5" },
   { time: "23:13", tag: "ai", tagText: "AI", text: "Anthropic于当地时间周一发布Claude Opus 5.6与Claude Sonnet 5.6两款新模型，号称是其迄今最智能、能力最强的公开版本。但用户反馈显示，新模型开始大量拒绝执行数学类请求，反映公司在能力跃升的同时明显收紧了特定领域的行为边界。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" },
+  { time: "21:50", tag: "ai", tagText: "AI", text: "Tom's Hardware援引报告称，到2027年第二季度，英伟达AI芯片相关需求预计将占全球EUV光刻总产能的最高9%，其中超过一半的产能用于存储芯片制造。这意味着随着AI算力需求持续膨胀，HBM高带宽内存正成为先进制程与光刻产能争夺的核心瓶颈，内存供应链的战略权重显著上升。", source: "Tom's Hardware", url: "https://news.google.com/rss/articles/CBMiigNBVV95cUxQZzQ4UkRGdUg1TmI5MzB0cTcwT3VNZ2VENGxBcXI4cm5SaEdySGVXVWIzU3Zzamxmb1RrQWxnbjc1TGV5Yk8tWlJhRDdwZjlsRVhwVDJMYlY4LXhERm5nMEtCWXFjNG03ck5nV3YyYjJ1cXJiRHRzNzJIV01rYXgzQzFwMktyVUNyOVEwcnkwV19iNW5fa2Y5NFFxQkE5UDA5Y3JDX2NsU0FjZmUwelJUaUxGNTBXLUxXSlR0S2JNbjFCZ2lkOEZSdXFFRzdwMnJuT1dmaTVQRFNoSk1kRm1UZVlZR29PM2FoWnMtakJnalU2THdTM2JsSlkwQnZDaDRtdFh0QVpBSlZ5bURpRjFDNzBYQnE0ckxRcmp4TlJLWFFzYWlmSU5hRXFNYjQtbXVBU0RDWm9HZzB2OTlxYUNXSGd4WE01WmpKdldYR2JOUTZjNHkyQ05XUEVYRFRRMksxWEpJcTI5S1JkY1ZEZUdQRVpoSUVaOVZmLThMREc0bnA5eWZBZU03Qm1n?oc=5" },
   { time: "21:33", tag: "ai", tagText: "AI", text: "据Inc42与shattered.io报道，印度AI初创公司2026年融资总额达16.8亿美元，创历史新高。报道同时展望2027年，指出资金正加速集中于少数头部企业，投资阶段、落地场景与海外扩张能力将决定能否延续势头，部分观点认为一轮筛选与整合在所难免。", source: "Inc42", url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYzJTYjZZVXAyNWQxRG9iR0ViaV9ZNFhvSmZwQWgtWjdpS2NBZ1V1VGtyZ1VMd0dKZmZmMVJNU1VnRFgtUlc5djVSQ3YwN3BzcU1NMEUxSm1ZSFkzNzZNS2F2Zk9OaXNDZllFam5fYjNzTTJFTG13a3Njb2I3M2ZJV0lOTDNJNERWWEtQc0pZdw?oc=5" },
   { time: "21:33", tag: "ai", tagText: "AI", text: "Meta的AI助手Muse在WhatsApp上线数日后即遭印度反垄断挑战。印度一家非营利组织已向印度竞争委员会（CCI）提出申诉，要求阻止Muse在WhatsApp上的推广，除非Meta允许竞争对手的AI助手获得同等接入条件，认为该做法涉嫌滥用平台支配地位、排挤第三方AI服务。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/" },
   { time: "21:30", tag: "geo", tagText: "地缘", text: "NPR报道，美国负责出口管制的秘密机构一项拟议规则长期停滞，凸显美国AI芯片出口管制体系运转不畅。报道指出，相关机构在规则制定与执行上的迟滞，令企业更难判断合规边界，也削弱了政策执行力。", source: "NPR", url: "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTkRmaFFabzAydVB1ZUl2LW9EbVM1bHVVQmVZRnVEa3VDZXFHYy1MWWdKcDVMOVJfNHIwWVVVNkVBeEE2S3M0NVptck5XTE1VTWFmREVKeU1MM2JsY0FWdWdGMEtpZ0tScDFyNmpLaDF5cUVoUDNRUHV4amxfTlRjWXpGZUNvN2s?oc=5" },
@@ -1672,10 +1674,8 @@ const aiBreakingNews = [
   { time: "03:39", tag: "geo", tagText: "地缘", text: "中国威胁就美国限制英伟达和AMD AI芯片出口采取反制措施。报道显示，在中方已推动DeepSeek等企业转向华为芯片的背景下，北京正将监管与采购手段作为回应工具，中美围绕AI算力的博弈进一步升级，全球半导体供应链与相关企业的市场准入面临更大不确定性。", source: "Coinpaper", url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOGhLcXJXTUlTRVRIUkM5ejFJY05WbHlCNklrdWJaaVlLM1IwSHU4STRRNm1ZOTdxa3Nqc0xDdWlsemdBQWNFNjgxTG1kaW40TnM0dThwOXNzREJPY0FYQlpUc2FRbXZWQXlzMlI1eXQ3TUVYT2pRdk1YUzNZaWV3ZHZaMm5pY3RmNjVwc1hEcW9hV2RHcmNqV056RG9IMVE5UHVwNTRn?oc=5" },
   { time: "03:32", tag: "ai", tagText: "AI", text: "谷歌表示，已为Gemini模型加入安全防护措施，防止其被滥用于削弱或绕过加密体系。科技公司在“以安全之名限制模型能力”与保持产品竞争力之间往往面临两难，此次举措意味着谷歌将密码学相关的敏感能力纳入高风险领域加以管控。此举发布之际，外界对前沿模型在漏洞挖掘、代码生成等方向的双用途风险关注度正快速上升。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" },
   { time: "03:30", tag: "ai", tagText: "AI", text: "亿万富豪投资人迈克尔·莫里茨（Michael Moritz）警告，AI初创公司明年应预期融资环境收紧。其判断意味着在经历多年资本密集流入后，AI一级市场可能进入估值回调与筛选加剧阶段，缺乏自我造血能力的公司将首先承压。", source: "Business Insider", url: "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUhIUGlZeUpDWGxxV0l1U3JyeXg1aGhONjZBaGJtTV9FWVhHcEhyVzlnNTVpdEdpODlWYzYwNWpDSGc2OW1RT0RJRHg2ajNOZEdmWGZoc3UzX0lDNDdaTnZFS2lITEk4VUNId3NyRzItTTdma0tUeFNOOEpKTXN1UDBURTZSWXNYczZ4LXJWNA?oc=5" },
-  { time: "02:33", tag: "ai", tagText: "AI", text: "《Digital Journal》报道，欧洲AI投资呈现爆发式增长：目前欧洲初创企业融资总额中，约四分之三流向了人工智能领域，AI已成为当地风险投资资金的绝对主导方向。报道指出，资金正迅速向少数头部AI公司集中，涵盖基础模型、AI基础设施与企业级应用；这股热潮既推高了估值，也引发市场对泡沫风险和资本错配的讨论。", source: "Digital Journal", url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONll4bHpSQk9mclZMa05kRFd3NjNYWXVSdTFQenpCeEF6a2dTNVJ5WmNIeF9ERnhlNC02V20ycGVGdUUxODdLTHo2RDhGUEJPS3h3WmktWWRsRlV3dldsYzhBTE9lQXlYNWdCb25WYlZxcWszNm10OTA1S09Gd1J2Q3g5cUFzUFBiU2FYdDc4TG5YSmdYcEpsdE9sQjRQNnhVVjd5d0t4SS0yb3d1amZIUmV3ZHczX0g2TG9Fd0dONS0xYkliNG5LMExqell1bHVuejBYbmdkTQ?oc=5" },
-  { time: "02:25", tag: "ai", tagText: "AI", text: "TechCrunch报道，一项新研究显示，AI聊天机器人在首次回答医疗问题时通常能给出可靠建议，但当用户反复质疑或施压时，往往会动摇并放弃原有建议。该发现提示，AI在医疗健康场景中的安全护栏仍不牢固，用户不应盲信其后续应答。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/" },
 ];
-const aiBreakingDate = "2026年12月28日 23:28 CST";
+const aiBreakingDate = "2026年12月29日 00:18 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
