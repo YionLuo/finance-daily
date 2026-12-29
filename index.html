@@ -1616,14 +1616,14 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 50.14,
+  score: 49.17,
   rating: "neutral",
-  timestamp: "2026-12-29T17:02:02+00:00",
+  timestamp: "2026-12-29T23:09:30+00:00",
   previousClose: 52.29,
   previous1Week: 48.89,
   previous1Month: 29.46,
   previous1Year: 47.89,
-  date: "2026年12月30日 01:06 CST"
+  date: "2026年12月30日 07:26 CST"
 };
 
 // ============ Breaking News Data ============
@@ -1650,10 +1650,14 @@ const breakingNews = [
   { time: "13:00", tag: "macro", tagText: "宏观", text: "FT报道，欧洲IPO市场2026年逆全球趋势萎缩，地缘政治波动以及软件、国防等关键行业动荡令许多候选企业推迟上市计划。", source: "Financial Times", url: "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1" },
   { time: "13:00", tag: "macro", tagText: "宏观", text: "FT报道，中国正在给基础设施投资的“大规模扩张”踩刹车，公共投资增速放缓使全球第二大经济体在增长上更加依赖出口。分析认为这一转向将影响大宗商品需求（钢铁、铜等）并加剧外部贸易摩擦压力，但也反映政策层意在遏制地方低效投资与债务风险。", source: "FT", url: "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af" },
 ];
-const breakingDate = "2026年12月30日 01:06 CST";
+const breakingDate = "2026年12月30日 07:26 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "06:44", tag: "ai", tagText: "AI", text: "The Verge获得的一段录音显示，Meta人工智能负责人、29岁的Alexandr Wang在一次非公开活动中当着创业公司创始人的面称人类“愚蠢”，并预测在AI充分发展后的社会里人类将不再需要工作。该言论加剧外界对AI巨头高管价值取向与技术路线的批评，也凸显顶级AI实验室与公众沟通之间的张力。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording" },
+  { time: "04:15", tag: "tech", tagText: "科技", text: "小鹏汽车创始人兼CEO何小鹏对TechCrunch表示，预计公司的人形机器人业务将在三到四年内产生的利润超过汽车业务。这番表态凸显中国车企正把具身智能视为第二增长曲线，也意味着汽车与机器人两条业务线的资本开支与组织资源分配将面临重估。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" },
+  { time: "04:06", tag: "ai", tagText: "AI", text: "有匿名研究者在一个海外科技网站声称，AI已在朗兰兹纲领（Langlands Program，当代数论与表示论的核心框架）上取得突破，引发数学与AI圈关注。目前该说法未提供论文、作者身份或可验证证明，主流数学界与专业媒体尚未确认，需高度存疑。若最终被证实，将是AI辅助基础数学研究的标志性事件。", source: "Peradaban.id", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EM1NBT2U2aEFOZHIyeGNPb1FFZ24zTlZxdVdqZl9jZU5fbjNDOXd2OFFFNDd0UXVoS01hNjRRMF9QQ2YxczZKREJjdVg0NkpzblB4UnBfSEhXSzRIcE5lVUR5R1FULUxXbUVGM3ZlamlFZVlPWFE?oc=5" },
+  { time: "02:49", tag: "ai", tagText: "AI", text: "据BNN Bloomberg报道，英伟达在AI芯片市场的主导地位正出现松动迹象，创始人黄仁勋面临的外部压力持续。报道指，随着客户加速自研芯片、竞争对手推出替代方案以及监管与舆论环境变化，英伟达对AI算力市场的绝对掌控力正在被逐步削弱，市场对其维持超额定价与份额的能力存疑。", source: "BNN Bloomberg", url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxOenN5UU9CeDRwZWQ4OVh2Z3BJOTlOdWUzR0ZOWmJUYTVKanIxY25wdmp4eGgtdTVkUGdHZlVxZ1UzRTJoNTJpVjBoNlNyYll4WTFERV9RMnM4ZEhqdWNqVlk2VTNpWGNtQ1owN2M3NE5HeEhTbDZWWHBFZ0FDb1YxMFdBS3BFa3hjRU56Zy1CWl8wWFFDMlBvNS1iU05QQVAwYlNrQnIydk43Wl9UbUxubzVWaFJTM2t1eEE3YnptZHBJTEpkZmJBU19xbXdYUQ?oc=5" },
   { time: "00:05", tag: "ai", tagText: "AI", text: "TechCrunch盘点英伟达自2023年以来规模最大的初创企业投资，布局横跨AI实验室、机器人等多个方向。报道指出，英伟达正通过资本不断加码前沿AI与具身智能生态，把GPU算力护城河延伸至模型层与硬件层，其投资节奏也成为观察AI资本流向的重要风向标。", source: "TechCrunch", url: "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkF0ME5YVzJ5Q3o1d0x5TE83aFZsZEZ6Q1FIcERDdW1wU05XbzVyUVVDUUF0ZnFHeTBISkJvRjZLM3lkVi1OTVpBNm9XQV9TaEg0TnY3bUtZYXRjbEJFM25WbThWM2VmLUpJTUU1TzhlUHlaemJVZkt1eG5GT05RdEU4czFSRktLYzRvWnRGZnExRXBr?oc=5" },
   { time: "23:45", tag: "ai", tagText: "AI", text: "多家媒体对2027年AI行业作出展望：TechCrunch援引投资人与创业者预测称，2027年AI推理与使用成本将继续下行，但算力与数据中心建设成本走高，基础设施环节加速整合，前沿实验室的定价权将承压，行业竞争焦点从模型能力转向成本效率与分发能力。TheStreet同期报道则指出，随着资本向少数头部集中，AI初创企业2027年的融资难度将明显增加。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/" },
   { time: "23:13", tag: "ai", tagText: "AI", text: "Anthropic于当地时间周一发布Claude Opus 5.6与Claude Sonnet 5.6两款新模型，号称是其迄今最智能、能力最强的公开版本。但用户反馈显示，新模型开始大量拒绝执行数学类请求，反映公司在能力跃升的同时明显收紧了特定领域的行为边界。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now" },
@@ -1670,12 +1674,8 @@ const aiBreakingNews = [
   { time: "21:00", tag: "ai", tagText: "AI", text: "Ars Technica回顾2026年称，AI已深刻改变网络安全攻防格局：一方面，AI辅助攻击、自动化漏洞利用与深度伪造降低了攻击门槛；另一方面，AI也被用于威胁检测与响应，但实际效果常被夸大。文章认为，2026年是AI重塑安全体系的分水岭。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/" },
   { time: "20:30", tag: "ai", tagText: "AI", text: "The Verge报道，2026年AI生成文本泛滥已动摇公众对书面内容的信任：从同人网站、报纸评论版到小型文学期刊和主流杂志，AI写作无处不在；部分出版商开始下架疑似AI生成的书籍，Pangram等AI检测工具也引发争议。文章称，人们对“书面世界”的信任已被打破。", source: "The Verge", url: "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026" },
   { time: "20:30", tag: "tech", tagText: "科技", text: "一位The Verge记者披露，Meta公关人员主动联系他，声称公司多年来已在智能眼镜上内置一项独有的隐私保护功能（可对旁观者的面部与音频进行模糊处理）；记者调查后质疑这一说法与实际产品能力不符，称此类“纸面隐私承诺”正削弱公众对智能眼镜内置摄像、录音功能的信任。", source: "The Verge", url: "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses" },
-  { time: "20:00", tag: "ai", tagText: "AI", text: "MarketWatch报道，在科技巨头竞逐“自我改进型AI”（self-improving AI）的赛道上出现了一位颇为反常规的参赛者，报道探讨其技术路径与潜在影响。所谓自我改进型AI，即由模型参与自身的研发与迭代，被视为可能大幅压缩AI能力升级周期、并对现有算力与竞争格局带来深远冲击的下一阶段方向。", source: "MarketWatch", url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxNa3ZUY1lNSVIxYmVGdDVodmM0YjMybm9MeGFMd1d6akdfQ0RNamJpWjZJcHBZZnlFTEM5em9VZ1cwQjBqQ203cW1Da2FYc01YdUhUYTZSOHZmd05RQ0FJSThoc1FxUXI0bjgwaml5cFRMUXN5dmRwekRyanEyMDljdF9sNDZSRVlTNzVyTURmQ29naTZuaE9rUEM2VUVjWkVRUmIxNUZtLUNiTldvbWZR?oc=5" },
-  { time: "19:11", tag: "ai", tagText: "AI", text: "Anthropic已从Claude桌面应用中移除名为“Umber Finch”的模块。该模块此前在未告知用户的情况下静默扫描部分用户的设备信息，被批评为侵入式“设备检查”；在引发反弹后，公司决定下线该功能。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner" },
-  { time: "17:32", tag: "tech", tagText: "科技", text: "据Gasgoo报道，地平线机器人（Horizon Robotics）与Go Further.AI宣布推进模块化L4级自动驾驶物流平台，结合车载AI算力芯片与自动驾驶系统解决方案，加速无人化货运的规模化落地。", source: "Gasgoo", url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZUx4LVRfUlR2TkxXQk1aUmRpRXR5a0t0Wk4tSzgwaWhrdlJQM0FJRWdMemZhajRpVnVVOGU0b3l0eEZmQi1QdVUtLWgzT3dPcEd2LTZSUHVSbF9QUXhNSzY4a3h5TkF2OXh2TDkxR3IxS0R6aVp3VHBhU1R6bEtGZ1FJZVBtUUJlTE14VU8teTltd09qQW9rV1NOUEhGaEZ0eUFwWE5PSldoa25XRTItSUUyclMwQldMazM5WHV5OXhZOTJCMVlDNUhrU09UcUZ6anFzZU5R?oc=5" },
-  { time: "15:49", tag: "macro", tagText: "宏观", text: "据shattered.io与TradingView汇总数据，2026年印度初创企业全年累计融资119亿美元，共完成1,623轮交易；AI、金融科技与电动车是资金主要流向，其中AI赛道融资规模创历史新高，且资金明显向少数头部公司集中。", source: "shattered.io", url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxNakFXM19pejBnb2gxbTJXaC1fUW9WTE1tamUtVWVHTXBGU2VwUlQ3azhjSlVmLS1Lbm5xZnFZSG1NTE9ZbGtkLVNKZnhJbXdOWHczT0VHTXNTUmJKTmZzZy1ESGY3QVJzOTJZX0dVX3Y1cHZnaHpYaThOSDl0TlRIQTZFdnluV0lWanlzTnB1VDQ1TXc?oc=5" },
 ];
-const aiBreakingDate = "2026年12月30日 01:06 CST";
+const aiBreakingDate = "2026年12月30日 07:26 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
