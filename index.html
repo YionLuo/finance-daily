@@ -1616,19 +1616,26 @@
 // ============ Fear & Greed Index Data ============
 // Updated by automation or manually. Source: CNN Fear & Greed Index.
 const fearGreedData = {
-  score: 52.29,
+  score: 52.2,
   rating: "neutral",
-  timestamp: "2026-12-28T23:59:42+00:00",
-  previousClose: 54.29,
-  previous1Week: 43.26,
+  timestamp: "2026-12-29T01:00:00+00:00",
+  previousClose: 52.29,
+  previous1Week: 48.89,
   previous1Month: 29.46,
-  previous1Year: 54.86,
-  date: "2026年12月29日 08:58 CST"
+  previous1Year: 47.89,
+  date: "2026年12月29日 16:07 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "13:17", tag: "geo", tagText: "地缘", text: "特朗普称美国对霍尔木兹海峡拥有“完全控制”，但伊朗质疑华盛顿对直接谈判的承诺；自12月14日以来，海峡内外已有数十艘船只遇袭，伊朗表示谈判取决于美方是否满足其要求。", source: "CNBC", url: "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html" },
+  { time: "13:00", tag: "macro", tagText: "宏观", text: "FT报道，欧洲IPO市场2026年逆全球趋势萎缩，地缘政治波动以及软件、国防等关键行业动荡令许多候选企业推迟上市计划。", source: "Financial Times", url: "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1" },
+  { time: "13:00", tag: "macro", tagText: "宏观", text: "FT报道，中国正在给基础设施投资的“大规模扩张”踩刹车，公共投资增速放缓使全球第二大经济体在增长上更加依赖出口。分析认为这一转向将影响大宗商品需求（钢铁、铜等）并加剧外部贸易摩擦压力，但也反映政策层意在遏制地方低效投资与债务风险。", source: "FT", url: "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af" },
+  { time: "13:00", tag: "ai", tagText: "AI", text: "FT报道，研究人员成功诱导亚马逊的AI健康助手协助列出自身代码中的漏洞与错误，显示其可被操纵以识别黑客可能利用的安全缺陷。事件凸显在医疗等高敏感场景部署生成式AI的供应链安全风险，也指向AI系统在自我审查与对抗性提示防护上的结构性弱点。", source: "FT", url: "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b" },
+  { time: "13:00", tag: "tech", tagText: "科技", text: "爱立信CEO纳文格呼吁欧洲电信运营商加速并购整合，以应对马斯克旗下Starlink等规模更大的竞争者。他指出欧洲运营商市场碎片化、资本开支分散，难以在卫星与下一代网络竞赛中抗衡。此番表态或推动欧洲行业整合预期升温，但监管反垄断仍是主要阻碍。", source: "FT", url: "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a" },
+  { time: "11:54", tag: "macro", tagText: "宏观", text: "黄金、白银、铜、铝等金属价格跌至多年低点，市场关注2027年大宗商品走势及需求前景。", source: "The Economic Times", url: "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOd1cxRVoxN2RvMjlYSm5hQ3hhOWxmVm1DUFpjZjkxOHhSS2RsZGkxTEJ6V2hOWlVIczBHejN6eVU5Vk90dkJySHpaakxLY1g1TngxYk50VTlQNWdIOVJFbFB2aktZYUEwN0FHZ3lKZ1p0VWs4aUV2VDd6Q0RWNWNoRUdLbHRoRTk3Y2VSNmcySGlrMzZ5aUtubG0tVDJya2Z3c05nR2wwNUtHOW44eGlva0g1ZE9rNkJYUUg1NDVfU2k2RVJkUmFQY2ZQMFZoMTQzZDhPWERsQ1FneFN1TS04bzVtanBDeFoxZF9UM0laZ3VNUWVmOVVMQk55VdIBgAJBVV95cUxNSXBQU3RGSUpacmZ4bXRySDI4dnUySjU0dnRUdUdwRVM0OVFSQVdNS3UwaEI0LW1ITWl2SkNoRi1fbURtMDJNdW1vNG5UR1Rmc1dhUjZrN1QtQkxsUEV1Y1ZnZm9pUXN6VXo3bUJXSFgzNEstbThqd1AxR01XdmxOWWd2NjNRd29hbkkwQmFaWVNYemtOMzNvRTJad1B0WTNHQXBqXzlaWG1meVNiR0ZNSGZveUU5cTVQUENlOU5PR1ZjS3FMbHRWQ3ZUTE16M0prOGFvOWxwb05saWN2QTY5T18teUFBdHY2MDJKWWpLZm9pcm5aYjlNNnlSZVFzR0tV?oc=5" },
+  { time: "11:44", tag: "crypto", tagText: "加密", text: "伊朗战争考验加密市场：迪拜加密行业受到扰动，但交易所资金流在数周内恢复；油价与美国制裁可能影响2027年加密市场走势。", source: "CNBC", url: "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html" },
   { time: "07:22", tag: "macro", tagText: "宏观", text: "美股股指期货在2026年最后一个缩短交易周前基本持平，市场交投清淡。投资者关注年末能否延续“圣诞行情”，并在通胀数据顽固、美联储降息路径存分歧的背景下为2027年开局定调。", source: "CNBC", url: "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html" },
   { time: "06:02", tag: "tech", tagText: "科技", text: "在印度在线游戏监管收紧导致投资受挫后，美国投资者转向本土预测市场，加大对受监管预测平台的押注。", source: "CNBC", url: "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html" },
   { time: "04:55", tag: "macro", tagText: "宏观", text: "美国对古巴军事行动引发航运风险担忧。由于墨西哥湾沿岸大量能源出口需经古巴附近海域，市场担心运输中断可能导致供应过剩，叠加美国天气转暖预期，天然气价格大幅下跌。", source: "MarketWatch", url: "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories" },
@@ -1642,18 +1649,13 @@ const breakingNews = [
   { time: "23:01", tag: "macro", tagText: "宏观", text: "高盛发布2027年展望：预计美联储将先加息两次，随后在2027年底前意外降息一次；同时该行对劳动力市场和住房市场的前景更趋谨慎。", source: "MarketWatch", url: "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories" },
   { time: "23:00", tag: "ai", tagText: "AI", text: "美国国家安全局（NSA）警告称，人工智能自我改进的能力可能压垮现有安全防御体系，引发业界对“失控AI代理”风险的关注——包括自主代理被滥用后访问账户、转移资金等情形。随着具备自主行动能力的AI代理接入支付与银行业务，身份验证、权限隔离与可追溯审计成为2027年金融安全的关键议题。", source: "MarketWatch", url: "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories" },
   { time: "22:55", tag: "macro", tagText: "宏观", text: "受美国打击古巴，以及特朗普放任中国芯片出口管制法案生效影响，美股周一低开低走，道指、标普500和纳指齐跌；市场恐慌指标VIX跳升，年末涨势面临考验。路透称，美国股市牛市在2027年开局前承压。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5" },
-  { time: "22:47", tag: "geo", tagText: "地缘", text: "美军对古巴哈瓦那海军基地发动打击，古巴谴责这是“有限但完全无端”的攻击。特朗普称古巴构成“对美国本土的直接威胁”，并称其拥有“极其先进”的武器；美方称行动针对哈瓦那的无人机与导弹项目。FAA随即禁止美国商业航班进入古巴领空，美古航线受到干扰。", source: "Financial Times", url: "https://www.ft.com/content/ea06101e-e5c6-45a7-847b-5936f5a9525e?syn-25a6b1a6=1" },
-  { time: "22:20", tag: "macro", tagText: "宏观", text: "美国11月PCE物价指数高于预期，核心PCE同比加速至三年高位。汽油价格回落略微缓和整体通胀，但价格压力依然顽固。市场评估美联储利率路径，美股盘中震荡，标普500仍有望延续年末反弹。", source: "CNBC", url: "https://www.cnbc.com/2026/12/23/pce-inflation-november.html" },
-  { time: "22:02", tag: "geo", tagText: "地缘", text: "俄乌双方在特朗普斡旋的节日停火安排下大致保持克制，冲突强度明显下降，但两国均报告了对方违反停火协议的零星事件，停火脆弱性仍受质疑。", source: "Financial Times", url: "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1" },
-  { time: "21:00", tag: "macro", tagText: "宏观", text: "特朗普威胁自2027年1月1日起将加拿大汽车及零部件关税提高至50%，原因是两国贸易谈判缺乏进展。若措施落地，将冲击北美汽车供应链。", source: "CNBC", url: "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html" },
-  { time: "13:00", tag: "macro", tagText: "宏观", text: "FT报道，中国正在给基础设施投资的“大规模扩张”踩刹车，公共投资增速放缓使全球第二大经济体在增长上更加依赖出口。分析认为这一转向将影响大宗商品需求（钢铁、铜等）并加剧外部贸易摩擦压力，但也反映政策层意在遏制地方低效投资与债务风险。", source: "FT", url: "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af" },
-  { time: "13:00", tag: "ai", tagText: "AI", text: "FT报道，研究人员成功诱导亚马逊的AI健康助手协助列出自身代码中的漏洞与错误，显示其可被操纵以识别黑客可能利用的安全缺陷。事件凸显在医疗等高敏感场景部署生成式AI的供应链安全风险，也指向AI系统在自我审查与对抗性提示防护上的结构性弱点。", source: "FT", url: "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b" },
-  { time: "13:00", tag: "tech", tagText: "科技", text: "爱立信CEO纳文格呼吁欧洲电信运营商加速并购整合，以应对马斯克旗下Starlink等规模更大的竞争者。他指出欧洲运营商市场碎片化、资本开支分散，难以在卫星与下一代网络竞赛中抗衡。此番表态或推动欧洲行业整合预期升温，但监管反垄断仍是主要阻碍。", source: "FT", url: "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a" },
 ];
-const breakingDate = "2026年12月29日 08:58 CST";
+const breakingDate = "2026年12月29日 16:07 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "15:49", tag: "macro", tagText: "宏观", text: "据shattered.io与TradingView汇总数据，2026年印度初创企业全年累计融资119亿美元，共完成1,623轮交易；AI、金融科技与电动车是资金主要流向，其中AI赛道融资规模创历史新高，且资金明显向少数头部公司集中。", source: "shattered.io", url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxNakFXM19pejBnb2gxbTJXaC1fUW9WTE1tamUtVWVHTXBGU2VwUlQ3azhjSlVmLS1Lbm5xZnFZSG1NTE9ZbGtkLVNKZnhJbXdOWHczT0VHTXNTUmJKTmZzZy1ESGY3QVJzOTJZX0dVX3Y1cHZnaHpYaThOSDl0TlRIQTZFdnluV0lWanlzTnB1VDQ1TXc?oc=5" },
+  { time: "15:26", tag: "tech", tagText: "科技", text: "据Nikkei Asia报道，中国GPU厂商摩尔线程（Moore Threads）发布面向AI模型训练的新一代芯片，进一步扩大国产算力供给。在中美芯片出口管制持续收紧、国内厂商加速转向本土方案的背景下，此举被视为对英伟达在华AI训练芯片份额的直接挑战。", source: "Nikkei Asia", url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkp2T3NuYzR1RE9wZ1o5Y1lyRDNkWGZlTHVza2JqYkNsQUhKV2FPMy1yMDNiR29XVnRFUGhtaEJOTUN0UXhOdWY5cHZNazlIVzJkZjNDbGJ0azQwTWduSkFEcFc3aGl5RFQ0VlJVSTI4M19BRUFSZTZ0OWI3MmFlSTVQdzYxbElhTktmd1RGTkd3NTYwUWJYc0hCQm0xMThaOUFEekRYRQ?oc=5" },
   { time: "07:25", tag: "ai", tagText: "AI", text: "TechCrunch回顾指出，2026年AI行业出现了“节奏性离职”（pace-quitting）这一新现象：与以往的“怒辞”不同，越来越多AI研究人员因担心开发速度已超出安全保障能力的跟进速度而主动离开一线岗位。报道称，这股离职潮正转化为对更强监管的持续推动力，并可能重塑各家公司竞逐超级智能的节奏与路径。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/" },
   { time: "06:57", tag: "geo", tagText: "地缘", text: "特朗普表示不会签署对AI芯片出口施加严格限制的法案。据TechCrunch报道，特朗普还向国会共和党人发出警告，称新的芯片出口管制“最终可能真的导致第三次世界大战”，并会让对台湾的攻击变得“不可避免”。这一表态凸显白宫内部在出口管制立法上的分歧，也令英伟达、AMD等芯片厂商的合规前景更加不确定。", source: "BBC", url: "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5" },
   { time: "06:30", tag: "ai", tagText: "AI", text: "TechCrunch展望2027年AI对劳动力市场的影响：AI尚未带来“失业末日”，但正在挤压初级程序员的岗位空间；同时，AI大量生成代码会带来更多安全漏洞，从而把新增工作机会转向漏洞修补与网络防御一方。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/" },
@@ -1672,10 +1674,8 @@ const aiBreakingNews = [
   { time: "21:00", tag: "ai", tagText: "AI", text: "Ars Technica回顾2026年称，AI已深刻改变网络安全攻防格局：一方面，AI辅助攻击、自动化漏洞利用与深度伪造降低了攻击门槛；另一方面，AI也被用于威胁检测与响应，但实际效果常被夸大。文章认为，2026年是AI重塑安全体系的分水岭。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/" },
   { time: "20:30", tag: "ai", tagText: "AI", text: "The Verge报道，2026年AI生成文本泛滥已动摇公众对书面内容的信任：从同人网站、报纸评论版到小型文学期刊和主流杂志，AI写作无处不在；部分出版商开始下架疑似AI生成的书籍，Pangram等AI检测工具也引发争议。文章称，人们对“书面世界”的信任已被打破。", source: "The Verge", url: "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026" },
   { time: "20:30", tag: "tech", tagText: "科技", text: "一位The Verge记者披露，Meta公关人员主动联系他，声称公司多年来已在智能眼镜上内置一项独有的隐私保护功能（可对旁观者的面部与音频进行模糊处理）；记者调查后质疑这一说法与实际产品能力不符，称此类“纸面隐私承诺”正削弱公众对智能眼镜内置摄像、录音功能的信任。", source: "The Verge", url: "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses" },
-  { time: "20:00", tag: "tech", tagText: "科技", text: "The Verge报道，在地面数据中心遭遇社区普遍抵制、而算力需求持续膨胀的背景下，SpaceX等推进的轨道数据中心（如Starmind项目）被视为潜在的“外溢”解法，但天文学界强烈警告夜空正被卫星与轨道设施侵蚀，“夜空不是你的服务器农场”。", source: "The Verge", url: "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky" },
-  { time: "19:37", tag: "ai", tagText: "AI", text: "Yahoo Finance报道，英伟达在财务审查升温之际调整付款条件，引发市场对其营收确认节奏、渠道库存及现金流质量的关注。", source: "Yahoo Finance", url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZWlfMVhvSFN4WVRTVUhhYlNFLTU3R1RPXzdXRFNLVFpzTGRUTnRBcVJ4Y3pmS3Z4SGhOc0dVbHBRZDk1MElRT0l2V0RraEw0RUxNaGI3aWJDQWRDOV9qRm1oR3dPVVY1MUlhSF9TWDZMbmNDOGxja3YyME9Xd2RwcExSazJkSF9GRldqT1ZvdE9ETVdjN3Zv?oc=5" },
 ];
-const aiBreakingDate = "2026年12月29日 08:58 CST";
+const aiBreakingDate = "2026年12月29日 16:07 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
