@@ -1618,17 +1618,24 @@
 const fearGreedData = {
   score: 44.43,
   rating: "fear",
-  timestamp: "2026-12-30T23:59:53+00:00",
-  previousClose: 49.17,
-  previous1Week: 51.74,
+  timestamp: "2026-12-31T08:57:16+00:00",
+  previousClose: 44.43,
+  previous1Week: 52.4,
   previous1Month: 30.03,
-  previous1Year: 46.11,
-  date: "2026年12月31日 09:37 CST"
+  previous1Year: 43.26,
+  date: "2026年12月31日 17:15 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "16:45", tag: "geo", tagText: "地缘", text: "据《纽约时报》报道，美国总统特朗普正考虑对伊朗发动重大新军事打击，但尚未作出最终决定。国际油价应声跳涨，布伦特与WTI原油期货走高，并有望录得五年来最大年度涨幅。市场担忧中东冲突升级扰乱能源供应。", source: "CNBC", url: "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html" },
+  { time: "14:15", tag: "macro", tagText: "宏观", text: "特朗普对精炼铜征收15%的新关税，将于2027年1月生效，铜价随之大幅飙升。该关税可能重塑全球铜贸易流向，并推高美国制造业成本。", source: "FT", url: "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1" },
+  { time: "13:39", tag: "geo", tagText: "地缘", text: "五角大楼报告称，中国已演练在台海冲突中阻止美军介入的方案，并拓展了打击、封锁或夺取台湾的选项。报告凸显美国对北京军事准备加速的担忧。", source: "CNBC", url: "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html" },
+  { time: "13:07", tag: "geo", tagText: "地缘", text: "特朗普周三签署立法，禁止中国汽车进入美国市场直至至少2042年。美国国会议员以国家安全和就业担忧为由推动该措施，标志着美中在电动车领域的贸易壁垒进一步固化。", source: "CNBC", url: "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html" },
+  { time: "13:00", tag: "ai", tagText: "AI", text: "人工智能交易降温令对冲基金遭受重创，基金管理人料将录得自2022年科技股抛售以来最差年度表现。与此同时，做空者借AI板块回调获利，激进做空策略明显回暖。", source: "FT", url: "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066" },
+  { time: "13:00", tag: "macro", tagText: "宏观", text: "BP、TotalEnergies等此前获得欧洲海上风电开发权的公司正评估项目，因成本激增而威胁取消或推迟建设。这反映欧洲可再生能源扩张面临融资与供应链压力。", source: "FT", url: "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1" },
+  { time: "11:26", tag: "crypto", tagText: "加密", text: "2026年加密货币黑客攻击损失增逾两倍，达到创纪录的91亿美元，整体盗窃金额约100亿美元。币安（Binance）占其中大部分，且大型攻击之外的损失也在上升。", source: "CNBC", url: "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html" },
   { time: "09:07", tag: "tech", tagText: "科技", text: "特斯拉（TSLA）交付量接近历史纪录，但股价年内表现疲弱，显示市场焦点已从交付规模转向利润率、AI与自动驾驶叙事。年末交付冲刺通常决定全年成绩单，投资者关注其需求与价格策略的可持续性。", source: "GuruFocus", url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2tEU1lRd1B3dUVlZVVLamR0OGxrbzMzQlRxYWNTNXhfazBNNEM0SmlMekxRUThUZHJzT09DYXEzVlZNbnAtNVhocHVMTVB5b2Z4OS1XZ2U3RnQ1amV6NExzWnlpdEo5Z3UzZlc1SW51Sm1pbk9ILXFmODNBVTI3WXMyVVE0dUt0akctSUM2NlhFVzhKZWtN?oc=5" },
   { time: "08:40", tag: "tech", tagText: "科技", text: "美国联邦法官驳回Google、Meta与TikTok的申请，允许加州限制16岁以下未成年人使用社交媒体、以防成瘾风险的法律继续推进。此举意味着科技平台需在加州调整年轻用户产品设计与使用限制，或成为其他州效仿的监管模板。", source: "CNBC", url: "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html" },
   { time: "08:24", tag: "macro", tagText: "宏观", text: "金价录得2013年以来最大跌幅，令印度快速膨胀的黄金贷款行业面临抵押品缩水风险。贝恩资本、黑石与日本三菱日联今年刚投资印度影子贷款机构以分享黄金贷款需求增长；若金价继续下行，贷款价值比与坏账压力可能上升。", source: "CNBC", url: "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html" },
@@ -1642,18 +1649,13 @@ const breakingNews = [
   { time: "03:42", tag: "macro", tagText: "宏观", text: "美联储12月会议纪要显示，官员们因担忧通胀回落进程“停滞”，愿意在2027年更激进加息以向市场传递明确信号；预测市场交易员对明年加息25、50还是75个基点看法分歧。高借贷成本担忧压制科技股，标普500与纳斯达克周三均下跌0.8%，道指跌近1%，年末清淡交投中股指期货周四走平，“圣诞行情”面临落空风险。10年期美债收益率势将自2001年以来首次在年末收于5%以上，长端收益率本月出现异常持久的上升。", source: "MarketWatch", url: "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories" },
   { time: "02:24", tag: "ai", tagText: "AI", text: "Alphabet承认与Gemini模型相关的黑客入侵构成“重大”事件，并选择通过SEC途径披露，但未说明为何定性为重大。路透独家称，Anthropic在同一时期也遭遇未成功的黑客攻击尝试。与此同时，美国国家安全局（NSA）警告AI自我改进能力可能压垮现有安全防御体系，呼吁企业加快加密技术升级，以应对AI可能破解支撑互联网安全的加密基础。", source: "CNBC", url: "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html" },
   { time: "01:46", tag: "macro", tagText: "宏观", text: "日本三井住友银行（SMBC）拟向印度Yes Bank投资至多57亿美元，创下金额纪录的跨境银行交易，反映日本大型银行加速布局印度这一高增长市场。", source: "Reuters", url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1hsZVlWUlJFWUtRZEhVZEYydmxhMDFZQ1JOd0VodUViZDRvOWlYbHpxT05RUlpQTG5qbldTUjJIMGRxZGppZHNkanREU2RPMFdJZmF6a2Rod1N6MlhqdXQtUjd5ODhkbVd2MGhFOXB6RWQ1WnRZcTlTa2IwNU1lSERHTHZtWXRMYmRrUG5Zb3JRQVNjVHZSSnhvNzQ3Ry1ZcjRLM1JlZG1CRzdxM3c?oc=5" },
-  { time: "01:05", tag: "tech", tagText: "科技", text: "美国联邦巡回上诉法院推翻特拉华州联邦法院的裁决，裁定相关法律不适用于Moderna，Moderna因此在与Arbutus的专利和解中免于支付13亿美元。该判决为生物科技领域的专利许可与和解定价提供了重要参考。", source: "CNBC", url: "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html" },
-  { time: "21:33", tag: "ai", tagText: "AI", text: "据The Information报道，博通（Broadcom）将为甲骨文采购OpenAI定制芯片提供至多157亿美元融资；甲骨文或买入芯片后租赁给OpenAI。此类定制处理器（ASIC）可降低OpenAI在推理环节对英伟达的依赖，也意味着AI算力供应链的融资与风险正在向博通、甲骨文等环节转移。", source: "CNBC", url: "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html" },
-  { time: "21:25", tag: "crypto", tagText: "加密", text: "纽约联邦法官在诉讼推进期间中止了Kalshi、Coinbase Derivatives与Bitnomial的单一个股永续期货上线批准。该裁决令加密行业最热门的创新交易之一暂时受阻，也凸显衍生品监管边界仍存巨大不确定性。", source: "CNBC", url: "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html" },
-  { time: "21:15", tag: "ai", tagText: "AI", text: "NRG Energy签署为期15年的协议，将在得州建设一座投资32亿美元的电厂，向一家云与AI超大规模客户供应约1吉瓦电力。这是AI数据中心用电需求直接转化为长期电力基建投资的又一案例，也显示电力供给正成为算力扩张的关键瓶颈。", source: "CNBC", url: "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html" },
-  { time: "20:31", tag: "geo", tagText: "地缘", text: "古巴国家主席在美军对古巴目标实施打击后发表强硬讲话，称不会“向帝国下跪”，表明哈瓦那无意在华盛顿压力下让步。这番话显示美古对峙短期内没有缓和迹象。", source: "Financial Times", url: "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1" },
-  { time: "20:17", tag: "tech", tagText: "科技", text: "小鹏汽车宣布2026年海外累计交付突破10万辆，位于挪威的G9L被一位老客户提走，恰好对应第10万辆交付。海外销量里程碑显示中国电动车企在欧洲等市场的渠道扩张进入规模化阶段。", source: "Seeking Alpha", url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVBQWTJDNHNudEVCTW5EWGFRZG9RQUMxVHIwQ1FOZnozQTB2bHhGdlJwWVJvaTljRjRZVjhhUFNlZlg3OVM5RHpaczVyanBqM19yMDRpelhPS3VtbnJ2R1B4aU9KT2FmZ2RuWmtZdkFrNFBnTmFTa2Zuc0ZoLTZwN0tza1dMNGRWc2ZhM09JU19yejFmU3c?oc=5" },
-  { time: "19:00", tag: "macro", tagText: "宏观", text: "共和党参议员罗恩·约翰逊警告称，不断膨胀的赤字之下，债市危机可能是迫使美国国会推进财政改革的唯一途径，并呼吁国会立即行动。该言论反映市场与美国政界对美国债务路径可持续性的担忧正在升温。", source: "Financial Times", url: "https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月31日 09:37 CST";
+const breakingDate = "2026年12月31日 17:15 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "16:05", tag: "ai", tagText: "AI", text: "据AI Insider报道，AI初创公司DALPHA完成3500万美元A轮融资，资金将用于开发能够预测人类行为的AI系统。该公司称其模型旨在通过行为数据提前识别个体决策与行动倾向，应用于商业决策、风险评估等场景；具体投资方与估值未在报道中披露。", source: "AI Insider", url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZXBvU0Q4V2xCQnBqcm1fOW9MOGM0VElFQ2dYRGdoMERPckhjLVVJcDI1QkVIRkFjVjBLRmdvaGdnWVNsSjVjVUZDd0ZNRFB2Z293YUpYbHVaUDRybTB0MW5IWGdSTkNqdG9xdkNoTzFEOHM3SGxHdGtSLWdtNzhydjNwdHctVmdfN3JiTGdBVEtqa1FVUTNJMWgzc2ZSTVpvMVMxTXZ2d2txc1lJcGtncG1rSW1BYUQ5VVE?oc=5" },
+  { time: "11:13", tag: "tech", tagText: "科技", text: "美股AI芯片股集体回调，英伟达、AMD、博通等普遍下跌，拖累整体科技板块走弱。市场分析认为，在经历年内大幅上涨后，投资者对AI资本开支回报周期的疑虑升温，叠加年底获利了结与估值消化，令AI算力产业链承压。", source: "Livemint", url: "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV1BFV0h2azNxNWhfTVlqaEtja3p3V3NVT0hBTzdkMUprQlM5ZDkycXM3NDVrOWliZ3h1WDB6TDU0MWpZTlNNY0Q3X1FfVi1aNnRuZGJHZEk5YWd3WS0xdG1JNnBpeHJPZTlSclFVeDlVZ3NnR3phMXVoQ0Q4UnhjdVRiS3plSjl6V2ptWTU1UEh1NVk1UVZiMXQwTENhX0oxWENDNVlOSW5GYkRVMERYUkFqYk1EZ0JWd2FUOFVQRHNBR2FybkI5amNpd3BaUk01Q0V4Nk5QY01aOWFzcUYzMi1Xa2R3M1RGWlNwZ0Z1d1J5XzlXRGNVRU0zdzJka01BMXBiak8xbkXSAY4CQVVfeXFMUEU0U0x6di1ScXRKeHRSTVhuQmtWbi1Mbkd5aWV4akl1V1FYWXNxZ25aYTVuTTQ0ajg5R2czdHpDVWwzU2oySjZXWk1yNjFDeHA1bG5ObWZ6OG9GTGRReldUd2xObWtlSDZPbi1RanZYV2F2Z01PT2hBOEFpTXVBd2huOURHTlNNWWRpbGtXbzNoVERTQlVmOThXM2VjTHhfZlAtTVhFSjh4ellTT3ZkbGR3Z1IzdlNjc0I1TVlENVpFdzNGOTBPeWFPUVU0dFl0U19JakdSUEZXYnRWZzV0TGZEVDNtMGhOaVRldVpTbll1VDc1Y2NDSFphX2E0YUJmRl9HTUFrS2RxTU8tNmVR?oc=5" },
   { time: "06:44", tag: "ai", tagText: "AI", text: "The Verge获得的一段录音显示，Meta人工智能负责人、29岁的Alexandr Wang在一次非公开活动中当着创业公司创始人的面称人类“愚蠢”，并预测在AI充分发展后的社会里人类将不再需要工作。该言论加剧外界对AI巨头高管价值取向与技术路线的批评，也凸显顶级AI实验室与公众沟通之间的张力。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording" },
   { time: "04:15", tag: "ai", tagText: "AI", text: "24/7 Wall St.分析指出，英伟达AI芯片的统治地位将在2027年面临“推理考验”：随着AI工作重心从大模型训练转向推理部署，客户对单卡性价比、能效与供应多元化的敏感度显著上升，自研ASIC与替代方案在推理场景的竞争力增强，市场将检验英伟达能否在推理市场延续其在训练端的定价权与份额优势。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmNjV1ZpNFd4QkJ1RklRRjQ3NDQ1Mnl4b2wwUTZWOXNoU0NyUDFnY1Fsc21iVmdUc3RRc3VTRWpHV3RWMURMd3Rfa1NfeU5FUnhDbWgybTVobzBIbTVyR1VVSl9CdUk3ZzM3VTdDRHJVMnFJclpDc1F1aEFlYU1Jb3o5SUdWUnJwcXgxQnlJS2kxYW1wcDBfYm9fRjJ6Zw?oc=5" },
   { time: "04:15", tag: "tech", tagText: "科技", text: "小鹏汽车创始人兼CEO何小鹏对TechCrunch表示，预计公司的人形机器人业务将在三到四年内产生的利润超过汽车业务。这番表态凸显中国车企正把具身智能视为第二增长曲线，也意味着汽车与机器人两条业务线的资本开支与组织资源分配将面临重估。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" },
@@ -1672,10 +1674,8 @@ const aiBreakingNews = [
   { time: "21:00", tag: "ai", tagText: "AI", text: "Anthropic推出Claude版办公套件，用户可在Claude内直接创建可共享的文档与幻灯片。The Verge评论认为，这是把AI助手嵌入日常工作流的自然延伸，但也可能加速所谓“工作场所内容劣质化”（slopification），即大量低质AI生成文档的泛滥。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop" },
   { time: "21:00", tag: "ai", tagText: "AI", text: "Ars Technica回顾2026年称，AI已深刻改变网络安全攻防格局：一方面，AI辅助攻击、自动化漏洞利用与深度伪造降低了攻击门槛；另一方面，AI也被用于威胁检测与响应，但实际效果常被夸大。文章认为，2026年是AI重塑安全体系的分水岭。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/" },
   { time: "17:45", tag: "macro", tagText: "宏观", text: "ET Entrepreneur在2026年回顾中指出，今年AI领域融资规模创下历史新高，但“附带的代价”同样明显：资金高度集中于少数头部公司，估值与商业化收入脱节，多数初创企业的下一轮融资与算力支出承诺面临兑现压力。报道认为，2027年投资人的关注点将从“讲故事”转向现金流与单位算力经济性。", source: "ET Entrepreneur", url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeEdYa0VFcDJCNEYxSnFtdnZsdW1BRVE0a3NyYjJNeFUxWlBBbG1BSkdRQnJaYTRyajZDZGZJMnMzRTVha3ZwT2lXLUlGby1CeFk1MzRvc3hNWGI3MnFKblVMa29HQWgtSDd3UUZVd1JiRExKNkItYXkzSnNuLUFmVUZHMHNKVnRzVzRqLUFjOVZjMTZvV3B1M0pUX2dfWmkxZmpGeG9wYWZSSlliRUV1TXdFSWYydFVvRVFILVZOZEFQU1VjOXfSAcsBQVVfeXFMTmswd21FRzlFYnYzZW9CX3ppOUZ6cTVldjJGYUtoZWd2ek4zRVV4QnFkV0I2WW4wMFdxVTlWel9lbHlNdUt4TGMtdXdFdkVSXy1JTDl5aXBkc0N2azk3bnM3a1BwQVNqNXozQ3JGOVpuWjFUV1Z0cUw3QUxUWkVkWmtMTG9WT3hIMGV2QXdGUXM1MmtsVzFDRm1QdGpGY0VzM01NOUh0aUdaelpRclVOUmI1R29zamlvaC1Ud3RONGdWNi1CeF9zdzhLYXc?oc=5" },
-  { time: "17:43", tag: "tech", tagText: "科技", text: "据Fortune报道，中国一家正在崛起的英伟达挑战者在美国新一轮AI芯片出口管制生效前数天发布新款AI训练芯片，试图抢在规则收紧前完成产品发布与客户导入。此举凸显中国本土算力厂商在管制夹缝中加速迭代，也令外界关注新规对先进训练芯片流片、封装与供应的实际约束力度。", source: "Fortune", url: "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5" },
-  { time: "11:13", tag: "tech", tagText: "科技", text: "美股AI芯片股集体回调，英伟达、AMD、博通等普遍下跌，拖累整体科技板块走弱。市场分析认为，在经历年内大幅上涨后，投资者对AI资本开支回报周期的疑虑升温，叠加年底获利了结与估值消化，令AI算力产业链承压。", source: "Livemint", url: "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV1BFV0h2azNxNWhfTVlqaEtja3p3V3NVT0hBTzdkMUprQlM5ZDkycXM3NDVrOWliZ3h1WDB6TDU0MWpZTlNNY0Q3X1FfVi1aNnRuZGJHZEk5YWd3WS0xdG1JNnBpeHJPZTlSclFVeDlVZ3NnR3phMXVoQ0Q4UnhjdVRiS3plSjl6V2ptWTU1UEh1NVk1UVZiMXQwTENhX0oxWENDNVlOSW5GYkRVMERYUkFqYk1EZ0JWd2FUOFVQRHNBR2FybkI5amNpd3BaUk01Q0V4Nk5QY01aOWFzcUYzMi1Xa2R3M1RGWlNwZ0Z1d1J5XzlXRGNVRU0zdzJka01BMXBiak8xbkXSAY4CQVVfeXFMUEU0U0x6di1ScXRKeHRSTVhuQmtWbi1Mbkd5aWV4akl1V1FYWXNxZ25aYTVuTTQ0ajg5R2czdHpDVWwzU2oySjZXWk1yNjFDeHA1bG5ObWZ6OG9GTGRReldUd2xObWtlSDZPbi1RanZYV2F2Z01PT2hBOEFpTXVBd2huOURHTlNNWWRpbGtXbzNoVERTQlVmOThXM2VjTHhfZlAtTVhFSjh4ellTT3ZkbGR3Z1IzdlNjc0I1TVlENVpFdzNGOTBPeWFPUVU0dFl0U19JakdSUEZXYnRWZzV0TGZEVDNtMGhOaVRldVpTbll1VDc1Y2NDSFphX2E0YUJmRl9HTUFrS2RxTU8tNmVR?oc=5" },
 ];
-const aiBreakingDate = "2026年12月31日 09:37 CST";
+const aiBreakingDate = "2026年12月31日 17:15 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
