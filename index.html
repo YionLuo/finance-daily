@@ -1618,20 +1618,26 @@
 const fearGreedData = {
   score: 44.43,
   rating: "fear",
-  timestamp: "2026-12-30T23:21:29+00:00",
+  timestamp: "2026-12-30T23:59:53+00:00",
   previousClose: 49.17,
   previous1Week: 51.74,
   previous1Month: 30.03,
   previous1Year: 46.11,
-  date: "2026年12月31日 07:42 CST"
+  date: "2026年12月31日 09:37 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "09:07", tag: "tech", tagText: "科技", text: "特斯拉（TSLA）交付量接近历史纪录，但股价年内表现疲弱，显示市场焦点已从交付规模转向利润率、AI与自动驾驶叙事。年末交付冲刺通常决定全年成绩单，投资者关注其需求与价格策略的可持续性。", source: "GuruFocus", url: "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS2tEU1lRd1B3dUVlZVVLamR0OGxrbzMzQlRxYWNTNXhfazBNNEM0SmlMekxRUThUZHJzT09DYXEzVlZNbnAtNVhocHVMTVB5b2Z4OS1XZ2U3RnQ1amV6NExzWnlpdEo5Z3UzZlc1SW51Sm1pbk9ILXFmODNBVTI3WXMyVVE0dUt0akctSUM2NlhFVzhKZWtN?oc=5" },
+  { time: "08:40", tag: "tech", tagText: "科技", text: "美国联邦法官驳回Google、Meta与TikTok的申请，允许加州限制16岁以下未成年人使用社交媒体、以防成瘾风险的法律继续推进。此举意味着科技平台需在加州调整年轻用户产品设计与使用限制，或成为其他州效仿的监管模板。", source: "CNBC", url: "https://www.cnbc.com/2026/12/31/judge-rejects-google-meta-tiktok-bid-to-block-california-youth-social-media-law.html" },
+  { time: "08:24", tag: "macro", tagText: "宏观", text: "金价录得2013年以来最大跌幅，令印度快速膨胀的黄金贷款行业面临抵押品缩水风险。贝恩资本、黑石与日本三菱日联今年刚投资印度影子贷款机构以分享黄金贷款需求增长；若金价继续下行，贷款价值比与坏账压力可能上升。", source: "CNBC", url: "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html" },
   { time: "07:13", tag: "tech", tagText: "科技", text: "中国亿航智能周三获斯里兰卡颁发的航空运营人证书，这是其在中国以外取得的首张此类资质，斯里兰卡因此有望成为全球首个用空中出租车载客的国家，标志中国eVTOL企业开始向海外输出商业运营。", source: "CNBC", url: "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html" },
   { time: "06:42", tag: "tech", tagText: "科技", text: "网络安全股2027年有望再度大涨。2026年Palo Alto Networks与CrowdStrike股价录得三位数百分比涨幅，Okta接近翻三倍。分析认为，网络威胁加速远超预期，近期与AI相关的入侵事件可能只是“冰山一角”，将持续推动安全支出。", source: "MarketWatch", url: "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories" },
+  { time: "06:27", tag: "ai", tagText: "AI", text: "美国国家安全局（NSA）发出最新警告，称AI能力的提升将威胁支撑互联网安全的加密技术，并呼吁企业加快升级加密体系（含向后量子加密迁移）。这一警告与近期多起AI相关黑客入侵事件叠加，凸显关键基础设施与科技公司的加密迁移紧迫性。", source: "Financial Times", url: "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1" },
   { time: "06:21", tag: "tech", tagText: "科技", text: "Snap同意支付最高5亿美元，与38位州总检察长组成的联盟就其平台对未成年人使用社交媒体的相关指控达成和解。四个月前Meta已就同类案件达成里程碑式协议，显示美国州级监管对社交平台青少年保护的执法浪潮持续。", source: "CNBC", url: "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html" },
+  { time: "06:17", tag: "crypto", tagText: "加密", text: "比特币在美联储释放进一步紧缩信号之际仍维持在48,000美元上方，市场对2027年多次加息的可能性保持警惕。加密资产在年末流动性偏薄的环境下波动加大，与美股科技股同步承压。", source: "The Motley Fool", url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQblcyZkVDTkVHUlhrLWVkcVBzM0dHQmpTcXNkNFk3QVM2RVNBbzQ1VzNmck9ILWZQRzJrZHczMUhKbmhCOVhEcG9TRnZlRkpzemxFSVdpcU44SXpNZmxGYmRpb21tMUV3Z2N2SkRyZFBVckJRclhkeUNGb2prdC1YbVh4bUk0WVkxRVVRYlBwbThSSDI3T2NFeHJPUnF4TFJYbW5XUWJxMHdRTlZmekdrbDBvYjJONV9hSzBtOXBsNl9XekJtSFQ2SExvM2N4WTgzeU5CZ2xPelJpRmlseFhCb05DbW41Nlk?oc=5" },
+  { time: "05:04", tag: "macro", tagText: "宏观", text: "美国10年期国债收益率有望自2001年以来首次在年末收于5%以上；10年期与30年期美债本月出现异常长的连续上行。高借贷成本令科技股承压，周三标普500与纳指各跌0.8%、道指跌近1%，标普500或终结年末涨势，年底成交换手清淡。周四美股期货基本持平，为2026年最后一个交易日。", source: "MarketWatch", url: "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories" },
   { time: "04:11", tag: "ai", tagText: "AI", text: "William Blair分析师指出，Palantir的Maven AI战场管理系统年化收入运行率已突破10亿美元，2027年有望达到20亿美元，来自五角大楼的AI收入明年或翻倍。Palantir正深化与美军的防务绑定，AI军事化订单成为其增长核心引擎。", source: "MarketWatch", url: "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories" },
   { time: "03:42", tag: "macro", tagText: "宏观", text: "美联储12月会议纪要显示，官员们因担忧通胀回落进程“停滞”，愿意在2027年更激进加息以向市场传递明确信号；预测市场交易员对明年加息25、50还是75个基点看法分歧。高借贷成本担忧压制科技股，标普500与纳斯达克周三均下跌0.8%，道指跌近1%，年末清淡交投中股指期货周四走平，“圣诞行情”面临落空风险。10年期美债收益率势将自2001年以来首次在年末收于5%以上，长端收益率本月出现异常持久的上升。", source: "MarketWatch", url: "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories" },
   { time: "02:24", tag: "ai", tagText: "AI", text: "Alphabet承认与Gemini模型相关的黑客入侵构成“重大”事件，并选择通过SEC途径披露，但未说明为何定性为重大。路透独家称，Anthropic在同一时期也遭遇未成功的黑客攻击尝试。与此同时，美国国家安全局（NSA）警告AI自我改进能力可能压垮现有安全防御体系，呼吁企业加快加密技术升级，以应对AI可能破解支撑互联网安全的加密基础。", source: "CNBC", url: "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html" },
@@ -1643,14 +1649,8 @@ const breakingNews = [
   { time: "20:31", tag: "geo", tagText: "地缘", text: "古巴国家主席在美军对古巴目标实施打击后发表强硬讲话，称不会“向帝国下跪”，表明哈瓦那无意在华盛顿压力下让步。这番话显示美古对峙短期内没有缓和迹象。", source: "Financial Times", url: "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1" },
   { time: "20:17", tag: "tech", tagText: "科技", text: "小鹏汽车宣布2026年海外累计交付突破10万辆，位于挪威的G9L被一位老客户提走，恰好对应第10万辆交付。海外销量里程碑显示中国电动车企在欧洲等市场的渠道扩张进入规模化阶段。", source: "Seeking Alpha", url: "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVBQWTJDNHNudEVCTW5EWGFRZG9RQUMxVHIwQ1FOZnozQTB2bHhGdlJwWVJvaTljRjRZVjhhUFNlZlg3OVM5RHpaczVyanBqM19yMDRpelhPS3VtbnJ2R1B4aU9KT2FmZ2RuWmtZdkFrNFBnTmFTa2Zuc0ZoLTZwN0tza1dMNGRWc2ZhM09JU19yejFmU3c?oc=5" },
   { time: "19:00", tag: "macro", tagText: "宏观", text: "共和党参议员罗恩·约翰逊警告称，不断膨胀的赤字之下，债市危机可能是迫使美国国会推进财政改革的唯一途径，并呼吁国会立即行动。该言论反映市场与美国政界对美国债务路径可持续性的担忧正在升温。", source: "Financial Times", url: "https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5?syn-25a6b1a6=1" },
-  { time: "18:31", tag: "ai", tagText: "AI", text: "Anthropic因未充分披露的Claude Desktop测试收集设备数据而遭遇隐私争议，部分用户质疑该应用还能访问哪些信息。事件对Anthropic以“安全优先”为核心的品牌定位构成考验，也凸显AI助手在本地权限与数据透明度上的监管空白。", source: "CNBC", url: "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html" },
-  { time: "17:39", tag: "geo", tagText: "地缘", text: "俄罗斯在为期两天的停火开始前数小时对乌克兰电力和供水系统发动导弹袭击，部分地区陷入黑暗，数百名矿工被困井下。袭击凸显停火协议的脆弱性，并加剧乌克兰冬季能源与人道压力。", source: "Financial Times", url: "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e" },
-  { time: "13:42", tag: "tech", tagText: "科技", text: "CNBC报道，亚洲四家银行遭网络攻击，导致约2000万美元未授权转账。事件或将迫使银行在2027年收紧客户转账限额、延长大额转账的审核与到账等待时间，凸显跨境支付系统的安全脆弱性。", source: "CNBC", url: "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html" },
-  { time: "13:17", tag: "geo", tagText: "地缘", text: "特朗普称美国对霍尔木兹海峡拥有“完全控制”，但伊朗质疑华盛顿对直接谈判的承诺；自12月14日以来，海峡内外已有数十艘船只遇袭，伊朗表示谈判取决于美方是否满足其要求。", source: "CNBC", url: "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html" },
-  { time: "13:00", tag: "macro", tagText: "宏观", text: "FT报道，2026年成为对冲基金行业融资的大年，大型对冲基金募资规模创纪录。投资者对私募股权行业持续多年的低分配感到疲惫，资金转而流向流动性更好、退出更快的对冲基金策略。", source: "Financial Times", url: "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "geo", tagText: "地缘", text: "FT报道，欧洲在俄乌战争谈判中难以确保席位：欧盟成员国反对在莫斯科举行会谈的提议，并坚持自行选择谈判代表，担心被排除在决定欧洲安全架构的核心进程之外。", source: "Financial Times", url: "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1" },
 ];
-const breakingDate = "2026年12月31日 07:42 CST";
+const breakingDate = "2026年12月31日 09:37 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
@@ -1675,7 +1675,7 @@ const aiBreakingNews = [
   { time: "17:43", tag: "tech", tagText: "科技", text: "据Fortune报道，中国一家正在崛起的英伟达挑战者在美国新一轮AI芯片出口管制生效前数天发布新款AI训练芯片，试图抢在规则收紧前完成产品发布与客户导入。此举凸显中国本土算力厂商在管制夹缝中加速迭代，也令外界关注新规对先进训练芯片流片、封装与供应的实际约束力度。", source: "Fortune", url: "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5" },
   { time: "11:13", tag: "tech", tagText: "科技", text: "美股AI芯片股集体回调，英伟达、AMD、博通等普遍下跌，拖累整体科技板块走弱。市场分析认为，在经历年内大幅上涨后，投资者对AI资本开支回报周期的疑虑升温，叠加年底获利了结与估值消化，令AI算力产业链承压。", source: "Livemint", url: "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV1BFV0h2azNxNWhfTVlqaEtja3p3V3NVT0hBTzdkMUprQlM5ZDkycXM3NDVrOWliZ3h1WDB6TDU0MWpZTlNNY0Q3X1FfVi1aNnRuZGJHZEk5YWd3WS0xdG1JNnBpeHJPZTlSclFVeDlVZ3NnR3phMXVoQ0Q4UnhjdVRiS3plSjl6V2ptWTU1UEh1NVk1UVZiMXQwTENhX0oxWENDNVlOSW5GYkRVMERYUkFqYk1EZ0JWd2FUOFVQRHNBR2FybkI5amNpd3BaUk01Q0V4Nk5QY01aOWFzcUYzMi1Xa2R3M1RGWlNwZ0Z1d1J5XzlXRGNVRU0zdzJka01BMXBiak8xbkXSAY4CQVVfeXFMUEU0U0x6di1ScXRKeHRSTVhuQmtWbi1Mbkd5aWV4akl1V1FYWXNxZ25aYTVuTTQ0ajg5R2czdHpDVWwzU2oySjZXWk1yNjFDeHA1bG5ObWZ6OG9GTGRReldUd2xObWtlSDZPbi1RanZYV2F2Z01PT2hBOEFpTXVBd2huOURHTlNNWWRpbGtXbzNoVERTQlVmOThXM2VjTHhfZlAtTVhFSjh4ellTT3ZkbGR3Z1IzdlNjc0I1TVlENVpFdzNGOTBPeWFPUVU0dFl0U19JakdSUEZXYnRWZzV0TGZEVDNtMGhOaVRldVpTbll1VDc1Y2NDSFphX2E0YUJmRl9HTUFrS2RxTU8tNmVR?oc=5" },
 ];
-const aiBreakingDate = "2026年12月31日 07:42 CST";
+const aiBreakingDate = "2026年12月31日 09:37 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
