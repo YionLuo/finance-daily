@@ -1623,14 +1623,16 @@ const fearGreedData = {
   previous1Week: 52.4,
   previous1Month: 32.46,
   previous1Year: 43.26,
-  date: "2027年1月1日 23:29 CST"
+  date: "2027年1月1日 23:44 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
   { time: "22:48", tag: "macro", tagText: "宏观", text: "美国30年期抵押贷款利率仍徘徊在7%以上，2026年楼市复苏预期落空。分析预计2027年住房市场改善有限，高融资成本将继续压制购房者负担能力与交易活动。", source: "MarketWatch", url: "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories" },
+  { time: "22:37", tag: "tech", tagText: "科技", text: "英伟达（Nvidia）远期市盈率已降至约9.3倍，华尔街对其关注度明显下降。市场人士指出，随着AI资本开支预期降温、竞争格局变化及客户自研芯片推进，投资者正重新评估这家AI芯片龙头的增长溢价，估值倍数已回落至接近传统半导体周期股的水平。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcS04X0UwX1dSVTRQb1R4UzBHeDg3QWg1RUpNd0RxWXB2UjZoRGlCRWJ2WFZHQlhaUndId2xkTjBlNzRHZ09xNUZ4cVo4MFRhWV9kem90RVJBWUdLZEJzbWIzUHBCUy1yVnVDaldrSGZaejB5djN1ZGlRT0pSTEtjXzJYUG9ZLVFiaUs1YThONmJBeEp5ZU5rYWY1SHNuZC1kelRQTkVSMVA1UUc2bFB1SVI0TEFmWHdpX0E?oc=5" },
   { time: "22:21", tag: "ai", tagText: "AI", text: "Anthropic宣布将审计其数据实践与供应商关系。公司首席技术官表示，在审查用户隐私实践和反欺诈系统时发现错误，此前相关隐私事件已引发外界关注。", source: "CNBC", url: "https://www.cnbc.com/2027/01/01/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents.html" },
+  { time: "22:19", tag: "geo", tagText: "地缘", text: "《金融时报》刊文警告，特朗普政府对古巴等国的强硬路线，正把世界推向“势力范围”划分并忽视国际法的方向，这种做法最终将反噬美国与西方联盟。文章认为，以单边施压和势力范围交易替代基于规则的秩序，会削弱盟友信任并加剧全球冲突风险。", source: "Financial Times", url: "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1" },
   { time: "22:12", tag: "macro", tagText: "宏观", text: "黄金2026年录得糟糕年度表现，但华尔街预计，若当前压制金价的因素缓解，金价有望在2027年下半年回升。市场关注利率、美元走势及避险需求变化。", source: "CNBC", url: "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html" },
   { time: "19:17", tag: "ai", tagText: "AI", text: "纽约州RAISE Act于1月1日正式生效，伊利诺伊州相关新法同步实施，OpenAI、Anthropic、谷歌、Meta等大型AI实验室须更快速报告安全事件。新一届美国国会亦拟进一步收紧AI监管。", source: "Financial Times", url: "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1" },
   { time: "18:53", tag: "tech", tagText: "科技", text: "比亚迪2026年销量增速为六年来最弱。国内新能源汽车竞争加剧、价格战延续，同时海外贸易壁垒上升，令中国车企出海这一关键增长来源面临压力。", source: "CNBC", url: "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html" },
@@ -1647,14 +1649,11 @@ const breakingNews = [
   { time: "09:15", tag: "tech", tagText: "科技", text: "特斯拉2026年全年交付/销量保持增长，但股价全年下跌13%，反映市场对电动车行业价格战、利润率和估值溢价的重新定价。投资者担忧补贴退坡与竞争加剧下的盈利质量，以及其自动驾驶与机器人业务能否支撑当前市值。", source: "GuruFocus", url: "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcU15c1RxNTVaU0FtVXJVMlM1VFE1ZzdvVURCc2h0ODduVVJQR1JfMGdHS3J1RkxFSkMtVEtCRlllVlNyNnVPYk1Dam8waXRPbFlaWkRtX1ZRRm5CTzFiVUdOV3o1SGZlVUJYdzdmRk9mY3BNMlhyclVMcnZ5ZS1FSjlhNWZyNVdUM0FubEtYVlU3M0E1dHgyRw?oc=5" },
   { time: "07:22", tag: "geo", tagText: "地缘", text: "白宫宣布将加拿大汽车及零部件进口关税上调至35%，称此举是对加方损害美国国家安全行为的回应。此举标志美加贸易战进一步升级，将给北美汽车供应链带来新的压力。", source: "CNBC", url: "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html" },
   { time: "07:13", tag: "tech", tagText: "科技", text: "中国亿航智能周三获斯里兰卡颁发的航空运营人证书，这是其在中国以外取得的首张此类资质，斯里兰卡因此有望成为全球首个用空中出租车载客的国家，标志中国eVTOL企业开始向海外输出商业运营。", source: "CNBC", url: "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html" },
-  { time: "06:42", tag: "tech", tagText: "科技", text: "网络安全股2027年有望再度大涨。2026年Palo Alto Networks与CrowdStrike股价录得三位数百分比涨幅，Okta接近翻三倍。分析认为，网络威胁加速远超预期，近期与AI相关的入侵事件可能只是“冰山一角”，将持续推动安全支出。", source: "MarketWatch", url: "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories" },
-  { time: "05:54", tag: "crypto", tagText: "加密", text: "比特币年末涨势熄火，价格跌破5万美元关口。市场关注2027年加密资产能否在宏观压力和风险偏好降温后重新走强。", source: "The Motley Fool", url: "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbm5LS0d1VzNBSWNSX0k5R21QNmJDM2RPeFlGeERWTm9wc19INHZabDBYLU5KTDJFTkYtRkpGdm1WU0dnNk1fenhlRm1tMEJuUkE0UEZDc0d5Mm5hTkZDWklINFFCZVdBbEQzMkJ1dE9iTWNOWXQ2Sm5qLUFOTmt2b3l6RUhFa25TMUt6R1c3UlR0M0pRcko5VEdoVWpwNzJQQlVKYzJyOGpkUWRWcmFWcC1SUERhZkJoQkZuX3NhMWloeHRNT3Z6ak02Z1EwWTR0UUxtSzFJMFdzMXNxZjlhVHpnVnQ2aFRLNktYSTZ5SnNGd2tkT25pYzlfTGctZw?oc=5" },
 ];
-const breakingDate = "2027年1月1日 23:29 CST";
+const breakingDate = "2027年1月1日 23:44 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
-  { time: "22:37", tag: "macro", tagText: "宏观", text: "《24/7 Wall St.》指出，英伟达当前股价对应的前瞻市盈率已降至约9.3倍，估值水平贴近传统硬件/周期股，显示华尔街对其关注度与配置意愿明显降温。文章认为，市场正把英伟达从'高增长叙事'重新按周期股定价，估值扩张空间受限；后续情绪修复须依赖推理侧需求放量及业绩的重新验证，而非估值倍数提升。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcS04X0UwX1dSVTRQb1R4UzBHeDg3QWg1RUpNd0RxWXB2UjZoRGlCRWJ2WFZHQlhaUndId2xkTjBlNzRHZ09xNUZ4cVo4MFRhWV9kem90RVJBWUdLZEJzbWIzUHBCUy1yVnVDaldrSGZaejB5djN1ZGlRT0pSTEtjXzJYUG9ZLVFiaUs1YThONmJBeEp5ZU5rYWY1SHNuZC1kelRQTkVSMVA1UUc2bFB1SVI0TEFmWHdpX0E?oc=5" },
   { time: "21:57", tag: "tech", tagText: "科技", text: "The Verge报道，索尼可能已在过去数月中利用PlayStation账户自动收集的个人数据训练其AI系统，但直到上周才向用户通报相关隐私政策变更。用户对数据用途透明度不足提出质疑，该事件再次凸显消费级平台在AI训练数据获取上的合规风险。", source: "The Verge", url: "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training" },
   { time: "21:50", tag: "ai", tagText: "AI", text: "Tom's Hardware援引报告称，到2027年第二季度，英伟达AI芯片相关需求预计将占全球EUV光刻总产能的最高9%，其中超过一半的产能用于存储芯片制造。这意味着随着AI算力需求持续膨胀，HBM高带宽内存正成为先进制程与光刻产能争夺的核心瓶颈，内存供应链的战略权重显著上升。", source: "Tom's Hardware", url: "https://news.google.com/rss/articles/CBMiigNBVV95cUxQZzQ4UkRGdUg1TmI5MzB0cTcwT3VNZ2VENGxBcXI4cm5SaEdySGVXVWIzU3Zzamxmb1RrQWxnbjc1TGV5Yk8tWlJhRDdwZjlsRVhwVDJMYlY4LXhERm5nMEtCWXFjNG03ck5nV3YyYjJ1cXJiRHRzNzJIV01rYXgzQzFwMktyVUNyOVEwcnkwV19iNW5fa2Y5NFFxQkE5UDA5Y3JDX2NsU0FjZmUwelJUaUxGNTBXLUxXSlR0S2JNbjFCZ2lkOEZSdXFFRzdwMnJuT1dmaTVQRFNoSk1kRm1UZVlZR29PM2FoWnMtakJnalU2THdTM2JsSlkwQnZDaDRtdFh0QVpBSlZ5bURpRjFDNzBYQnE0ckxRcmp4TlJLWFFzYWlmSU5hRXFNYjQtbXVBU0RDWm9HZzB2OTlxYUNXSGd4WE01WmpKdldYR2JOUTZjNHkyQ05XUEVYRFRRMksxWEpJcTI5S1JkY1ZEZUdQRVpoSUVaOVZmLThMREc0bnA5eWZBZU03Qm1n?oc=5" },
   { time: "21:48", tag: "ai", tagText: "AI", text: "据The Economic Times与Plataforma Media报道，Anthropic在Claude相关技术上取得突破，市场认为这可能显著提升模型推理效率、降低单位算力消耗，进而削弱英伟达在AI芯片市场的主导地位。在AI资本开支高企、投资者对算力需求可持续性存疑的背景下，该消息加剧了关于“英伟达护城河是否失守”的争论。", source: "The Economic Times", url: "https://news.google.com/rss/articles/CBMiowJBVV95cUxNZmxEYjFzOUp2N1lTNDFodk92SGRyUGV2T0N0OUtUMDJJQk1DTkFzcFYwTHRfSVdTc3ZMYVgxV0p0MS1MSWpTeDdSNW5EYU1XbzEyUXRhUnV6VnpHMjZWcGQzLVFRUE1oZUxiRWc4MHg4LUNUcmlJcXpTM2dFMndpVFZkb0NFOGduTDdhdm5kRWx0bjFHY2U2ODdZenRUQ0Fha0Eya1hGSGx4SmVtYkFyemdpWTFoY2pWQktiOWZaRU9sd1dLQ1Radk4ycHR5UDJIbk85ajlfMmo3NnZaek94Vk85SWFDTFFzMWJWcE85ZFU4czBTcFpWbURpV0d0SDBxazBNcTR1eEFhX1U1X0lMb1JDUC01aGFiSmtuLTQ4VjlzWWfSAagCQVVfeXFMT3gxZmhsa1J4YmJwWEItZ2ZvX1R0bEpGZU9hRk0wT2VlNXpyc0JhbDFqQnloT0N4eGNCZ21oQ0VKdlJuM19vaHBJSW9NVW0zT2hBcE5aUjdGTGNRVk1wY0NISHB3Tjc2OUE4UkRKZjlmdGZXYUdUVmsxVFhrbnNkaGhnZUJiV2hpVjlKZ0M1cmtqckE5eGMwcTJhemJLZFYzaFFIRWo5aHU2UXJkR1pCUjBHT3ZfSmM4eVhXdWctRnFPZVFNV1YxaFVuQkcxLUlrcHVHWGRKeTNhWGo3MDE1aVRaNmJ1c1hKMnRRZTlEbkNmdHducDVpeTI2R3ltbDNoWi1WR2FNTVg4OHF5eldwdHAzWTNoMllNNHJvT1dZWXpreDRaSlZvXzI?oc=5" },
@@ -1675,7 +1674,7 @@ const aiBreakingNews = [
   { time: "03:27", tag: "ai", tagText: "AI", text: "TechCrunch报道，AI系统正开始产出连数学家都感到陌生的数学思路，包括一种被研究者形容为“奇怪的新型数学”，且并非人类此前已知结果的简单改写。文章称，这标志AI研究从“高效解题”走向“自主提出概念”，但其推理路径的可解释性与正确性验证仍是难题，也引发学界对AI数学贡献如何被识别的讨论。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" },
   { time: "02:30", tag: "ai", tagText: "AI", text: "TechCrunch发布并持续更新一份“AI墓地”（AI graveyard）清单，追踪2026年未能走下去的AI项目、产品与初创公司。该报道以时间线方式记录被关停或被并购后消失的AI产品，被视为AI应用层泡沫与优胜劣汰的量化标尺，也反映出算力成本高企、商业化乏力背景下AI创业退出现象正加快。", source: "TechCrunch", url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdnpxRFVvTlI4VGRhRUtkLVZQMkluMWZHTmZXOV9Ob3hXYXM4X2dobjR1WmZKR21neFlvQ09VSnY2Sm16TWJTLWEzMG5ZV2c4alpXVnB1OVNkOTZ6WGRGZG8wSWtlRzgxdlRhT19NY1ZRZW1ob2VOOTREMmxPSmpuTy1fQmljMWZkcDBDZlJhWWNGQmIweVI2eV9BQXFZUi00ZUZzdjctOWl0MUM4V3Fz?oc=5" },
 ];
-const aiBreakingDate = "2027年1月1日 23:29 CST";
+const aiBreakingDate = "2027年1月1日 23:44 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
