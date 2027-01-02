@@ -1623,12 +1623,15 @@ const fearGreedData = {
   previous1Week: 52.4,
   previous1Month: 32.46,
   previous1Year: 43.26,
-  date: "2027年1月2日 06:06 CST"
+  date: "2027年1月2日 11:18 CST"
 };
 
 // ============ Breaking News Data ============
 // Updated by hourly automation. Latest items at top. Max 20 items kept.
 const breakingNews = [
+  { time: "10:55", tag: "geo", tagText: "地缘", text: "特朗普表示对伊朗采取行动“没有任何迫在眉睫的计划”，语气较此前明显缓和，但对伊动武猜测仍未完全排除。因市场押注美国可能发动新一轮打击，国际油价与美债收益率前一交易日显著跳升，交易员警惕中东局势消息进一步扰动能源与利率市场。", source: "Financial Times", url: "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800" },
+  { time: "10:30", tag: "geo", tagText: "地缘", text: "美国与以色列对伊朗发动新一轮打击，德黑兰等多地传出爆炸，伊朗最高领袖莫杰塔巴·哈梅内伊据报成为袭击目标。特朗普警告称，若伊朗报复并攻击地区能源设施，美方将摧毁其基础设施；伊朗已展开报复，双方表态显示冲突可能拖延。离岸市场原油跳涨，比特币下跌约4%，美股期货开盘方向受关注。", source: "Financial Times", url: "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b" },
+  { time: "08:54", tag: "tech", tagText: "科技", text: "美国芯片出口法规周五迎来关键调整，市场聚焦英伟达（Nvidia）对华销售、许可要求及合规成本变化。该法规变动可能影响AI芯片出口前景与英伟达股价表现。", source: "FinanceFeeds", url: "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SY1BYNWxxSTdqYnJWNV9vVXZ2b3lYdVZveDBWTVBZRkxSZXpYcGRoQzEyV2tCVDdmbTY1SWRCOTQzSTNUcGNqaF9KenctVVdJVGhyRXpheUl5TDRySExuYThDNll2bWZqbFBhUG9tQUM5UTNtQnBQdDYtZS1SN2M?oc=5" },
   { time: "05:45", tag: "crypto", tagText: "加密", text: "比特币在经历2026年惨淡表现后，于2027年开局下跌。市场关注加密资产能否在新一年企稳并展开反弹。", source: "The Motley Fool", url: "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNT0JHZ211WUxQMWZPOEo0UTlraFg3Y0ZPalVnTl9SOFlMRU5iaHB5MHE4MFhHVmoxbDlPTVRsR2w2UHpKVzlvZXlWblhJZGo4UnBvQ2xOZXh4R1F1NHpRVXQ2amZEQzRiRF9HaHkzV29DeHFGeWlsZmFaTFdLY0ZFMDh0emdfV3c0dEVDZGxYZXRTQ0taelRFcDdYNDZMUlpwQVR5UFFDdDhxR0h4Zjc5YzFNd1h0dl9tSm4yN05fdl8tNzJxY01IZjR6MUtJSnlxMHNvdG1Fa0pEdGdabmhIR2xiZkZqTzhGY19wZXpVOHNaNzEyNmdZMA?oc=5" },
   { time: "05:06", tag: "tech", tagText: "科技", text: "在内存成本上升警告之后，有分析认为苹果股价可能被高估约31%。市场关注存储芯片涨价对苹果成本、利润率及估值的影响。", source: "Yahoo Finance", url: "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0V6cGl3dkFpbWJmdFpWeFpEUlczUm1lLVNGMzlhU2VWbVZfZ1Q2MkJEcDFSTG9sV0lXa3RqTURuTHUxRzB3Vm1QeUpQaE5FbktzR1E3aG5rd3ZHRDJ0aHMtQktYNHFTdjNYc1YyWUQwZ3dtVTMtSVNJZ1VwMm4ya3J3YjZpSDF5VFA1QTNMMUd6cjFi?oc=5" },
   { time: "05:01", tag: "geo", tagText: "地缘", text: "英国因担忧美国可能对伊朗发动新一轮军事打击，撤回驻伊朗外交人员。特朗普预计周五与国家安全团队会面讨论伊朗问题，市场关注霍尔木兹海峡与油价风险。", source: "CNBC", url: "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html" },
@@ -1646,14 +1649,14 @@ const breakingNews = [
   { time: "13:00", tag: "ai", tagText: "AI", text: "《金融时报》调查显示，多数经济学家认为2027年主要经济体能够承受AI对就业的冲击，但年轻劳动者处于风险敞口之中，入门级岗位流失担忧升温。同时受访经济学家将AI过度投资（数据中心与算力资本开支可能回调）和网络攻击列为2027年全球经济增长的主要下行风险。", source: "Financial Times", url: "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1" },
   { time: "13:00", tag: "macro", tagText: "宏观", text: "瑞士银行业失业人数升至纪录高位。瑞信（Credit Suisse）被收购后的并购重组与裁员，叠加AI对后台、研究与合规岗位的替代，正在重塑这一全球主要金融中心的就业市场，瑞士作为“高薪银行业中心”的定位面临结构性调整。", source: "Financial Times", url: "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1" },
   { time: "13:00", tag: "macro", tagText: "宏观", text: "开云集团（Kering）新任CEO Luca de Meo 在内部员工大会上将Gucci的客户称为“疯子”、称员工“情绪低落”，引发舆论哗然。公司治理专家称相关言论可能违反集团道德准则。事件恰逢Gucci仍处于品牌重建与业绩承压期，市场关注其管理层稳定性与奢侈品牌形象受损风险。", source: "Financial Times", url: "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1" },
-  { time: "13:00", tag: "ai", tagText: "AI", text: "人工智能交易降温令对冲基金遭受重创，基金管理人料将录得自2022年科技股抛售以来最差年度表现。与此同时，做空者借AI板块回调获利，激进做空策略明显回暖。", source: "FT", url: "https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066" },
-  { time: "13:00", tag: "macro", tagText: "宏观", text: "BP、TotalEnergies等此前获得欧洲海上风电开发权的公司正评估项目，因成本激增而威胁取消或推迟建设。这反映欧洲可再生能源扩张面临融资与供应链压力。", source: "FT", url: "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1" },
-  { time: "10:55", tag: "geo", tagText: "地缘", text: "特朗普表示对伊朗采取行动“没有任何迫在眉睫的计划”，语气较此前明显缓和，但对伊动武猜测仍未完全排除。因市场押注美国可能发动新一轮打击，国际油价与美债收益率前一交易日显著跳升，交易员警惕中东局势消息进一步扰动能源与利率市场。", source: "Financial Times", url: "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800" },
 ];
-const breakingDate = "2027年1月2日 06:06 CST";
+const breakingDate = "2027年1月2日 11:18 CST";
 
 // ============ AI Breaking News Data ============
 const aiBreakingNews = [
+  { time: "10:55", tag: "ai", tagText: "AI", text: "年终盘点显示，2026年AI芯片股交易明显分化：美光与AMD全年涨幅均超过一倍，市场对AI硬件受益环节的押注从GPU龙头扩散至存储与多元算力。Livemint同日盘点了从英伟达到博通、Anthropic等AI相关标的的年度涨跌。", source: "BigGo Finance、Livemint", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbEdNaWU1cHNEWnFjbWJDZkZkR1U2SWdGQzVqb0llbm5pOGVwVVEyMmtOem54U19EcGxxN2N3TmZtcHVRaWF6UkRFdnYwY1NsVmJ6Z1RqcW5SVzN4UU93LXRLUXNBRHlJRHFhR2EtbFVTQkRkMUE?oc=5" },
+  { time: "08:41", tag: "tech", tagText: "科技", text: "据Arageek报道，2026年美国初创公司融资总额达到创纪录的6185亿美元，其中AI领域吸收了约80%的资金，显示资本正高度集中于人工智能赛道。", source: "Arageek", url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmF2czhhcVczU2xDWDVxd3JqOF9uLUdabmpYSEF1NFB1U0ZxYVJ3UkZEQmNTR1NnOE9wS0ZVUm5rR3dwSHc5YnBHOFVfQS12ODdnNVNOSFZ1VXRlVlRrYXEzSGlVdVRuMHlpS090eDJOWm44b0RaNGE0ekhPdlVVTGkyYTBDXzY2NDZKSERfTW1YSllNa011TjdHcW1lSktlTWFn?oc=5" },
+  { time: "05:31", tag: "tech", tagText: "科技", text: "GeekWire报道称，Blue Origin的100亿美元融资贡献了2026年第四季度美国风投融资增长的一半以上，单笔巨额交易显著抬升了季度融资总额。", source: "GeekWire", url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUjVPNGxKdUNvVE9kQ2k3aEtqMzFmcG5QRDJTY2FkblVYdjlsOWdwUEpsb09jVzJKRE1NOVVmM2FKekJQdmRKTEVVanBJemZYanYzS3dCQTRyVnJvSzY3aXVWUmU1VzMyMnpRV0VlM0tJVXpLWWx6akluRDFRWEh2N3EzbHI1TUREVUU3a0xoTDkwUUZObi04RHB2b3gwTDFGYXdsU01qY0ZPYXd2U2htTjZ1RnU?oc=5" },
   { time: "05:08", tag: "ai", tagText: "AI", text: "AI语音记录器厂商Plaud披露一起数据泄露事件，称黑客可能已访问用户的私人录音与对话，涉及完整录音、转录文本及/或AI生成的摘要。该公司已向受影响用户发出通知，具体受影响人数与泄露范围尚未公布。Plaud设备主打随身录音并自动生成转写与摘要，此事件再度引发对AI硬件存储用户隐私数据的担忧。", source: "The Verge", url: "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" },
   { time: "04:15", tag: "ai", tagText: "AI", text: "24/7 Wall St.分析指出，英伟达AI芯片的统治地位将在2027年面临“推理考验”：随着AI工作重心从大模型训练转向推理部署，客户对单卡性价比、能效与供应多元化的敏感度显著上升，自研ASIC与替代方案在推理场景的竞争力增强，市场将检验英伟达能否在推理市场延续其在训练端的定价权与份额优势。", source: "24/7 Wall St.", url: "https://news.google.com/rss/articles/CBMingFBVV95cUxNVmNjV1ZpNFd4QkJ1RklRRjQ3NDQ1Mnl4b2wwUTZWOXNoU0NyUDFnY1Fsc21iVmdUc3RRc3VTRWpHV3RWMURMd3Rfa1NfeU5FUnhDbWgybTVobzBIbTVyR1VVSl9CdUk3ZzM3VTdDRHJVMnFJclpDc1F1aEFlYU1Jb3o5SUdWUnJwcXgxQnlJS2kxYW1wcDBfYm9fRjJ6Zw?oc=5" },
   { time: "03:27", tag: "ai", tagText: "AI", text: "TechCrunch报道，AI系统正开始产出连数学家都感到陌生的数学思路，包括一种被研究者形容为“奇怪的新型数学”，且并非人类此前已知结果的简单改写。文章称，这标志AI研究从“高效解题”走向“自主提出概念”，但其推理路径的可解释性与正确性验证仍是难题，也引发学界对AI数学贡献如何被识别的讨论。", source: "TechCrunch", url: "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/" },
@@ -1671,11 +1674,8 @@ const aiBreakingNews = [
   { time: "21:00", tag: "ai", tagText: "AI", text: "The Verge报道，英伟达此前以资金、算力承诺与供货优先权大举扶持的“新型云服务商”（neocloud，即采购英伟达芯片并向AI模型开发与推理公司出租算力的企业），在2027年可能面临动荡。该行业很大程度上建立在英伟达的支持之上，随着英伟达自身资本配置与自建数据中心计划的调整，CoreWeave等公司的高杠杆融资成本与算力闲置风险被放大，市场担忧这些公司可能被“留在一旁”。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing" },
   { time: "21:00", tag: "geo", tagText: "地缘", text: "The Verge报道，美国民主党在2026年中期选举中以大型科技公司与AI监管为核心议题。随着新一届国会于1月3日就职，其针对科技巨头的立法计划——包括AI监管框架与数据中心政策——将进入实质推进阶段。", source: "The Verge", url: "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers" },
   { time: "21:00", tag: "ai", tagText: "AI", text: "Anthropic推出Claude版办公套件，用户可在Claude内直接创建可共享的文档与幻灯片。The Verge评论认为，这是把AI助手嵌入日常工作流的自然延伸，但也可能加速所谓“工作场所内容劣质化”（slopification），即大量低质AI生成文档的泛滥。", source: "The Verge", url: "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop" },
-  { time: "21:00", tag: "ai", tagText: "AI", text: "Ars Technica回顾2026年称，AI已深刻改变网络安全攻防格局：一方面，AI辅助攻击、自动化漏洞利用与深度伪造降低了攻击门槛；另一方面，AI也被用于威胁检测与响应，但实际效果常被夸大。文章认为，2026年是AI重塑安全体系的分水岭。", source: "Ars Technica", url: "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/" },
-  { time: "20:55", tag: "ai", tagText: "AI", text: "据KED Global报道，英伟达将向三星电机（Samsung Electro-Mechanics）投资约68亿美元，用于扩建AI芯片封装基板产能。基板是AI GPU先进封装的关键上游材料，长期供应紧张；英伟达此番直接出资锁定产能，意在缓解封装瓶颈、保障下一代AI加速器的出货节奏，也进一步加深其对韩国供应链的绑定。", source: "KED Global", url: "https://news.google.com/rss/articles/CBMie0FVX3lxTFA4UUxyMl8zZGF5bU0xRGVnWFVYaDE5aW90eVdidV90Qmo3cGJ2RWpOQWdySXlPZGpvY3NqZjM4UlJXeW9Ia1YzLWlLU2JhcUdVRjI5TXBHLS01NVhPanZjeGMtSEZibzdJaHRIOXp0czBQSEVTQkJlQm9LMA?oc=5" },
-  { time: "10:55", tag: "ai", tagText: "AI", text: "年终盘点显示，2026年AI芯片股交易明显分化：美光与AMD全年涨幅均超过一倍，市场对AI硬件受益环节的押注从GPU龙头扩散至存储与多元算力。Livemint同日盘点了从英伟达到博通、Anthropic等AI相关标的的年度涨跌。", source: "BigGo Finance、Livemint", url: "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QbEdNaWU1cHNEWnFjbWJDZkZkR1U2SWdGQzVqb0llbm5pOGVwVVEyMmtOem54U19EcGxxN2N3TmZtcHVRaWF6UkRFdnYwY1NsVmJ6Z1RqcW5SVzN4UU93LXRLUXNBRHlJRHFhR2EtbFVTQkRkMUE?oc=5" },
 ];
-const aiBreakingDate = "2027年1月2日 06:06 CST";
+const aiBreakingDate = "2027年1月2日 11:18 CST";
 
 // ============ AI Issue Data ============
 const aiIssues = [
